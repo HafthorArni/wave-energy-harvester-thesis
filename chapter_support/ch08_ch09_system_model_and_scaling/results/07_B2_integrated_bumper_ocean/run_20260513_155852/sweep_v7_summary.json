@@ -1,0 +1,92 @@
+{
+  "outputDir": "C:\\Users\\user\\Desktop\\master_thesis\\code\\MATLAB\\chapter_8\\output_scaled_sweep_ocean_v7\\run_20260513_155852",
+  "stageTimes": {
+    "sanity_s": 0.0494489,
+    "sea_states_s": 0.9593174,
+    "spectral_screen_s": 7.4578004,
+    "bumper_screen_s": 19397.85432,
+    "load_refinement_s": 8151.4588283,
+    "final_rerun_s": 6463.5539401,
+    "stress_check_s": 301.1186368,
+    "rao_sensitivity_s": 4805.7011491,
+    "total_s": 39128.6111705
+  },
+  "bestWeightedPower_W": 4.1773858824704613,
+  "bestPerPackage": [
+    {
+      "package_limit_m": 1.8,
+      "candidateID": "none",
+      "ocean_weighted_power_W": null,
+      "max_single_state_power_W": null,
+      "nCoils": null,
+      "movingMass_kg": null,
+      "fn_target_Hz": null,
+      "R_load_hint_Ohm": null,
+      "F_stop_design_N": null,
+      "x_bump_max_m": null,
+      "max_F_stop_peak_N": null,
+      "max_a_carriage_peak_mps2": null,
+      "max_stop_contact_fraction": null
+    },
+    {
+      "package_limit_m": 2,
+      "candidateID": "none",
+      "ocean_weighted_power_W": null,
+      "max_single_state_power_W": null,
+      "nCoils": null,
+      "movingMass_kg": null,
+      "fn_target_Hz": null,
+      "R_load_hint_Ohm": null,
+      "F_stop_design_N": null,
+      "x_bump_max_m": null,
+      "max_F_stop_peak_N": null,
+      "max_a_carriage_peak_mps2": null,
+      "max_stop_contact_fraction": null
+    },
+    {
+      "package_limit_m": 2.25,
+      "candidateID": "none",
+      "ocean_weighted_power_W": null,
+      "max_single_state_power_W": null,
+      "nCoils": null,
+      "movingMass_kg": null,
+      "fn_target_Hz": null,
+      "R_load_hint_Ohm": null,
+      "F_stop_design_N": null,
+      "x_bump_max_m": null,
+      "max_F_stop_peak_N": null,
+      "max_a_carriage_peak_mps2": null,
+      "max_stop_contact_fraction": null
+    },
+    {
+      "package_limit_m": 2.5,
+      "candidateID": "none",
+      "ocean_weighted_power_W": null,
+      "max_single_state_power_W": null,
+      "nCoils": null,
+      "movingMass_kg": null,
+      "fn_target_Hz": null,
+      "R_load_hint_Ohm": null,
+      "F_stop_design_N": null,
+      "x_bump_max_m": null,
+      "max_F_stop_peak_N": null,
+      "max_a_carriage_peak_mps2": null,
+      "max_stop_contact_fraction": null
+    },
+    {
+      "package_limit_m": 2.75,
+      "candidateID": "none",
+      "ocean_weighted_power_W": null,
+      "max_single_state_power_W": null,
+      "nCoils": null,
+      "movingMass_kg": null,
+      "fn_target_Hz": null,
+      "R_load_hint_Ohm": null,
+      "F_stop_design_N": null,
+      "x_bump_max_m": null,
+      "max_F_stop_peak_N": null,
+      "max_a_carriage_peak_mps2": null,
+      "max_stop_contact_fraction": null
+    }
+  ]
+}

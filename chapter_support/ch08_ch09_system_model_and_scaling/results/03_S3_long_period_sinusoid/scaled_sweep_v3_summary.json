@@ -1,0 +1,175 @@
+{
+  "created": "11-May-2026 13:20:27",
+  "outputDir": "C:\\Users\\user\\Desktop\\master_thesis\\code\\MATLAB\\chapter_8_updated_modular\\output_scaled_sweep_v3_slow_6s_8s\\run_20260511_035937",
+  "totalRuntime_s": 33649.6790553,
+  "totalRuntime_min": 560.827984255,
+  "totalRuntime_h": 9.3471330709166676,
+  "warmupAndCacheRuntime_s": 45.7399249,
+  "targetPower_W": 10,
+  "packagingLimit_m": 1.8,
+  "maxCoilCurrent_A": 5,
+  "excitationCases": [
+    {
+      "label": "A0p375_T6p0",
+      "mode": "sinusoid",
+      "A_base_m": 0.375,
+      "T_base_s": 6,
+      "f_force_Hz": 0.16666666666666666
+    },
+    {
+      "label": "A0p500_T8p0",
+      "mode": "sinusoid",
+      "A_base_m": 0.5,
+      "T_base_s": 8,
+      "f_force_Hz": 0.125
+    }
+  ],
+  "scenarios": [
+    {
+      "name": "baseline",
+      "FcMul": 1,
+      "emMul": 1
+    },
+    {
+      "name": "low_friction",
+      "FcMul": 0.25,
+      "emMul": 1
+    },
+    {
+      "name": "higher_EM",
+      "FcMul": 1,
+      "emMul": 1.5
+    },
+    {
+      "name": "modest_combined",
+      "FcMul": 0.25,
+      "emMul": 1.5
+    }
+  ],
+  "sweep": {
+    "nCoilsGrid": [
+      3,
+      6,
+      9,
+      12,
+      18,
+      24
+    ],
+    "massGrid_kg": [
+      20,
+      30,
+      40
+    ],
+    "fnRatioGrid": [
+      0.75,
+      1,
+      1.25
+    ],
+    "connection": "parallel_exact",
+    "R_load_range_screen": [
+      3,
+      4.8920682268599291,
+      7.9774438454174836,
+      13.008733189242058,
+      21.213203435596434,
+      34.592146172399062,
+      56.409046396295921,
+      91.985634527595607,
+      150.00000000000003
+    ],
+    "R_load_range_long": [
+      4,
+      4.9420271958274729,
+      6.1059082010745911,
+      7.5438910962341579,
+      9.3205287399874841,
+      11.51557662812743,
+      14.227573217960249,
+      17.578263443446538,
+      21.718063998233166,
+      26.832815729997463,
+      33.15212626956869,
+      40.95967740592873,
+      50.605959918104922,
+      62.524007546557392,
+      77.2488364218022,
+      95.441462610643669,
+      117.91857595783799,
+      145.68920231922075,
+      179.99999999999997
+    ]
+  },
+  "selection": {
+    "powerFloor_W": 5,
+    "nTopPower": 2,
+    "nBestMarginAboveFloor": 2,
+    "nBestMarginRelative": 1,
+    "relativePowerForMargin": 0.5,
+    "maxCandidatesPerCase": 5
+  },
+  "validated": {
+    "Rcoil_per_branch_Ohm": 10.2,
+    "Rshunt_Ohm": 0.2,
+    "RleadContact_Ohm": 0,
+    "emScaleFactor": 0.95171846960696926,
+    "coilConnection_default": "parallel_exact",
+    "pdeModelMode": "periodic_window",
+    "c_visc_Ns_per_m": 3.4,
+    "Fc_N": 0.95,
+    "m_ref_kg": 6.5,
+    "carriageLength_ref_m": 0.14
+  },
+  "nScreenRows": 432,
+  "nLongCandidates": 40,
+  "nLongRows": 40,
+  "nFinalFeasibleLongRows": 40,
+  "bestScreenPower_W": 4.4148439542345432,
+  "bestLongPower_W": 4.4785601297626974,
+  "bestFeasibleLong": {
+    "excitation_label": "A0p375_T6p0",
+    "scenario": "modest_combined",
+    "A_base_m": 0.375,
+    "T_base_s": 6,
+    "f_force_Hz": 0.16666666666666666,
+    "index": 2,
+    "nTotal": 5,
+    "stage": "long",
+    "integrationMode": "long",
+    "status": "ok",
+    "message": "",
+    "run_time_s": 1299.6977677,
+    "nCoils": 9,
+    "mass_kg": 40,
+    "fn_target_Hz": 0.16666666666666666,
+    "fn_ratio": 1,
+    "k_eff_N_per_m": 43.864908449286027,
+    "carriageLength_m": 0.32000000000000006,
+    "FcMul": 0.25,
+    "emMul": 1.5,
+    "c_visc_Ns_per_m": 3.4,
+    "Fc_N": 0.2375,
+    "nWarmupPeriods_used": 5,
+    "nSimPeriods_used": 16,
+    "dt_s": 0.002,
+    "nLoadPoints": 19,
+    "candidateSource": "top_power",
+    "Pavail_mean_W": 4.4785601297626974,
+    "Pbypass_mean_W": 4.5198028494648588,
+    "Vload_rms_V": 9.95315669091809,
+    "Iload_rms_A": 0.45410747462551465,
+    "Icoil_rms_A_max": 0.050503465942649317,
+    "q_pp_m": 1.3151551330283269,
+    "Lrod_required_m": 1.735155133028327,
+    "rod_margin_m": 0.064844866971673021,
+    "c_em_eff_Ns_per_m": 18.887406921179931,
+    "zeta_eff": 0.27127811234476684,
+    "rodLengthFeasible": true,
+    "currentFeasible": true,
+    "qStopViolation": false,
+    "meetsTargetPower": false,
+    "feasible": true,
+    "R_load_opt_Ohm": 21.718063998233166,
+    "R_load_Ohm": 21.718063998233166
+  },
+  "bestFeasibleLongPower_W": 4.4785601297626974
+}

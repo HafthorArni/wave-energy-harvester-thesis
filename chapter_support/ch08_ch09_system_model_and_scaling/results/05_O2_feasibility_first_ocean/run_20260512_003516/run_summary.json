@@ -1,0 +1,15 @@
+{
+  "total_runtime_s": 2033.6098105,
+  "total_runtime_text": "33m 53.6s",
+  "output_folder": "C:\\Users\\arnih\\Desktop\\master_thesis\\code\\MATLAB\\chapter_8\\output_scaled_sweep_ocean_v5_feasible\\run_20260512_003516",
+  "n_sea_samples": 120516,
+  "n_sea_bins": 101,
+  "n_representative_sea_states": 10,
+  "n_operational_sea_states": 6,
+  "n_fixed_load_grid_rows": 2016,
+  "n_prefilter_rows": 2016,
+  "n_quick_candidates": 240,
+  "n_operational_candidates": 13,
+  "n_quick_rows": 720,
+  "n_operational_rows": 156
+}

@@ -1,0 +1,4 @@
+flask
+smbus2
+lgpio
+rpi-hardware-pwm

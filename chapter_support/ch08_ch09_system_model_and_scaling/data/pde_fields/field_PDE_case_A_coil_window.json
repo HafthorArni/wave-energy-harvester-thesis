@@ -1,0 +1,50 @@
+{
+  "source": "MATLAB PDE Toolbox femodel magnetostatic axisymmetric",
+  "script": "matlab_export.m",
+  "case_name": "A",
+  "export_kind": "coil_window",
+  "z_convention": "z re-zeroed at reference spacer",
+  "material": {
+    "Br_T": 1.46,
+    "mur": 1.05,
+    "first_magnet_sign": 1
+  },
+  "geometry": {
+    "Lrod_mm": 1010,
+    "OD_mm": 27,
+    "Rrod_mm": 13.5,
+    "Rcore_mm": 13.5,
+    "tTube_mm": 0,
+    "n_magnets": 31,
+    "Lm_mm": 23,
+    "Ls_mm": 7,
+    "Le1_mm": 33,
+    "Le2_mm": 54,
+    "reference_spacer": {
+      "index": 16,
+      "z_center_mm": 0,
+      "z_center_absolute_mm": 509.49999999999994
+    }
+  },
+  "grid": {
+    "Nr": 235,
+    "Nz": 1500,
+    "r_min_mm": 13.5,
+    "r_max_mm": 37,
+    "z_min_mm": -75,
+    "z_max_mm": 75,
+    "dr_mm": 0.1,
+    "dz_mm": 0.1,
+    "r_offset_mm": 0.05,
+    "z_offset_mm": 0.05
+  },
+  "column_order_csv": "z-major, r-minor (sortrows by z then x)",
+  "column_meanings": {
+    "x": "r coordinate [mm]",
+    "y": "always 0, axisymmetric slice",
+    "z": "z coordinate [mm], see z_convention field",
+    "v1": "Br radial component [T]",
+    "v2": "always 0, axisymmetric slice",
+    "v3": "Bz axial component [T]"
+  }
+}

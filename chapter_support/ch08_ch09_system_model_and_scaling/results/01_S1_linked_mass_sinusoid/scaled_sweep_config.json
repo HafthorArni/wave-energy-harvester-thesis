@@ -1,0 +1,183 @@
+{
+  "paths": {
+    "scriptDir": "C:\\Users\\user\\Desktop\\master_thesis\\code\\MATLAB\\chapter_8_updated_modular",
+    "outputDir": "C:\\Users\\user\\Desktop\\master_thesis\\code\\MATLAB\\chapter_8_updated_modular\\output_scaled_sweep",
+    "emCalibrationJson": "C:\\Users\\user\\Desktop\\master_thesis\\code\\MATLAB\\chapter_8_updated_modular\\output_em_replay\\em_replay_calibration.json",
+    "coupledSummaryJson": "C:\\Users\\user\\Desktop\\master_thesis\\code\\MATLAB\\chapter_8_updated_modular\\output_coupled_validation_final_cycle_resolved\\coupled_validation_summary.json",
+    "pdeFieldDir": "C:\\Users\\user\\Desktop\\master_thesis\\code\\MATLAB\\chapter_8_updated_modular\\exports_pde",
+    "pdeCacheFolder": "C:\\Users\\user\\Desktop\\master_thesis\\code\\MATLAB\\chapter_8_updated_modular\\output_pde_cache"
+  },
+  "sweep": {
+    "nCoilsGrid": [
+      3,
+      6,
+      9,
+      12,
+      15,
+      18,
+      21,
+      24,
+      27,
+      30
+    ],
+    "fnGrid_Hz": [
+      0.15,
+      0.2,
+      0.25,
+      0.30000000000000004,
+      0.35,
+      0.4,
+      0.45000000000000007,
+      0.5,
+      0.54999999999999993,
+      0.6,
+      0.64999999999999991,
+      0.7,
+      0.75,
+      0.79999999999999993,
+      0.85
+    ]
+  },
+  "excitation": {
+    "label": "A0p25_T4p0",
+    "mode": "sinusoid",
+    "A_base_m": 0.25,
+    "T_base_s": 4,
+    "R_load_search": true,
+    "R_load_range_Ohm": [
+      0.1,
+      0.16155980984398741,
+      0.2610157215682537,
+      0.42169650342858223,
+      0.68129206905796136,
+      1.1006941712522098,
+      1.7782794100389228,
+      2.8729848333536641,
+      4.6415888336127793,
+      7.4989420933245583,
+      12.115276586285889,
+      19.573417814876596,
+      31.622776601683793,
+      51.089697745069294,
+      82.540418526801815,
+      133.35214321633239,
+      215.44346900318845,
+      348.07005884284092,
+      562.341325190349,
+      908.51757565168714,
+      1467.7992676220706,
+      2371.3737056616551,
+      3831.1868495572853,
+      6189.65818891261,
+      10000
+    ]
+  },
+  "numerics": {
+    "dt_s": 0.002,
+    "nWarmupPeriods": 3,
+    "nSimPeriods": 16,
+    "vSmooth_mps": 0.004
+  },
+  "limits": {
+    "packagingLimit_m": 1.8,
+    "targetPower_W": 10,
+    "maxCoilCurrent_A": 5
+  },
+  "design": {
+    "prototypeNCoils": 3,
+    "prototypeMass_kg": 6.5,
+    "prototypeCarriageLength_m": 0.14,
+    "coilPitch_m": 0.03,
+    "coilActiveLength_m": 0.027,
+    "nonActiveStructureMargin_m": 0.053000000000000019,
+    "endMargin_m": 0.05,
+    "k3_N_per_m3": 0,
+    "foldCoilOffsetsForPeriodicPde": true,
+    "massMode": "linked_to_coil_count",
+    "fixedMass_kg": 5,
+    "massPerCoilModule_kg": 0.5
+  },
+  "coil": {
+    "turnsPerCoil": 800,
+    "coilID_mm": 29.2,
+    "coilOD_mm": 45.8,
+    "coilActiveLength_mm": 27,
+    "coilRadialLayers": 16,
+    "coilAxialTurnsPerLayer": 50,
+    "magneticPeriod_m": 0.06
+  },
+  "execution": {
+    "useParallel": true,
+    "numWorkers": 8,
+    "prebuildPdeCaches": true,
+    "sensitivityOnlyFromExistingResults": false,
+    "printEvery": 10,
+    "figureDPI": 250
+  },
+  "top": {
+    "nTopCandidates": 4,
+    "preferTargetMeetingDesigns": true
+  },
+  "validated": {
+    "Rcoil_per_branch_Ohm": 10.2,
+    "Rshunt_Ohm": 0.2,
+    "RleadContact_Ohm": 0,
+    "emScaleFactor": 0.95171846960696926,
+    "coilConnection": "parallel_exact",
+    "pdeModelMode": "periodic_window",
+    "c_visc_Ns_per_m": 3.4,
+    "Fc_N": 0.95,
+    "m_ref_kg": 6.5,
+    "carriageLength_ref_m": 0.14
+  },
+  "sensitivityCases": [
+    {
+      "name": "nominal",
+      "emScaleMultiplier": 1,
+      "cViscMultiplier": 1,
+      "FcMultiplier": 1,
+      "RcoilMultiplier": 1,
+      "Fc_scaling_rule": "none"
+    },
+    {
+      "name": "low_EM_minus_5pct",
+      "emScaleMultiplier": 0.95,
+      "cViscMultiplier": 1,
+      "FcMultiplier": 1,
+      "RcoilMultiplier": 1,
+      "Fc_scaling_rule": "none"
+    },
+    {
+      "name": "high_mechanical_loss_plus_25pct",
+      "emScaleMultiplier": 1,
+      "cViscMultiplier": 1.25,
+      "FcMultiplier": 1.25,
+      "RcoilMultiplier": 1,
+      "Fc_scaling_rule": "none"
+    },
+    {
+      "name": "friction_scales_with_mass",
+      "emScaleMultiplier": 1,
+      "cViscMultiplier": 1,
+      "FcMultiplier": 1,
+      "RcoilMultiplier": 1,
+      "Fc_scaling_rule": "proportional_to_mass"
+    },
+    {
+      "name": "friction_scales_with_carriage_length",
+      "emScaleMultiplier": 1,
+      "cViscMultiplier": 1,
+      "FcMultiplier": 1,
+      "RcoilMultiplier": 1,
+      "Fc_scaling_rule": "proportional_to_carriage_length"
+    },
+    {
+      "name": "combined_pessimistic",
+      "emScaleMultiplier": 0.9,
+      "cViscMultiplier": 1.5,
+      "FcMultiplier": 1.5,
+      "RcoilMultiplier": 1.1,
+      "Fc_scaling_rule": "proportional_to_carriage_length"
+    }
+  ]
+}

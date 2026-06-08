@@ -1,0 +1,34 @@
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+.env
+
+# MATLAB
+*.asv
+*.m~
+slprj/
+*.mex*
+
+# PlatformIO / embedded build artifacts
+.pio/
+*.elf
+*.map
+*.bin
+*.o
+*.d
+*.a
+
+# Temporary/generated archives
+*.zip
+
+# Temporary files
+*.tmp

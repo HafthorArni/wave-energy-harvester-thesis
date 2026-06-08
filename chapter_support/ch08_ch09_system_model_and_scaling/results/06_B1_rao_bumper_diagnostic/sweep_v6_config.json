@@ -1,0 +1,443 @@
+{
+  "paths": {
+    "scriptDir": "C:\\Users\\user\\Desktop\\master_thesis\\code\\MATLAB\\chapter_8",
+    "outputBaseDir": "C:\\Users\\user\\Desktop\\master_thesis\\code\\MATLAB\\chapter_8\\output_scaled_sweep_ocean_v6",
+    "outputDir": "C:\\Users\\user\\Desktop\\master_thesis\\code\\MATLAB\\chapter_8\\output_scaled_sweep_ocean_v6\\run_20260512_054346",
+    "waveNcPath": "C:\\Users\\user\\Desktop\\master_thesis\\code\\MATLAB\\chapter_8\\AR_TS_MO_Surtseyjardufl.nc",
+    "emCalibrationJson": "C:\\Users\\user\\Desktop\\master_thesis\\code\\MATLAB\\chapter_8\\output_em_replay\\em_replay_calibration.json",
+    "coupledSummaryJson": "C:\\Users\\user\\Desktop\\master_thesis\\code\\MATLAB\\chapter_8\\output_coupled_validation_final_cycle_resolved\\coupled_validation_summary.json",
+    "pdeFieldDir": "C:\\Users\\user\\Desktop\\master_thesis\\code\\MATLAB\\chapter_8\\exports_pde",
+    "pdeCacheFolder": "C:\\Users\\user\\Desktop\\master_thesis\\code\\MATLAB\\chapter_8\\output_pde_cache",
+    "runtimeLogPath": "C:\\Users\\user\\Desktop\\master_thesis\\code\\MATLAB\\chapter_8\\output_scaled_sweep_ocean_v6\\run_20260512_054346\\runtime_log.txt",
+    "spectralCsv": "C:\\Users\\user\\Desktop\\master_thesis\\code\\MATLAB\\chapter_8\\output_scaled_sweep_ocean_v6\\run_20260512_054346\\spectral_screen_all_loads.csv",
+    "operationalCsv": "C:\\Users\\user\\Desktop\\master_thesis\\code\\MATLAB\\chapter_8\\output_scaled_sweep_ocean_v6\\run_20260512_054346\\operational_screen_per_seastate.csv",
+    "finalCsv": "C:\\Users\\user\\Desktop\\master_thesis\\code\\MATLAB\\chapter_8\\output_scaled_sweep_ocean_v6\\run_20260512_054346\\final_per_seastate.csv",
+    "raoCsv": "C:\\Users\\user\\Desktop\\master_thesis\\code\\MATLAB\\chapter_8\\output_scaled_sweep_ocean_v6\\run_20260512_054346\\rao_sensitivity_per_seastate.csv",
+    "k3Csv": "C:\\Users\\user\\Desktop\\master_thesis\\code\\MATLAB\\chapter_8\\output_scaled_sweep_ocean_v6\\run_20260512_054346\\k3_sensitivity_per_seastate.csv",
+    "bumperCsv": "C:\\Users\\user\\Desktop\\master_thesis\\code\\MATLAB\\chapter_8\\output_scaled_sweep_ocean_v6\\run_20260512_054346\\bumper_sensitivity_per_seastate.csv",
+    "stressCsv": "C:\\Users\\user\\Desktop\\master_thesis\\code\\MATLAB\\chapter_8\\output_scaled_sweep_ocean_v6\\run_20260512_054346\\stress_check_per_seastate.csv",
+    "paretoCsv": "C:\\Users\\user\\Desktop\\master_thesis\\code\\MATLAB\\chapter_8\\output_scaled_sweep_ocean_v6\\run_20260512_054346\\pareto_frontier.csv",
+    "regressionCsv": "C:\\Users\\user\\Desktop\\master_thesis\\code\\MATLAB\\chapter_8\\output_scaled_sweep_ocean_v6\\run_20260512_054346\\regression_check_results.csv"
+  },
+  "sea": {
+    "acceptedQcFlags": [
+      1,
+      2
+    ],
+    "HsRange_m": [
+      0.05,
+      25
+    ],
+    "TzRange_s": [
+      2,
+      25
+    ],
+    "HsBinEdges_m": [
+      0,
+      0.5,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      20,
+      25
+    ],
+    "TzBinEdges_s": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      18,
+      20,
+      25
+    ],
+    "nRepresentativeStates": 10,
+    "nTopFrequencyBins": 5,
+    "nTopEnergyBins": 5,
+    "nExtremeBins": 3,
+    "minExtremeBinProbability": 0.001,
+    "operationalHsLimit_m": 4
+  },
+  "wave": {
+    "spectrumType": "bretschneider",
+    "gammaJonswap": 3.3,
+    "Tp_over_Tz": 1.286,
+    "fMin_Hz": 0.025,
+    "fMax_Hz": 0.5,
+    "nFreq": 900,
+    "baseMotionScale": 1,
+    "removeMean": true,
+    "rescaleToHs": true
+  },
+  "buoy": {
+    "diameter_m": 0.4,
+    "addedMassCoeff_Ca": 1,
+    "zeta": 0.3,
+    "water_density_kg_per_m3": 1025,
+    "g_m_per_s2": 9.81,
+    "rao_model": "cylinder_2nd_order"
+  },
+  "design": {
+    "buoyStructuralMass_kg": 20,
+    "minStructuralReserve_kg": 15,
+    "coilPitch_m": 0.03,
+    "coilActiveLength_m": 0.027,
+    "endMargin_m": 0.05,
+    "k3_N_per_m3": 0,
+    "foldCoilOffsetsForPeriodicPde": true,
+    "prototypeNCoils": 3,
+    "prototypeCarriageLength_m": 0.14,
+    "nonActiveStructureMargin_m": 0.053000000000000019
+  },
+  "coil": {
+    "turnsPerCoil": 800,
+    "coilID_mm": 29.2,
+    "coilOD_mm": 45.8,
+    "coilActiveLength_mm": 27,
+    "coilRadialLayers": 16,
+    "coilAxialTurnsPerLayer": 50,
+    "magneticPeriod_m": 0.06
+  },
+  "validated": {
+    "Rcoil_per_branch_Ohm": 10.2,
+    "Rshunt_Ohm": 0.2,
+    "RleadContact_Ohm": 0,
+    "emScaleFactor": 0.95171846960696926,
+    "coilConnection_default": "parallel_exact",
+    "pdeModelMode": "periodic_window",
+    "c_visc_Ns_per_m": 3.4,
+    "Fc_N": 0.95,
+    "m_ref_kg": 6.5,
+    "carriageLength_ref_m": 0.14
+  },
+  "limits": {
+    "targetPower_W": 10,
+    "maxCoilCurrent_A": 5,
+    "packageLimits_m": [
+      1,
+      1.25,
+      1.5,
+      1.8,
+      2,
+      2.25,
+      2.5,
+      2.75,
+      3
+    ],
+    "referencePackage_m": 1.8
+  },
+  "sweep": {
+    "nCoilsGrid": [
+      3,
+      6,
+      9,
+      12,
+      15,
+      18
+    ],
+    "movingMassGrid_kg": [
+      25,
+      30,
+      35,
+      40,
+      50,
+      60
+    ],
+    "fnGrid_Hz": [
+      0.2,
+      0.25,
+      0.3,
+      0.35,
+      0.4,
+      0.45,
+      0.5,
+      0.55,
+      0.6,
+      0.7
+    ],
+    "RloadGrid_Ohm": [
+      3,
+      5,
+      7,
+      9,
+      12,
+      16,
+      21,
+      28,
+      38,
+      50,
+      70
+    ]
+  },
+  "scenarios": [
+    {
+      "name": "baseline",
+      "FcMul": 1,
+      "emMul": 1
+    },
+    {
+      "name": "improved_guidance",
+      "FcMul": 0.5,
+      "emMul": 1
+    },
+    {
+      "name": "low_friction",
+      "FcMul": 0.25,
+      "emMul": 1
+    },
+    {
+      "name": "em_sensitivity",
+      "FcMul": 0.5,
+      "emMul": 1.25
+    },
+    {
+      "name": "aspirational",
+      "FcMul": 0.25,
+      "emMul": 1.5
+    }
+  ],
+  "screen": {
+    "Kemf_ref_3coil_Vs_per_m": 14.34,
+    "qpp_from_qrms_factor": 5.5,
+    "packageClassEdges_m": [
+      0,
+      1,
+      1.25,
+      1.5,
+      1.8,
+      2,
+      2.25,
+      2.5,
+      2.75,
+      3,
+      null
+    ],
+    "packageClassLabels": [
+      "pkg_le_1p00",
+      "pkg_1p00_1p25",
+      "pkg_1p25_1p50",
+      "pkg_1p50_1p80",
+      "pkg_1p80_2p00",
+      "pkg_2p00_2p25",
+      "pkg_2p25_2p50",
+      "pkg_2p50_2p75",
+      "pkg_2p75_3p00",
+      "pkg_gt_3p00"
+    ],
+    "packageClassCounts": [
+      6,
+      6,
+      6,
+      12,
+      10,
+      10,
+      8,
+      8,
+      6,
+      2
+    ],
+    "keepTopUnconstrained": 4,
+    "targetTotalCandidates": 80
+  },
+  "operational": {
+    "dt_s": 0.006,
+    "evalTime_s": 192,
+    "warmupTime_s": 96,
+    "nSeeds": 2,
+    "useLoadSearch": false,
+    "R_load_range_Ohm": [
+      3,
+      5,
+      7,
+      9,
+      12,
+      16,
+      21,
+      28,
+      38,
+      50,
+      70
+    ]
+  },
+  "final": {
+    "runFinalRerun": true,
+    "nTopCandidates": 50,
+    "keepPerPackageClass": 4,
+    "dt_s": 0.005,
+    "evalTime_s": 400,
+    "warmupTime_s": 200,
+    "nSeeds": 5,
+    "useLoadSearch": false,
+    "R_load_range_Ohm": [
+      3,
+      5,
+      7,
+      9,
+      12,
+      16,
+      21,
+      28,
+      38,
+      50,
+      70
+    ],
+    "nTopForSensitivities": 8
+  },
+  "rao": {
+    "runSensitivity": true,
+    "variants": [
+      {
+        "label": "wave_follower",
+        "model": "wave_follower",
+        "zeta": null
+      },
+      {
+        "label": "rao_zeta_0p20",
+        "model": "cylinder_2nd_order",
+        "zeta": 0.2
+      },
+      {
+        "label": "rao_zeta_0p30_main",
+        "model": "cylinder_2nd_order",
+        "zeta": 0.3
+      },
+      {
+        "label": "rao_zeta_0p40",
+        "model": "cylinder_2nd_order",
+        "zeta": 0.4
+      }
+    ],
+    "nTopCandidates": 8,
+    "nSeeds": 3,
+    "dt_s": 0.005,
+    "evalTime_s": 384,
+    "warmupTime_s": 192
+  },
+  "k3sens": {
+    "runSensitivity": true,
+    "nTopCandidates": 6,
+    "nSeeds": 3,
+    "dt_s": 0.005,
+    "evalTime_s": 384,
+    "warmupTime_s": 192,
+    "variants": [
+      {
+        "label": "k3_off",
+        "qRef_m": null,
+        "cubicMultiplier": 0
+      },
+      {
+        "label": "k3_soft",
+        "qRef_m": 1.2,
+        "cubicMultiplier": 1
+      },
+      {
+        "label": "k3_medium",
+        "qRef_m": 0.9,
+        "cubicMultiplier": 1
+      },
+      {
+        "label": "k3_hard",
+        "qRef_m": 0.7,
+        "cubicMultiplier": 1
+      }
+    ]
+  },
+  "bumper": {
+    "runDiagnostic": true,
+    "nTopCandidates": 5,
+    "nSeeds": 3,
+    "dt_s": 0.004,
+    "evalTime_s": 384,
+    "warmupTime_s": 192,
+    "variants": [
+      {
+        "label": "bumper_off",
+        "qStop_m": null,
+        "kStop_N_per_m": 0,
+        "nStopExponent": 2,
+        "cStop_Ns_per_m": 0
+      },
+      {
+        "label": "bumper_soft",
+        "qStop_m": 0.7,
+        "kStop_N_per_m": 5000,
+        "nStopExponent": 2,
+        "cStop_Ns_per_m": 50
+      },
+      {
+        "label": "bumper_medium",
+        "qStop_m": 0.7,
+        "kStop_N_per_m": 15000,
+        "nStopExponent": 2,
+        "cStop_Ns_per_m": 150
+      },
+      {
+        "label": "bumper_hard",
+        "qStop_m": 0.7,
+        "kStop_N_per_m": 40000,
+        "nStopExponent": 2,
+        "cStop_Ns_per_m": 400
+      }
+    ]
+  },
+  "stress": {
+    "runCheck": true,
+    "nTopCandidates": 8,
+    "dt_s": 0.006,
+    "evalTime_s": 192,
+    "warmupTime_s": 96,
+    "nSeeds": 2,
+    "useLoadSearch": false,
+    "R_load_range_Ohm": [
+      3,
+      5,
+      7,
+      9,
+      12,
+      16,
+      21,
+      28,
+      38,
+      50,
+      70
+    ]
+  },
+  "regression": {
+    "runCheck": true,
+    "tolerance": 1E-9,
+    "nTestCases": 3
+  },
+  "execution": {
+    "useParallel": true,
+    "numWorkers": 8,
+    "prebuildPdeCaches": true,
+    "randomBaseSeed": 47281,
+    "figureDPI": 200,
+    "simulator_v6": "simulate_scaled_harvester_v6",
+    "simulator_orig": "simulate_scaled_harvester"
+  }
+}

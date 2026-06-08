@@ -1,0 +1,112 @@
+{
+  "inputRunDir": "C:\\Users\\user\\Desktop\\master_thesis\\code\\MATLAB\\chapter_8\\2_scaling\\sweeps\\output_scaled_sweep_ocean_v7\\run_20260513_155852",
+  "baseCandidateIDs": [
+    "LR00008",
+    "LR00001"
+  ],
+  "strictPackageCandidateIDs": [
+    "LR00008",
+    "LR00001"
+  ],
+  "strictPackageGrid_m": [],
+  "dt_s": 0.006,
+  "tuneSeeds": 1,
+  "screenSeeds": 2,
+  "finalSeeds": 5,
+  "warmupTime_s": 96,
+  "evalTime_s": 192,
+  "finalTuneLoadGrid_Ohm": [
+    1.5,
+    2.2,
+    3.3,
+    4.7,
+    6.8,
+    10,
+    15,
+    22,
+    33,
+    47,
+    68,
+    100,
+    150
+  ],
+  "dynamicScreenLoadFallback_Ohm": 50,
+  "emMultiplierGrid": [
+    1,
+    1.2,
+    1.4
+  ],
+  "dynamicPolicyNames": [
+    "velocity_smooth_hint",
+    "stroke_brake_hint",
+    "combined_hint",
+    "soft_bangbang_hint",
+    "velocity_smooth_scheduled",
+    "combined_scheduled"
+  ],
+  "maxFinalFixedCases": 2,
+  "maxFinalDynamicCombos": 0,
+  "useParallel": true,
+  "numWorkers": 8,
+  "chunkSize": 96,
+  "runSmokeTest": true,
+  "prebuildPdeCaches": true,
+  "maxCoilCurrent_A": 5,
+  "maxStopForce_N": 4000,
+  "maxAccel_mps2": 58.86,
+  "maxContactFraction": 0.25,
+  "targetPower_W": 10,
+  "randomBaseSeed": 47281,
+  "wave": {
+    "spectrumType": "bretschneider",
+    "fMin_Hz": 0.025,
+    "fMax_Hz": 1.2,
+    "nFreq": 420,
+    "Tp_over_Tz": 1.2859,
+    "gammaJonswap": 3.3,
+    "baseMotionScale": 1,
+    "removeMean": true,
+    "rescaleToHs": true
+  },
+  "policy": {
+    "alpha": 2.5,
+    "vRefMode": "design",
+    "vRefConstant_mps": 0.3,
+    "vRefStrokeFraction": 0.25,
+    "qBrakeFrac": 0.85,
+    "gammaBrake": 0.85,
+    "pBrake": 4,
+    "RminAbs_Ohm": 0.8,
+    "RmaxAbs_Ohm": 300,
+    "RminFracOfBase": 0.08,
+    "RmaxFracOfBase": 8,
+    "softBangbang_RlowFrac": 0.25,
+    "softBangbang_RhighFrac": 4,
+    "softBangbang_vThresh_mps": 0.15,
+    "softBangbang_vWidth_mps": 0.035
+  },
+  "validated": {
+    "coilConnection_default": "parallel_exact",
+    "pdeModelMode": "periodic_window",
+    "Rcoil_per_branch_Ohm": 10.2,
+    "Rshunt_Ohm": 0.2,
+    "RleadContact_Ohm": 0,
+    "emScaleFactor": 0.952,
+    "m_ref_kg": 6.5,
+    "carriageLength_ref_m": 0.14
+  },
+  "design": {
+    "endMargin_m": 0.05,
+    "k3_N_per_m3": 0
+  },
+  "saveFigures": true,
+  "figureDPI": 180,
+  "saveSelectedTimeTraces": false,
+  "nTraceCasesToSave": 8,
+  "traceDecimation": 5,
+  "scriptDir": "C:\\Users\\user\\Desktop\\master_thesis\\code\\MATLAB\\chapter_8\\2_scaling",
+  "pdeFieldDir": "C:\\Users\\user\\Desktop\\master_thesis\\code\\MATLAB\\chapter_8\\2_scaling\\exports_pde",
+  "outputRoot": "C:\\Users\\user\\Desktop\\master_thesis\\code\\MATLAB\\chapter_8\\2_scaling\\output_dynamic_load_strict_1p8_confirm_v1",
+  "outputDir": "C:\\Users\\user\\Desktop\\master_thesis\\code\\MATLAB\\chapter_8\\2_scaling\\output_dynamic_load_strict_1p8_confirm_v1\\run_20260515_034650",
+  "pdeCacheFolder": "C:\\Users\\user\\Desktop\\master_thesis\\code\\MATLAB\\chapter_8\\2_scaling\\output_dynamic_load_strict_1p8_confirm_v1\\run_20260515_034650\\pde_cache"
+}

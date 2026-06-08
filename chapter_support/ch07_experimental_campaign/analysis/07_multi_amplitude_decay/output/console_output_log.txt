@@ -1,0 +1,72 @@
+MULTI-AMPLITUDE OPEN-CIRCUIT FREE-DECAY ANALYSIS
+==============================================================================
+Script directory : chapter_support/ch07_experimental_campaign/analysis/07_multi_amplitude_decay
+Repository root : <repository-root>
+Data directory   : <repository-root>/experimental_data/multi_amplitude_free_decay
+Output directory : chapter_support/ch07_experimental_campaign/analysis/07_multi_amplitude_decay/output
+Moving mass      : 6.500 kg
+Electrical state : OPEN CIRCUIT (CSV rload/mode/p_bypass ignored)
+==============================================================================
+
+Amplitude group 5cm: 4 file(s)
+  feather_genmon_log_2026-05-05T16-12-38-281Z.csv: release=4.97 cm (final-ref 3.31 cm), f_n=0.953 Hz, zeta=0.2773, K=12.41, flag=marginal_few_extrema
+  feather_genmon_log_2026-05-05T16-12-59-775Z.csv: release=4.91 cm (final-ref 3.20 cm), f_n=0.981 Hz, zeta=0.2878, K=13.13, flag=marginal_few_extrema
+  feather_genmon_log_2026-05-05T16-13-22-690Z.csv: release=4.77 cm (final-ref 3.21 cm), f_n=0.938 Hz, zeta=0.2678, K=12.90, flag=marginal_few_extrema
+  feather_genmon_log_2026-05-05T16-14-09-448Z.csv: release=4.95 cm (final-ref 3.20 cm), f_n=0.980 Hz, zeta=0.2930, K=12.71, flag=marginal_few_extrema
+
+Amplitude group 10cm: 4 file(s)
+  feather_genmon_log_2026-05-05T16-09-12-864Z.csv: release=10.01 cm (final-ref 7.80 cm), f_n=0.834 Hz, zeta=0.1387, K=12.95, flag=ok
+  feather_genmon_log_2026-05-05T16-09-39-213Z.csv: release=9.79 cm (final-ref 7.49 cm), f_n=0.839 Hz, zeta=0.1501, K=13.47, flag=ok
+  feather_genmon_log_2026-05-05T16-10-02-057Z.csv: release=9.75 cm (final-ref 7.51 cm), f_n=0.829 Hz, zeta=0.1269, K=12.62, flag=ok
+  feather_genmon_log_2026-05-05T16-10-34-515Z.csv: release=8.99 cm (final-ref 6.92 cm), f_n=0.867 Hz, zeta=0.1499, K=13.63, flag=ok
+
+Amplitude group 15cm: 4 file(s)
+  feather_genmon_log_2026-05-05T16-06-15-754Z.csv: release=14.50 cm (final-ref 12.16 cm), f_n=0.828 Hz, zeta=0.1062, K=12.65, flag=ok
+  feather_genmon_log_2026-05-05T16-07-02-264Z.csv: release=14.41 cm (final-ref 12.29 cm), f_n=0.829 Hz, zeta=0.1043, K=12.42, flag=ok
+  feather_genmon_log_2026-05-05T16-07-32-515Z.csv: release=14.09 cm (final-ref 11.92 cm), f_n=0.834 Hz, zeta=0.1068, K=14.02, flag=ok
+  feather_genmon_log_2026-05-05T16-08-03-329Z.csv: release=15.03 cm (final-ref 12.79 cm), f_n=0.809 Hz, zeta=0.1100, K=12.58, flag=ok
+
+Amplitude group 20cm: 4 file(s)
+  feather_genmon_log_2026-05-05T16-03-21-593Z.csv: release=19.18 cm (final-ref 17.15 cm), f_n=0.829 Hz, zeta=0.0956, K=9.68, flag=ok
+  feather_genmon_log_2026-05-05T16-03-42-826Z.csv: release=19.05 cm (final-ref 17.12 cm), f_n=0.836 Hz, zeta=0.0962, K=12.14, flag=ok
+  feather_genmon_log_2026-05-05T16-04-07-351Z.csv: release=17.89 cm (final-ref 15.90 cm), f_n=0.841 Hz, zeta=0.0950, K=11.94, flag=ok
+  feather_genmon_log_2026-05-05T16-04-34-403Z.csv: release=20.18 cm (final-ref 18.01 cm), f_n=0.830 Hz, zeta=0.0868, K=13.78, flag=ok
+
+Amplitude group 25cm: 4 file(s)
+  feather_genmon_log_2026-05-05T16-00-28-628Z.csv: release=22.27 cm (final-ref 20.08 cm), f_n=0.831 Hz, zeta=0.0881, K=13.56, flag=ok
+  feather_genmon_log_2026-05-05T16-01-05-223Z.csv: release=23.22 cm (final-ref 21.25 cm), f_n=0.817 Hz, zeta=0.0852, K=11.30, flag=ok
+  feather_genmon_log_2026-05-05T16-01-33-990Z.csv: release=23.30 cm (final-ref 21.27 cm), f_n=0.819 Hz, zeta=0.0847, K=13.90, flag=ok
+  feather_genmon_log_2026-05-05T16-02-01-274Z.csv: release=22.78 cm (final-ref 20.64 cm), f_n=0.819 Hz, zeta=0.0885, K=12.46, flag=ok
+
+Saved tables:
+  → run_metrics.csv
+  → summary_by_amplitude.csv
+  → table_multi_amplitude_decay_summary.tex
+
+SUMMARY BY AMPLITUDE
+==============================================================================
+Nominal release  Runs Actual release [cm]        $f_d$ [Hz]        $f_n$ [Hz]         $\zeta$ [-] $c_\mathrm{oc}$ [N s m$^{-1}$] $K_\mathrm{emf}$ [V s m$^{-1}$]
+           5 cm     4     4.90 $\pm$ 0.09 0.924 $\pm$ 0.017 0.963 $\pm$ 0.021 0.2815 $\pm$ 0.0112               22.16 $\pm$ 1.35                12.79 $\pm$ 0.31
+          10 cm     4     9.63 $\pm$ 0.44 0.834 $\pm$ 0.016 0.842 $\pm$ 0.017 0.1414 $\pm$ 0.0110                9.74 $\pm$ 0.91                13.17 $\pm$ 0.47
+          15 cm     4    14.51 $\pm$ 0.39 0.820 $\pm$ 0.011 0.825 $\pm$ 0.011 0.1068 $\pm$ 0.0023                7.20 $\pm$ 0.10                12.92 $\pm$ 0.74
+          20 cm     4    19.08 $\pm$ 0.94 0.830 $\pm$ 0.005 0.834 $\pm$ 0.006 0.0934 $\pm$ 0.0044                6.36 $\pm$ 0.32                11.88 $\pm$ 1.68
+          25 cm     4    22.89 $\pm$ 0.47 0.819 $\pm$ 0.006 0.822 $\pm$ 0.006 0.0866 $\pm$ 0.0019                5.81 $\pm$ 0.16                12.80 $\pm$ 1.18
+==============================================================================
+
+Generating figures...
+  → fig_01_decay_traces_by_amplitude.png
+  marginal amplitude groups (excluded from fits): 5cm
+  Group-level C+V fit : c_visc = 2.89 ± 0.24 N s/m, F_c = 2.67 ± 0.14 N (R^2 = 0.995, n = 4)
+  → cycle_resolved_pairs.csv
+  → cycle_resolved_coulomb_viscous_fit.csv
+  → table_cycle_resolved_coulomb_viscous_fit.tex
+  Cycle-resolved fit : c_visc = 3.40 ± 0.15 N s/m, F_c = 0.95 ± 0.02 N (R^2 = 0.960, n_pairs = 75, n_runs = 16)
+  → fig_02_summary_vs_amplitude.png
+  → fig_03_representative_envelope_fits.png
+  → fig_04_voltage_speed_kemf.png
+  → fig_05_zero_drift_diagnostic.png
+  → fig_06_coulomb_viscous_decomposition.png
+  → fig_07_cycle_resolved_coulomb_fit.png
+
+Done.
+Output written to: experiments/analysis/07_multi_amplitude_decay/output

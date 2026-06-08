@@ -1,0 +1,14 @@
+SCALED DESIGN SWEEP v3 RUNTIME SUMMARY
+=======================================
+Created              : 11-May-2026 13:20:27
+Output folder        : <project-root>\output_scaled_sweep_v3_slow_6s_8s\run_20260511_035937
+Total runtime        : 9h 20m 49.7s
+Total runtime [h]    : 9.347
+Warm/cache runtime   : 45.7s
+Screen rows          : 432
+Long candidates      : 40
+Long result rows     : 40
+Feasible long rows   : 40
+Best screen power    : 4.4148 W
+Best long power      : 4.4786 W
+Best feasible long   : 4.4786 W

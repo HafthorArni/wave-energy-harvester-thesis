@@ -1,0 +1,7 @@
+final_combo_index,caseID,candidateID,scenario,screen_class,nCoils,movingMass_kg,fn_target_Hz,package_limit_m,R_load_hint_Ohm,policyName,baseMode,R_base_Ohm,R_load_Ohm,selection_source,screen_weighted_power_W,screen_controlled_weighted_power_W
+1,LR00001_original,LR00001,low_friction,strict_1p8m,12,40,0.45,1.8,50,scheduled_fixed,scheduled_by_sea_state_em_specific,-1,-1,allstate_scheduled_fixed_tuning,8.741098862481,8.741098862481
+2,LR00001_original,LR00001,low_friction,strict_1p8m,12,40,0.45,1.8,50,best_global_fixed,global_allstate_em_specific,-2,-2,allstate_global_fixed_tuning,8.59242165575612,8.59242165575612
+3,LR00008_original,LR00008,improved_guidance,strict_1p8m,9,40,0.5,1.8,34,scheduled_fixed,scheduled_by_sea_state_em_specific,-1,-1,allstate_scheduled_fixed_tuning,7.96788283788558,7.96788283788558
+4,LR00008_original,LR00008,improved_guidance,strict_1p8m,9,40,0.5,1.8,34,best_global_fixed,global_allstate_em_specific,-2,-2,allstate_global_fixed_tuning,8.29768378419609,7.57376907418747
+5,LR00001_original,LR00001,low_friction,strict_1p8m,12,40,0.45,1.8,50,baseline_hint_fixed,candidate_hint,50,50,baseline_reference,0,0
+6,LR00008_original,LR00008,improved_guidance,strict_1p8m,9,40,0.5,1.8,34,baseline_hint_fixed,candidate_hint,34,34,baseline_reference,0,0

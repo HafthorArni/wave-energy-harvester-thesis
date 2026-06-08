@@ -1,0 +1,37 @@
+[2026-05-12 01:53:03] ========== SCALED DESIGN OCEAN SWEEP v5 FINAL-ONLY RESUME START ==========
+[2026-05-12 01:53:03] Resume source: <project-root>\output_scaled_sweep_ocean_v5\run_20260512_003516
+[2026-05-12 01:53:03] Final-only candidates selected: 13
+[2026-05-12 01:53:03] Relaxed package limit used for selection: 2.50 m + 0.05 m tolerance
+[2026-05-12 01:53:03] Prebuilding PDE caches for final-only candidates...
+[2026-05-12 01:53:11] Built final wave cache in 7.6s.
+[2026-05-12 01:53:11] FINAL wave cache built: 10 sea states x 3 seeds = 30 records
+[2026-05-12 01:53:11] FINAL candidate 1/13: OC0134 | source=fixed_load_grid | N=6, m=40.0 kg, fn=0.500 Hz
+[2026-05-12 01:54:56]   Finished OC0134 in 1m 44.6s. Rows=30, best single-state P=9.729 W
+[2026-05-12 01:54:56] FINAL candidate 2/13: OC0150 | source=fixed_load_grid | N=6, m=40.0 kg, fn=0.500 Hz
+[2026-05-12 01:56:25]   Finished OC0150 in 1m 29.3s. Rows=30, best single-state P=9.481 W
+[2026-05-12 01:56:25] FINAL candidate 3/13: OC0208 | source=fixed_load_grid | N=6, m=40.0 kg, fn=0.500 Hz
+[2026-05-12 01:57:57]   Finished OC0208 in 1m 31.4s. Rows=30, best single-state P=10.701 W
+[2026-05-12 01:57:57] FINAL candidate 4/13: OC0210 | source=fixed_load_grid | N=6, m=40.0 kg, fn=0.500 Hz
+[2026-05-12 01:59:30]   Finished OC0210 in 1m 33.7s. Rows=30, best single-state P=10.381 W
+[2026-05-12 01:59:30] FINAL candidate 5/13: OC0159 | source=fixed_load_grid | N=12, m=40.0 kg, fn=0.500 Hz
+[2026-05-12 02:01:39]   Finished OC0159 in 2m 08.8s. Rows=30, best single-state P=11.334 W
+[2026-05-12 02:01:39] FINAL candidate 6/13: OC0096 | source=fixed_load_grid | N=9, m=40.0 kg, fn=0.500 Hz
+[2026-05-12 02:03:32]   Finished OC0096 in 1m 52.5s. Rows=30, best single-state P=11.115 W
+[2026-05-12 02:03:32] FINAL candidate 7/13: OC0102 | source=fixed_load_grid | N=9, m=40.0 kg, fn=0.500 Hz
+[2026-05-12 02:05:25]   Finished OC0102 in 1m 53.6s. Rows=30, best single-state P=10.788 W
+[2026-05-12 02:05:25] FINAL candidate 8/13: OC0109 | source=fixed_load_grid | N=9, m=40.0 kg, fn=0.500 Hz
+[2026-05-12 02:07:20]   Finished OC0109 in 1m 54.4s. Rows=30, best single-state P=10.138 W
+[2026-05-12 02:07:20] FINAL candidate 9/13: OC0081 | source=fixed_load_grid | N=9, m=40.0 kg, fn=0.400 Hz
+[2026-05-12 02:09:15]   Finished OC0081 in 1m 55.0s. Rows=30, best single-state P=18.720 W
+[2026-05-12 02:09:15] FINAL candidate 10/13: OC0090 | source=fixed_load_grid | N=9, m=40.0 kg, fn=0.400 Hz
+[2026-05-12 02:11:09]   Finished OC0090 in 1m 54.8s. Rows=30, best single-state P=18.315 W
+[2026-05-12 02:11:09] FINAL candidate 11/13: OC0156 | source=fixed_load_grid | N=9, m=30.0 kg, fn=0.500 Hz
+[2026-05-12 02:13:05]   Finished OC0156 in 1m 55.3s. Rows=30, best single-state P=8.287 W
+[2026-05-12 02:13:05] FINAL candidate 12/13: OC0126 | source=fixed_load_grid | N=9, m=30.0 kg, fn=0.400 Hz
+[2026-05-12 02:15:01]   Finished OC0126 in 1m 56.0s. Rows=30, best single-state P=14.914 W
+[2026-05-12 02:15:01] FINAL candidate 13/13: OC0133 | source=fixed_load_grid | N=9, m=30.0 kg, fn=0.400 Hz
+[2026-05-12 02:16:57]   Finished OC0133 in 1m 56.4s. Rows=30, best single-state P=14.479 W
+[2026-05-12 02:16:57] Final-only all-sea-state rerun finished in 23m 53.6s.
+[2026-05-12 02:16:57] ========== SCALED DESIGN OCEAN SWEEP v5 FINAL-ONLY RESUME FINISHED ==========
+[2026-05-12 02:16:57] Total runtime: 23m 54.1s
+[2026-05-12 02:16:57] Output folder: <project-root>\output_scaled_sweep_ocean_v5\run_20260512_015303

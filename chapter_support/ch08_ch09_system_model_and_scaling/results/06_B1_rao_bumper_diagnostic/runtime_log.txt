@@ -1,0 +1,460 @@
+[2026-05-12 05:43:46] ========== SCALED DESIGN OCEAN SWEEP v6 START ==========
+[2026-05-12 05:43:46] ========== STAGE R: SIMULATOR REGRESSION CHECK ==========
+[2026-05-12 05:44:04] Regression: max relative error across 3 test cases = 0.000e+00
+[2026-05-12 05:44:04] Regression check PASSED.
+[2026-05-12 05:44:04] ========== STAGE 0: SEA-STATE PROCESSING ==========
+[2026-05-12 05:44:05] QC-filtered samples: 120516, representative states: 10
+[2026-05-12 05:44:05] Operational reps: 6, stress reps: 4
+[2026-05-12 05:44:05] ========== STAGE 1: SPECTRAL SCREEN ==========
+[2026-05-12 05:44:15] Spectral rows: 19800
+[2026-05-12 05:44:16] Candidate shortlist: 76 (across 11 package classes)
+[2026-05-12 05:44:16] Prebuilding PDE caches for candidate coil counts...
+[2026-05-12 05:44:17] ========== STAGE 2: OPERATIONAL NONLINEAR SCREEN ==========
+[2026-05-12 05:44:17] OPERATIONAL candidate 1/76: OC0001 | low_friction | N=9, mC=60, mB=80, fn=0.35, R=70.0, variant=free_stroke
+[2026-05-12 05:45:03]   Finished OC0001 in 46.4s. Rows=12, best single-state P=72.217 W
+[2026-05-12 05:45:03] OPERATIONAL candidate 2/76: OC0002 | improved_guidance | N=9, mC=60, mB=80, fn=0.35, R=70.0, variant=free_stroke
+[2026-05-12 05:45:24]   Finished OC0002 in 20.7s. Rows=12, best single-state P=72.182 W
+[2026-05-12 05:45:24] OPERATIONAL candidate 3/76: OC0003 | baseline | N=9, mC=60, mB=80, fn=0.35, R=70.0, variant=free_stroke
+[2026-05-12 05:45:44]   Finished OC0003 in 20.6s. Rows=12, best single-state P=70.691 W
+[2026-05-12 05:45:44] OPERATIONAL candidate 4/76: OC0004 | aspirational | N=6, mC=60, mB=80, fn=0.35, R=70.0, variant=free_stroke
+[2026-05-12 05:46:02]   Finished OC0004 in 17.6s. Rows=12, best single-state P=90.238 W
+[2026-05-12 05:46:02] OPERATIONAL candidate 5/76: OC0005 | low_friction | N=15, mC=60, mB=80, fn=0.40, R=70.0, variant=free_stroke
+[2026-05-12 05:46:29]   Finished OC0005 in 26.7s. Rows=12, best single-state P=46.956 W
+[2026-05-12 05:46:29] OPERATIONAL candidate 6/76: OC0006 | improved_guidance | N=15, mC=60, mB=80, fn=0.40, R=70.0, variant=free_stroke
+[2026-05-12 05:46:56]   Finished OC0006 in 27.0s. Rows=12, best single-state P=46.385 W
+[2026-05-12 05:46:56] OPERATIONAL candidate 7/76: OC0007 | em_sensitivity | N=12, mC=60, mB=80, fn=0.40, R=70.0, variant=free_stroke
+[2026-05-12 05:47:20]   Finished OC0007 in 23.9s. Rows=12, best single-state P=58.169 W
+[2026-05-12 05:47:20] OPERATIONAL candidate 8/76: OC0008 | baseline | N=15, mC=60, mB=80, fn=0.40, R=70.0, variant=free_stroke
+[2026-05-12 05:47:47]   Finished OC0008 in 27.2s. Rows=12, best single-state P=45.850 W
+[2026-05-12 05:47:47] OPERATIONAL candidate 9/76: OC0009 | low_friction | N=18, mC=60, mB=80, fn=0.30, R=70.0, variant=free_stroke
+[2026-05-12 05:48:18]   Finished OC0009 in 31.0s. Rows=12, best single-state P=53.676 W
+[2026-05-12 05:48:18] OPERATIONAL candidate 10/76: OC0010 | improved_guidance | N=18, mC=60, mB=80, fn=0.30, R=70.0, variant=free_stroke
+[2026-05-12 05:48:49]   Finished OC0010 in 30.9s. Rows=12, best single-state P=53.283 W
+[2026-05-12 05:48:49] OPERATIONAL candidate 11/76: OC0011 | aspirational | N=12, mC=60, mB=80, fn=0.30, R=70.0, variant=free_stroke
+[2026-05-12 05:49:13]   Finished OC0011 in 24.2s. Rows=12, best single-state P=74.440 W
+[2026-05-12 05:49:13] OPERATIONAL candidate 12/76: OC0012 | low_friction | N=18, mC=60, mB=80, fn=0.35, R=70.0, variant=free_stroke
+[2026-05-12 05:49:44]   Finished OC0012 in 30.8s. Rows=12, best single-state P=73.950 W
+[2026-05-12 05:49:44] OPERATIONAL candidate 13/76: OC0013 | aspirational | N=12, mC=60, mB=80, fn=0.35, R=70.0, variant=free_stroke
+[2026-05-12 05:50:08]   Finished OC0013 in 24.2s. Rows=12, best single-state P=92.147 W
+[2026-05-12 05:50:08] OPERATIONAL candidate 14/76: OC0014 | improved_guidance | N=18, mC=60, mB=80, fn=0.35, R=70.0, variant=free_stroke
+[2026-05-12 05:50:39]   Finished OC0014 in 31.2s. Rows=12, best single-state P=72.398 W
+[2026-05-12 05:50:39] OPERATIONAL candidate 15/76: OC0015 | baseline | N=18, mC=60, mB=80, fn=0.35, R=70.0, variant=free_stroke
+[2026-05-12 05:51:10]   Finished OC0015 in 31.2s. Rows=12, best single-state P=71.811 W
+[2026-05-12 05:51:10] OPERATIONAL candidate 16/76: OC0016 | em_sensitivity | N=15, mC=60, mB=80, fn=0.30, R=70.0, variant=free_stroke
+[2026-05-12 05:51:38]   Finished OC0016 in 28.0s. Rows=12, best single-state P=65.420 W
+[2026-05-12 05:51:38] OPERATIONAL candidate 17/76: OC0017 | em_sensitivity | N=15, mC=60, mB=80, fn=0.35, R=70.0, variant=free_stroke
+[2026-05-12 05:52:06]   Finished OC0017 in 28.0s. Rows=12, best single-state P=84.443 W
+[2026-05-12 05:52:06] OPERATIONAL candidate 18/76: OC0018 | aspirational | N=9, mC=60, mB=80, fn=0.45, R=70.0, variant=free_stroke
+[2026-05-12 05:52:28]   Finished OC0018 in 21.3s. Rows=12, best single-state P=59.990 W
+[2026-05-12 05:52:28] OPERATIONAL candidate 19/76: OC0019 | low_friction | N=18, mC=60, mB=80, fn=0.40, R=70.0, variant=free_stroke
+[2026-05-12 05:53:00]   Finished OC0019 in 31.8s. Rows=12, best single-state P=46.368 W
+[2026-05-12 05:53:00] OPERATIONAL candidate 20/76: OC0020 | aspirational | N=12, mC=60, mB=80, fn=0.40, R=70.0, variant=free_stroke
+[2026-05-12 05:53:24]   Finished OC0020 in 24.9s. Rows=12, best single-state P=69.033 W
+[2026-05-12 05:53:24] OPERATIONAL candidate 21/76: OC0021 | improved_guidance | N=18, mC=60, mB=80, fn=0.40, R=70.0, variant=free_stroke
+[2026-05-12 05:53:56]   Finished OC0021 in 31.9s. Rows=12, best single-state P=46.583 W
+[2026-05-12 05:53:56] OPERATIONAL candidate 22/76: OC0022 | baseline | N=18, mC=60, mB=80, fn=0.40, R=70.0, variant=free_stroke
+[2026-05-12 05:54:28]   Finished OC0022 in 31.7s. Rows=12, best single-state P=45.642 W
+[2026-05-12 05:54:28] OPERATIONAL candidate 23/76: OC0023 | low_friction | N=15, mC=60, mB=80, fn=0.45, R=70.0, variant=free_stroke
+[2026-05-12 05:54:57]   Finished OC0023 in 28.5s. Rows=12, best single-state P=46.505 W
+[2026-05-12 05:54:57] OPERATIONAL candidate 24/76: OC0024 | improved_guidance | N=15, mC=60, mB=80, fn=0.45, R=70.0, variant=free_stroke
+[2026-05-12 05:55:25]   Finished OC0024 in 28.5s. Rows=12, best single-state P=46.778 W
+[2026-05-12 05:55:25] OPERATIONAL candidate 25/76: OC0025 | em_sensitivity | N=15, mC=60, mB=80, fn=0.40, R=70.0, variant=free_stroke
+[2026-05-12 05:55:54]   Finished OC0025 in 28.6s. Rows=12, best single-state P=58.967 W
+[2026-05-12 05:55:54] OPERATIONAL candidate 26/76: OC0026 | em_sensitivity | N=12, mC=60, mB=80, fn=0.45, R=70.0, variant=free_stroke
+[2026-05-12 05:56:19]   Finished OC0026 in 25.5s. Rows=12, best single-state P=53.757 W
+[2026-05-12 05:56:19] OPERATIONAL candidate 27/76: OC0027 | aspirational | N=15, mC=60, mB=80, fn=0.30, R=70.0, variant=free_stroke
+[2026-05-12 05:56:48]   Finished OC0027 in 28.6s. Rows=12, best single-state P=73.129 W
+[2026-05-12 05:56:48] OPERATIONAL candidate 28/76: OC0028 | aspirational | N=15, mC=60, mB=80, fn=0.35, R=70.0, variant=free_stroke
+[2026-05-12 05:57:16]   Finished OC0028 in 28.7s. Rows=12, best single-state P=91.605 W
+[2026-05-12 05:57:16] OPERATIONAL candidate 29/76: OC0029 | em_sensitivity | N=18, mC=60, mB=80, fn=0.35, R=70.0, variant=free_stroke
+[2026-05-12 05:57:49]   Finished OC0029 in 32.0s. Rows=12, best single-state P=83.791 W
+[2026-05-12 05:57:49] OPERATIONAL candidate 30/76: OC0030 | low_friction | N=18, mC=60, mB=80, fn=0.45, R=70.0, variant=free_stroke
+[2026-05-12 05:58:21]   Finished OC0030 in 32.3s. Rows=12, best single-state P=46.862 W
+[2026-05-12 05:58:21] OPERATIONAL candidate 31/76: OC0031 | improved_guidance | N=18, mC=60, mB=80, fn=0.45, R=70.0, variant=free_stroke
+[2026-05-12 05:58:53]   Finished OC0031 in 32.1s. Rows=12, best single-state P=46.014 W
+[2026-05-12 05:58:53] OPERATIONAL candidate 32/76: OC0032 | aspirational | N=12, mC=60, mB=80, fn=0.45, R=70.0, variant=free_stroke
+[2026-05-12 05:59:18]   Finished OC0032 in 25.2s. Rows=12, best single-state P=60.148 W
+[2026-05-12 05:59:18] OPERATIONAL candidate 33/76: OC0033 | baseline | N=18, mC=60, mB=80, fn=0.45, R=70.0, variant=free_stroke
+[2026-05-12 05:59:50]   Finished OC0033 in 32.2s. Rows=12, best single-state P=45.839 W
+[2026-05-12 05:59:50] OPERATIONAL candidate 34/76: OC0034 | em_sensitivity | N=15, mC=60, mB=80, fn=0.45, R=70.0, variant=free_stroke
+[2026-05-12 06:00:19]   Finished OC0034 in 28.7s. Rows=12, best single-state P=54.536 W
+[2026-05-12 06:00:19] OPERATIONAL candidate 35/76: OC0035 | aspirational | N=12, mC=50, mB=70, fn=0.35, R=70.0, variant=free_stroke
+[2026-05-12 06:00:46]   Finished OC0035 in 27.2s. Rows=12, best single-state P=68.014 W
+[2026-05-12 06:00:46] OPERATIONAL candidate 36/76: OC0036 | aspirational | N=15, mC=60, mB=80, fn=0.40, R=70.0, variant=free_stroke
+[2026-05-12 06:01:17]   Finished OC0036 in 30.6s. Rows=12, best single-state P=69.510 W
+[2026-05-12 06:01:17] OPERATIONAL candidate 37/76: OC0037 | em_sensitivity | N=18, mC=60, mB=80, fn=0.40, R=70.0, variant=free_stroke
+[2026-05-12 06:01:49]   Finished OC0037 in 32.6s. Rows=12, best single-state P=58.421 W
+[2026-05-12 06:01:49] OPERATIONAL candidate 38/76: OC0038 | aspirational | N=15, mC=60, mB=80, fn=0.45, R=70.0, variant=free_stroke
+[2026-05-12 06:02:19]   Finished OC0038 in 29.3s. Rows=12, best single-state P=61.070 W
+[2026-05-12 06:02:19] OPERATIONAL candidate 39/76: OC0039 | em_sensitivity | N=18, mC=60, mB=80, fn=0.45, R=70.0, variant=free_stroke
+[2026-05-12 06:02:51]   Finished OC0039 in 32.6s. Rows=12, best single-state P=54.224 W
+[2026-05-12 06:02:51] OPERATIONAL candidate 40/76: OC0040 | aspirational | N=18, mC=60, mB=80, fn=0.30, R=70.0, variant=free_stroke
+[2026-05-12 06:03:26]   Finished OC0040 in 34.4s. Rows=12, best single-state P=74.802 W
+[2026-05-12 06:03:26] OPERATIONAL candidate 41/76: OC0041 | aspirational | N=18, mC=60, mB=80, fn=0.25, R=70.0, variant=free_stroke
+[2026-05-12 06:04:09]   Finished OC0041 in 42.9s. Rows=12, best single-state P=70.736 W
+[2026-05-12 06:04:09] OPERATIONAL candidate 42/76: OC0042 | aspirational | N=18, mC=60, mB=80, fn=0.20, R=70.0, variant=free_stroke
+[2026-05-12 06:04:51]   Finished OC0042 in 42.3s. Rows=12, best single-state P=52.602 W
+[2026-05-12 06:04:51] OPERATIONAL candidate 43/76: OC0043 | aspirational | N=18, mC=60, mB=80, fn=0.35, R=70.0, variant=free_stroke
+[2026-05-12 06:05:34]   Finished OC0043 in 42.6s. Rows=12, best single-state P=92.520 W
+[2026-05-12 06:05:34] OPERATIONAL candidate 44/76: OC0044 | aspirational | N=12, mC=50, mB=70, fn=0.45, R=70.0, variant=free_stroke
+[2026-05-12 06:06:09]   Finished OC0044 in 35.3s. Rows=12, best single-state P=51.992 W
+[2026-05-12 06:06:09] OPERATIONAL candidate 45/76: OC0045 | low_friction | N=18, mC=60, mB=80, fn=0.50, R=70.0, variant=free_stroke
+[2026-05-12 06:06:53]   Finished OC0045 in 44.2s. Rows=12, best single-state P=20.243 W
+[2026-05-12 06:06:53] OPERATIONAL candidate 46/76: OC0046 | improved_guidance | N=18, mC=60, mB=80, fn=0.50, R=70.0, variant=free_stroke
+[2026-05-12 06:07:37]   Finished OC0046 in 43.7s. Rows=12, best single-state P=19.928 W
+[2026-05-12 06:07:37] OPERATIONAL candidate 47/76: OC0047 | aspirational | N=12, mC=60, mB=80, fn=0.50, R=70.0, variant=free_stroke
+[2026-05-12 06:08:11]   Finished OC0047 in 34.1s. Rows=12, best single-state P=26.905 W
+[2026-05-12 06:08:11] OPERATIONAL candidate 48/76: OC0048 | aspirational | N=15, mC=50, mB=70, fn=0.30, R=70.0, variant=free_stroke
+[2026-05-12 06:08:50]   Finished OC0048 in 38.7s. Rows=12, best single-state P=55.612 W
+[2026-05-12 06:08:50] OPERATIONAL candidate 49/76: OC0049 | aspirational | N=18, mC=60, mB=80, fn=0.40, R=70.0, variant=free_stroke
+[2026-05-12 06:09:33]   Finished OC0049 in 43.6s. Rows=12, best single-state P=70.404 W
+[2026-05-12 06:09:33] OPERATIONAL candidate 50/76: OC0050 | aspirational | N=15, mC=50, mB=70, fn=0.40, R=70.0, variant=free_stroke
+[2026-05-12 06:10:13]   Finished OC0050 in 39.4s. Rows=12, best single-state P=55.819 W
+[2026-05-12 06:10:13] OPERATIONAL candidate 51/76: OC0051 | aspirational | N=15, mC=60, mB=80, fn=0.50, R=70.0, variant=free_stroke
+[2026-05-12 06:10:52]   Finished OC0051 in 39.3s. Rows=12, best single-state P=26.210 W
+[2026-05-12 06:10:52] OPERATIONAL candidate 52/76: OC0052 | em_sensitivity | N=18, mC=60, mB=80, fn=0.50, R=70.0, variant=free_stroke
+[2026-05-12 06:11:34]   Finished OC0052 in 41.7s. Rows=12, best single-state P=23.612 W
+[2026-05-12 06:11:34] OPERATIONAL candidate 53/76: OC0053 | aspirational | N=18, mC=60, mB=80, fn=0.45, R=70.0, variant=free_stroke
+[2026-05-12 06:12:16]   Finished OC0053 in 42.0s. Rows=12, best single-state P=60.367 W
+[2026-05-12 06:12:16] OPERATIONAL candidate 54/76: OC0054 | aspirational | N=12, mC=50, mB=70, fn=0.50, R=70.0, variant=free_stroke
+[2026-05-12 06:12:50]   Finished OC0054 in 34.9s. Rows=12, best single-state P=25.801 W
+[2026-05-12 06:12:50] OPERATIONAL candidate 55/76: OC0055 | aspirational | N=15, mC=50, mB=70, fn=0.45, R=70.0, variant=free_stroke
+[2026-05-12 06:13:28]   Finished OC0055 in 37.6s. Rows=12, best single-state P=53.035 W
+[2026-05-12 06:13:28] OPERATIONAL candidate 56/76: OC0056 | em_sensitivity | N=18, mC=50, mB=70, fn=0.45, R=70.0, variant=free_stroke
+[2026-05-12 06:14:10]   Finished OC0056 in 42.0s. Rows=12, best single-state P=47.250 W
+[2026-05-12 06:14:10] OPERATIONAL candidate 57/76: OC0057 | em_sensitivity | N=15, mC=50, mB=70, fn=0.50, R=70.0, variant=free_stroke
+[2026-05-12 06:14:48]   Finished OC0057 in 37.8s. Rows=12, best single-state P=23.446 W
+[2026-05-12 06:14:48] OPERATIONAL candidate 58/76: OC0058 | aspirational | N=12, mC=40, mB=60, fn=0.40, R=70.0, variant=free_stroke
+[2026-05-12 06:15:23]   Finished OC0058 in 34.6s. Rows=12, best single-state P=39.787 W
+[2026-05-12 06:15:23] OPERATIONAL candidate 59/76: OC0059 | aspirational | N=15, mC=60, mB=80, fn=0.55, R=70.0, variant=free_stroke
+[2026-05-12 06:16:02]   Finished OC0059 in 39.4s. Rows=12, best single-state P=2.996 W
+[2026-05-12 06:16:02] OPERATIONAL candidate 60/76: OC0060 | aspirational | N=9, mC=60, mB=80, fn=0.55, R=38.0, variant=free_stroke
+[2026-05-12 06:16:31]   Finished OC0060 in 28.8s. Rows=12, best single-state P=5.103 W
+[2026-05-12 06:16:31] OPERATIONAL candidate 61/76: OC0061 | aspirational | N=18, mC=50, mB=70, fn=0.45, R=70.0, variant=free_stroke
+[2026-05-12 06:17:15]   Finished OC0061 in 44.0s. Rows=12, best single-state P=52.237 W
+[2026-05-12 06:17:15] OPERATIONAL candidate 62/76: OC0062 | aspirational | N=18, mC=60, mB=80, fn=0.55, R=70.0, variant=free_stroke
+[2026-05-12 06:17:58]   Finished OC0062 in 43.6s. Rows=12, best single-state P=3.006 W
+[2026-05-12 06:17:58] OPERATIONAL candidate 63/76: OC0063 | aspirational | N=12, mC=50, mB=70, fn=0.55, R=70.0, variant=free_stroke
+[2026-05-12 06:18:33]   Finished OC0063 in 35.0s. Rows=12, best single-state P=3.315 W
+[2026-05-12 06:18:33] OPERATIONAL candidate 64/76: OC0064 | low_friction | N=9, mC=60, mB=80, fn=0.55, R=16.0, variant=free_stroke
+[2026-05-12 06:19:04]   Finished OC0064 in 30.4s. Rows=12, best single-state P=4.914 W
+[2026-05-12 06:19:04] OPERATIONAL candidate 65/76: OC0065 | aspirational | N=12, mC=60, mB=80, fn=0.60, R=38.0, variant=free_stroke
+[2026-05-12 06:19:37]   Finished OC0065 in 33.5s. Rows=12, best single-state P=2.222 W
+[2026-05-12 06:19:37] OPERATIONAL candidate 66/76: OC0066 | em_sensitivity | N=12, mC=60, mB=80, fn=0.60, R=28.0, variant=free_stroke
+[2026-05-12 06:20:10]   Finished OC0066 in 33.1s. Rows=12, best single-state P=2.056 W
+[2026-05-12 06:20:10] OPERATIONAL candidate 67/76: OC0067 | aspirational | N=9, mC=60, mB=80, fn=0.60, R=21.0, variant=free_stroke
+[2026-05-12 06:20:39]   Finished OC0067 in 28.4s. Rows=12, best single-state P=3.690 W
+[2026-05-12 06:20:39] OPERATIONAL candidate 68/76: OC0068 | aspirational | N=12, mC=50, mB=70, fn=0.60, R=50.0, variant=free_stroke
+[2026-05-12 06:21:13]   Finished OC0068 in 34.8s. Rows=12, best single-state P=1.793 W
+[2026-05-12 06:21:13] OPERATIONAL candidate 69/76: OC0069 | em_sensitivity | N=9, mC=60, mB=80, fn=0.60, R=16.0, variant=free_stroke
+[2026-05-12 06:21:44]   Finished OC0069 in 30.0s. Rows=12, best single-state P=3.254 W
+[2026-05-12 06:21:44] OPERATIONAL candidate 70/76: OC0070 | low_friction | N=12, mC=50, mB=70, fn=0.60, R=21.0, variant=free_stroke
+[2026-05-12 06:22:18]   Finished OC0070 in 34.8s. Rows=12, best single-state P=1.794 W
+[2026-05-12 06:22:18] OPERATIONAL candidate 71/76: OC0071 | aspirational | N=12, mC=60, mB=80, fn=0.70, R=21.0, variant=free_stroke
+[2026-05-12 06:22:54]   Finished OC0071 in 35.3s. Rows=12, best single-state P=1.306 W
+[2026-05-12 06:22:54] OPERATIONAL candidate 72/76: OC0072 | em_sensitivity | N=12, mC=60, mB=80, fn=0.70, R=16.0, variant=free_stroke
+[2026-05-12 06:23:26]   Finished OC0072 in 32.7s. Rows=12, best single-state P=1.157 W
+[2026-05-12 06:23:26] OPERATIONAL candidate 73/76: OC0073 | aspirational | N=12, mC=50, mB=70, fn=0.70, R=28.0, variant=free_stroke
+[2026-05-12 06:24:01]   Finished OC0073 in 34.9s. Rows=12, best single-state P=1.030 W
+[2026-05-12 06:24:01] OPERATIONAL candidate 74/76: OC0074 | aspirational | N=9, mC=60, mB=80, fn=0.70, R=12.0, variant=free_stroke
+[2026-05-12 06:24:32]   Finished OC0074 in 30.5s. Rows=12, best single-state P=2.019 W
+[2026-05-12 06:24:32] OPERATIONAL candidate 75/76: OC0075 | em_sensitivity | N=12, mC=50, mB=70, fn=0.70, R=21.0, variant=free_stroke
+[2026-05-12 06:25:07]   Finished OC0075 in 34.9s. Rows=12, best single-state P=0.931 W
+[2026-05-12 06:25:07] OPERATIONAL candidate 76/76: OC0076 | em_sensitivity | N=9, mC=60, mB=80, fn=0.70, R=9.0, variant=free_stroke
+[2026-05-12 06:25:37]   Finished OC0076 in 30.0s. Rows=12, best single-state P=1.756 W
+[2026-05-12 06:25:37] Operational rows: 912, candidates aggregated: 76
+[2026-05-12 06:25:37] ========== STAGE 3: FINAL ALL-SEA-STATE RERUN ==========
+[2026-05-12 06:25:37] Final candidates selected: 50
+[2026-05-12 06:25:37] FINAL candidate 1/50: OC0074 | aspirational | N=9, mC=60, mB=80, fn=0.70, R=12.0, variant=free_stroke
+[2026-05-12 06:30:14]   Finished OC0074 in 4m 37.1s. Rows=50, best single-state P=2.350 W
+[2026-05-12 06:30:14] FINAL candidate 2/50: OC0076 | em_sensitivity | N=9, mC=60, mB=80, fn=0.70, R=9.0, variant=free_stroke
+[2026-05-12 06:34:34]   Finished OC0076 in 4m 20.0s. Rows=50, best single-state P=2.044 W
+[2026-05-12 06:34:34] FINAL candidate 3/50: OC0073 | aspirational | N=12, mC=50, mB=70, fn=0.70, R=28.0, variant=free_stroke
+[2026-05-12 06:39:54]   Finished OC0073 in 5m 20.2s. Rows=50, best single-state P=1.211 W
+[2026-05-12 06:39:54] FINAL candidate 4/50: OC0075 | em_sensitivity | N=12, mC=50, mB=70, fn=0.70, R=21.0, variant=free_stroke
+[2026-05-12 06:45:10]   Finished OC0075 in 5m 15.3s. Rows=50, best single-state P=1.096 W
+[2026-05-12 06:45:10] FINAL candidate 5/50: OC0071 | aspirational | N=12, mC=60, mB=80, fn=0.70, R=21.0, variant=free_stroke
+[2026-05-12 06:50:30]   Finished OC0071 in 5m 20.6s. Rows=50, best single-state P=1.519 W
+[2026-05-12 06:50:30] FINAL candidate 6/50: OC0072 | em_sensitivity | N=12, mC=60, mB=80, fn=0.70, R=16.0, variant=free_stroke
+[2026-05-12 06:55:34]   Finished OC0072 in 5m 04.1s. Rows=50, best single-state P=1.345 W
+[2026-05-12 06:55:34] FINAL candidate 7/50: OC0067 | aspirational | N=9, mC=60, mB=80, fn=0.60, R=21.0, variant=free_stroke
+[2026-05-12 06:59:56]   Finished OC0067 in 4m 21.8s. Rows=50, best single-state P=4.383 W
+[2026-05-12 06:59:56] FINAL candidate 8/50: OC0069 | em_sensitivity | N=9, mC=60, mB=80, fn=0.60, R=16.0, variant=free_stroke
+[2026-05-12 07:04:18]   Finished OC0069 in 4m 21.8s. Rows=50, best single-state P=3.866 W
+[2026-05-12 07:04:18] FINAL candidate 9/50: OC0065 | aspirational | N=12, mC=60, mB=80, fn=0.60, R=38.0, variant=free_stroke
+[2026-05-12 07:09:21]   Finished OC0065 in 5m 02.8s. Rows=50, best single-state P=2.642 W
+[2026-05-12 07:09:21] FINAL candidate 10/50: OC0066 | em_sensitivity | N=12, mC=60, mB=80, fn=0.60, R=28.0, variant=free_stroke
+[2026-05-12 07:14:23]   Finished OC0066 in 5m 02.4s. Rows=50, best single-state P=2.444 W
+[2026-05-12 07:14:23] FINAL candidate 11/50: OC0060 | aspirational | N=9, mC=60, mB=80, fn=0.55, R=38.0, variant=free_stroke
+[2026-05-12 07:18:46]   Finished OC0060 in 4m 22.6s. Rows=50, best single-state P=6.186 W
+[2026-05-12 07:18:46] FINAL candidate 12/50: OC0064 | low_friction | N=9, mC=60, mB=80, fn=0.55, R=16.0, variant=free_stroke
+[2026-05-12 07:23:07]   Finished OC0064 in 4m 21.4s. Rows=50, best single-state P=5.957 W
+[2026-05-12 07:23:07] FINAL candidate 13/50: OC0063 | aspirational | N=12, mC=50, mB=70, fn=0.55, R=70.0, variant=free_stroke
+[2026-05-12 07:28:28]   Finished OC0063 in 5m 20.9s. Rows=50, best single-state P=3.882 W
+[2026-05-12 07:28:28] FINAL candidate 14/50: OC0062 | aspirational | N=18, mC=60, mB=80, fn=0.55, R=70.0, variant=free_stroke
+[2026-05-12 07:35:12]   Finished OC0062 in 6m 43.5s. Rows=50, best single-state P=3.608 W
+[2026-05-12 07:35:12] FINAL candidate 15/50: OC0059 | aspirational | N=15, mC=60, mB=80, fn=0.55, R=70.0, variant=free_stroke
+[2026-05-12 07:40:57]   Finished OC0059 in 5m 45.4s. Rows=50, best single-state P=3.595 W
+[2026-05-12 07:40:57] FINAL candidate 16/50: OC0028 | aspirational | N=15, mC=60, mB=80, fn=0.35, R=70.0, variant=free_stroke
+[2026-05-12 07:46:45]   Finished OC0028 in 5m 47.7s. Rows=50, best single-state P=89.456 W
+[2026-05-12 07:46:45] FINAL candidate 17/50: OC0043 | aspirational | N=18, mC=60, mB=80, fn=0.35, R=70.0, variant=free_stroke
+[2026-05-12 07:53:13]   Finished OC0043 in 6m 28.0s. Rows=50, best single-state P=88.867 W
+[2026-05-12 07:53:13] FINAL candidate 18/50: OC0013 | aspirational | N=12, mC=60, mB=80, fn=0.35, R=70.0, variant=free_stroke
+[2026-05-12 07:58:18]   Finished OC0013 in 5m 05.1s. Rows=50, best single-state P=89.290 W
+[2026-05-12 07:58:18] FINAL candidate 19/50: OC0004 | aspirational | N=6, mC=60, mB=80, fn=0.35, R=70.0, variant=free_stroke
+[2026-05-12 08:01:59]   Finished OC0004 in 3m 40.5s. Rows=50, best single-state P=87.622 W
+[2026-05-12 08:01:59] FINAL candidate 20/50: OC0029 | em_sensitivity | N=18, mC=60, mB=80, fn=0.35, R=70.0, variant=free_stroke
+[2026-05-12 08:08:32]   Finished OC0029 in 6m 33.8s. Rows=50, best single-state P=80.412 W
+[2026-05-12 08:08:32] FINAL candidate 21/50: OC0017 | em_sensitivity | N=15, mC=60, mB=80, fn=0.35, R=70.0, variant=free_stroke
+[2026-05-12 08:14:20]   Finished OC0017 in 5m 47.5s. Rows=50, best single-state P=79.660 W
+[2026-05-12 08:14:20] FINAL candidate 22/50: OC0049 | aspirational | N=18, mC=60, mB=80, fn=0.40, R=70.0, variant=free_stroke
+[2026-05-12 08:20:49]   Finished OC0049 in 6m 28.9s. Rows=50, best single-state P=104.078 W
+[2026-05-12 08:20:49] FINAL candidate 23/50: OC0020 | aspirational | N=12, mC=60, mB=80, fn=0.40, R=70.0, variant=free_stroke
+[2026-05-12 08:25:54]   Finished OC0020 in 5m 05.4s. Rows=50, best single-state P=104.023 W
+[2026-05-12 08:25:54] FINAL candidate 24/50: OC0036 | aspirational | N=15, mC=60, mB=80, fn=0.40, R=70.0, variant=free_stroke
+[2026-05-12 08:31:43]   Finished OC0036 in 5m 49.3s. Rows=50, best single-state P=104.055 W
+[2026-05-12 08:31:44] FINAL candidate 25/50: OC0035 | aspirational | N=12, mC=50, mB=70, fn=0.35, R=70.0, variant=free_stroke
+[2026-05-12 08:37:08]   Finished OC0035 in 5m 24.8s. Rows=50, best single-state P=66.007 W
+[2026-05-12 08:37:08] FINAL candidate 26/50: OC0027 | aspirational | N=15, mC=60, mB=80, fn=0.30, R=70.0, variant=free_stroke
+[2026-05-12 08:43:14]   Finished OC0027 in 6m 05.4s. Rows=50, best single-state P=81.904 W
+[2026-05-12 08:43:14] FINAL candidate 27/50: OC0040 | aspirational | N=18, mC=60, mB=80, fn=0.30, R=70.0, variant=free_stroke
+[2026-05-12 08:49:44]   Finished OC0040 in 6m 30.4s. Rows=50, best single-state P=81.597 W
+[2026-05-12 08:49:44] FINAL candidate 28/50: OC0011 | aspirational | N=12, mC=60, mB=80, fn=0.30, R=70.0, variant=free_stroke
+[2026-05-12 08:54:51]   Finished OC0011 in 5m 06.5s. Rows=50, best single-state P=81.691 W
+[2026-05-12 08:54:51] FINAL candidate 29/50: OC0041 | aspirational | N=18, mC=60, mB=80, fn=0.25, R=70.0, variant=free_stroke
+[2026-05-12 09:01:21]   Finished OC0041 in 6m 30.0s. Rows=50, best single-state P=85.043 W
+[2026-05-12 09:01:21] FINAL candidate 30/50: OC0012 | low_friction | N=18, mC=60, mB=80, fn=0.35, R=70.0, variant=free_stroke
+[2026-05-12 09:07:50]   Finished OC0012 in 6m 29.4s. Rows=50, best single-state P=67.652 W
+[2026-05-12 09:07:50] FINAL candidate 31/50: OC0014 | improved_guidance | N=18, mC=60, mB=80, fn=0.35, R=70.0, variant=free_stroke
+[2026-05-12 09:14:20]   Finished OC0014 in 6m 30.2s. Rows=50, best single-state P=66.997 W
+[2026-05-12 09:14:20] FINAL candidate 32/50: OC0001 | low_friction | N=9, mC=60, mB=80, fn=0.35, R=70.0, variant=free_stroke
+[2026-05-12 09:18:44]   Finished OC0001 in 4m 24.0s. Rows=50, best single-state P=66.812 W
+[2026-05-12 09:18:44] FINAL candidate 33/50: OC0002 | improved_guidance | N=9, mC=60, mB=80, fn=0.35, R=70.0, variant=free_stroke
+[2026-05-12 09:23:09]   Finished OC0002 in 4m 24.4s. Rows=50, best single-state P=66.269 W
+[2026-05-12 09:23:09] FINAL candidate 34/50: OC0015 | baseline | N=18, mC=60, mB=80, fn=0.35, R=70.0, variant=free_stroke
+[2026-05-12 09:29:39]   Finished OC0015 in 6m 30.3s. Rows=50, best single-state P=66.188 W
+[2026-05-12 09:29:39] FINAL candidate 35/50: OC0025 | em_sensitivity | N=15, mC=60, mB=80, fn=0.40, R=70.0, variant=free_stroke
+[2026-05-12 09:35:27]   Finished OC0025 in 5m 48.5s. Rows=50, best single-state P=95.003 W
+[2026-05-12 09:35:27] FINAL candidate 36/50: OC0037 | em_sensitivity | N=18, mC=60, mB=80, fn=0.40, R=70.0, variant=free_stroke
+[2026-05-12 09:41:57]   Finished OC0037 in 6m 29.5s. Rows=50, best single-state P=94.653 W
+[2026-05-12 09:41:57] FINAL candidate 37/50: OC0003 | baseline | N=9, mC=60, mB=80, fn=0.35, R=70.0, variant=free_stroke
+[2026-05-12 09:46:22]   Finished OC0003 in 4m 24.8s. Rows=50, best single-state P=65.368 W
+[2026-05-12 09:46:22] FINAL candidate 38/50: OC0007 | em_sensitivity | N=12, mC=60, mB=80, fn=0.40, R=70.0, variant=free_stroke
+[2026-05-12 09:51:27]   Finished OC0007 in 5m 05.4s. Rows=50, best single-state P=93.889 W
+[2026-05-12 09:51:27] FINAL candidate 39/50: OC0053 | aspirational | N=18, mC=60, mB=80, fn=0.45, R=70.0, variant=free_stroke
+[2026-05-12 09:57:57]   Finished OC0053 in 6m 29.8s. Rows=50, best single-state P=69.762 W
+[2026-05-12 09:57:57] FINAL candidate 40/50: OC0032 | aspirational | N=12, mC=60, mB=80, fn=0.45, R=70.0, variant=free_stroke
+[2026-05-12 10:03:03]   Finished OC0032 in 5m 05.6s. Rows=50, best single-state P=69.244 W
+[2026-05-12 10:03:03] FINAL candidate 41/50: OC0038 | aspirational | N=15, mC=60, mB=80, fn=0.45, R=70.0, variant=free_stroke
+[2026-05-12 10:08:51]   Finished OC0038 in 5m 48.2s. Rows=50, best single-state P=69.883 W
+[2026-05-12 10:08:51] FINAL candidate 42/50: OC0018 | aspirational | N=9, mC=60, mB=80, fn=0.45, R=70.0, variant=free_stroke
+[2026-05-12 10:13:15]   Finished OC0018 in 4m 23.9s. Rows=50, best single-state P=69.335 W
+[2026-05-12 10:13:15] FINAL candidate 43/50: OC0050 | aspirational | N=15, mC=50, mB=70, fn=0.40, R=70.0, variant=free_stroke
+[2026-05-12 10:19:20]   Finished OC0050 in 6m 05.5s. Rows=50, best single-state P=79.203 W
+[2026-05-12 10:19:20] FINAL candidate 44/50: OC0016 | em_sensitivity | N=15, mC=60, mB=80, fn=0.30, R=70.0, variant=free_stroke
+[2026-05-12 10:25:25]   Finished OC0016 in 6m 04.6s. Rows=50, best single-state P=70.417 W
+[2026-05-12 10:25:25] FINAL candidate 45/50: OC0039 | em_sensitivity | N=18, mC=60, mB=80, fn=0.45, R=70.0, variant=free_stroke
+[2026-05-12 10:31:53]   Finished OC0039 in 6m 28.3s. Rows=50, best single-state P=62.447 W
+[2026-05-12 10:31:53] FINAL candidate 46/50: OC0034 | em_sensitivity | N=15, mC=60, mB=80, fn=0.45, R=70.0, variant=free_stroke
+[2026-05-12 10:37:39]   Finished OC0034 in 5m 46.2s. Rows=50, best single-state P=62.463 W
+[2026-05-12 10:37:39] FINAL candidate 47/50: OC0026 | em_sensitivity | N=12, mC=60, mB=80, fn=0.45, R=70.0, variant=free_stroke
+[2026-05-12 10:42:44]   Finished OC0026 in 5m 04.7s. Rows=50, best single-state P=62.146 W
+[2026-05-12 10:42:44] FINAL candidate 48/50: OC0055 | aspirational | N=15, mC=50, mB=70, fn=0.45, R=70.0, variant=free_stroke
+[2026-05-12 10:48:47]   Finished OC0055 in 6m 03.5s. Rows=50, best single-state P=60.020 W
+[2026-05-12 10:48:47] FINAL candidate 49/50: OC0061 | aspirational | N=18, mC=50, mB=70, fn=0.45, R=70.0, variant=free_stroke
+[2026-05-12 10:55:17]   Finished OC0061 in 6m 29.2s. Rows=50, best single-state P=60.069 W
+[2026-05-12 10:55:17] FINAL candidate 50/50: OC0044 | aspirational | N=12, mC=50, mB=70, fn=0.45, R=70.0, variant=free_stroke
+[2026-05-12 11:00:21]   Finished OC0044 in 5m 04.5s. Rows=50, best single-state P=59.626 W
+[2026-05-12 11:00:21] Final rows: 2500
+[2026-05-12 11:00:21] ========== STAGE 4: RAO SENSITIVITY ==========
+[2026-05-12 11:00:21] RAO sensitivity variant: wave_follower (model=wave_follower, zeta=NaN)
+[2026-05-12 11:00:21] RAO_SENS candidate 1/8: OC0028 | aspirational | N=15, mC=60, mB=80, fn=0.35, R=70.0, variant=wave_follower
+[2026-05-12 11:03:47]   Finished OC0028 in 3m 26.0s. Rows=30, best single-state P=52.668 W
+[2026-05-12 11:03:47] RAO_SENS candidate 2/8: OC0043 | aspirational | N=18, mC=60, mB=80, fn=0.35, R=70.0, variant=wave_follower
+[2026-05-12 11:07:27]   Finished OC0043 in 3m 39.5s. Rows=30, best single-state P=52.811 W
+[2026-05-12 11:07:27] RAO_SENS candidate 3/8: OC0013 | aspirational | N=12, mC=60, mB=80, fn=0.35, R=70.0, variant=wave_follower
+[2026-05-12 11:10:20]   Finished OC0013 in 2m 52.9s. Rows=30, best single-state P=52.764 W
+[2026-05-12 11:10:20] RAO_SENS candidate 4/8: OC0004 | aspirational | N=6, mC=60, mB=80, fn=0.35, R=70.0, variant=wave_follower
+[2026-05-12 11:12:25]   Finished OC0004 in 2m 05.1s. Rows=30, best single-state P=52.297 W
+[2026-05-12 11:12:25] RAO_SENS candidate 5/8: OC0049 | aspirational | N=18, mC=60, mB=80, fn=0.40, R=70.0, variant=wave_follower
+[2026-05-12 11:16:06]   Finished OC0049 in 3m 41.5s. Rows=30, best single-state P=34.102 W
+[2026-05-12 11:16:06] RAO_SENS candidate 6/8: OC0020 | aspirational | N=12, mC=60, mB=80, fn=0.40, R=70.0, variant=wave_follower
+[2026-05-12 11:18:59]   Finished OC0020 in 2m 52.9s. Rows=30, best single-state P=33.897 W
+[2026-05-12 11:18:59] RAO_SENS candidate 7/8: OC0036 | aspirational | N=15, mC=60, mB=80, fn=0.40, R=70.0, variant=wave_follower
+[2026-05-12 11:22:16]   Finished OC0036 in 3m 16.6s. Rows=30, best single-state P=34.233 W
+[2026-05-12 11:22:16] RAO_SENS candidate 8/8: OC0040 | aspirational | N=18, mC=60, mB=80, fn=0.30, R=70.0, variant=wave_follower
+[2026-05-12 11:25:56]   Finished OC0040 in 3m 39.9s. Rows=30, best single-state P=59.105 W
+[2026-05-12 11:25:56] RAO sensitivity variant: rao_zeta_0p20 (model=cylinder_2nd_order, zeta=0.20)
+[2026-05-12 11:25:56] RAO_SENS candidate 1/8: OC0028 | aspirational | N=15, mC=60, mB=80, fn=0.35, R=70.0, variant=rao_zeta_0p20
+[2026-05-12 11:29:22]   Finished OC0028 in 3m 26.5s. Rows=30, best single-state P=206.632 W
+[2026-05-12 11:29:22] RAO_SENS candidate 2/8: OC0043 | aspirational | N=18, mC=60, mB=80, fn=0.35, R=70.0, variant=rao_zeta_0p20
+[2026-05-12 11:33:02]   Finished OC0043 in 3m 39.6s. Rows=30, best single-state P=207.066 W
+[2026-05-12 11:33:02] RAO_SENS candidate 3/8: OC0013 | aspirational | N=12, mC=60, mB=80, fn=0.35, R=70.0, variant=rao_zeta_0p20
+[2026-05-12 11:35:55]   Finished OC0013 in 2m 53.0s. Rows=30, best single-state P=206.166 W
+[2026-05-12 11:35:55] RAO_SENS candidate 4/8: OC0004 | aspirational | N=6, mC=60, mB=80, fn=0.35, R=70.0, variant=rao_zeta_0p20
+[2026-05-12 11:38:01]   Finished OC0004 in 2m 05.7s. Rows=30, best single-state P=203.608 W
+[2026-05-12 11:38:01] RAO_SENS candidate 5/8: OC0049 | aspirational | N=18, mC=60, mB=80, fn=0.40, R=70.0, variant=rao_zeta_0p20
+[2026-05-12 11:41:42]   Finished OC0049 in 3m 41.0s. Rows=30, best single-state P=181.287 W
+[2026-05-12 11:41:42] RAO_SENS candidate 6/8: OC0020 | aspirational | N=12, mC=60, mB=80, fn=0.40, R=70.0, variant=rao_zeta_0p20
+[2026-05-12 11:44:35]   Finished OC0020 in 2m 53.1s. Rows=30, best single-state P=180.742 W
+[2026-05-12 11:44:35] RAO_SENS candidate 7/8: OC0036 | aspirational | N=15, mC=60, mB=80, fn=0.40, R=70.0, variant=rao_zeta_0p20
+[2026-05-12 11:47:53]   Finished OC0036 in 3m 18.0s. Rows=30, best single-state P=181.000 W
+[2026-05-12 11:47:53] RAO_SENS candidate 8/8: OC0040 | aspirational | N=18, mC=60, mB=80, fn=0.30, R=70.0, variant=rao_zeta_0p20
+[2026-05-12 11:51:35]   Finished OC0040 in 3m 41.8s. Rows=30, best single-state P=163.526 W
+[2026-05-12 11:51:35] RAO sensitivity variant: rao_zeta_0p30_main (model=cylinder_2nd_order, zeta=0.30)
+[2026-05-12 11:51:35] RAO_SENS candidate 1/8: OC0028 | aspirational | N=15, mC=60, mB=80, fn=0.35, R=70.0, variant=rao_zeta_0p30_main
+[2026-05-12 11:55:00]   Finished OC0028 in 3m 25.9s. Rows=30, best single-state P=136.288 W
+[2026-05-12 11:55:00] RAO_SENS candidate 2/8: OC0043 | aspirational | N=18, mC=60, mB=80, fn=0.35, R=70.0, variant=rao_zeta_0p30_main
+[2026-05-12 11:58:41]   Finished OC0043 in 3m 40.8s. Rows=30, best single-state P=137.178 W
+[2026-05-12 11:58:41] RAO_SENS candidate 3/8: OC0013 | aspirational | N=12, mC=60, mB=80, fn=0.35, R=70.0, variant=rao_zeta_0p30_main
+[2026-05-12 12:01:34]   Finished OC0013 in 2m 52.7s. Rows=30, best single-state P=136.877 W
+[2026-05-12 12:01:34] RAO_SENS candidate 4/8: OC0004 | aspirational | N=6, mC=60, mB=80, fn=0.35, R=70.0, variant=rao_zeta_0p30_main
+[2026-05-12 12:03:39]   Finished OC0004 in 2m 05.1s. Rows=30, best single-state P=135.119 W
+[2026-05-12 12:03:39] RAO_SENS candidate 5/8: OC0049 | aspirational | N=18, mC=60, mB=80, fn=0.40, R=70.0, variant=rao_zeta_0p30_main
+[2026-05-12 12:07:20]   Finished OC0049 in 3m 40.6s. Rows=30, best single-state P=98.093 W
+[2026-05-12 12:07:20] RAO_SENS candidate 6/8: OC0020 | aspirational | N=12, mC=60, mB=80, fn=0.40, R=70.0, variant=rao_zeta_0p30_main
+[2026-05-12 12:10:13]   Finished OC0020 in 2m 52.8s. Rows=30, best single-state P=97.284 W
+[2026-05-12 12:10:13] RAO_SENS candidate 7/8: OC0036 | aspirational | N=15, mC=60, mB=80, fn=0.40, R=70.0, variant=rao_zeta_0p30_main
+[2026-05-12 12:13:29]   Finished OC0036 in 3m 16.2s. Rows=30, best single-state P=97.519 W
+[2026-05-12 12:13:29] RAO_SENS candidate 8/8: OC0040 | aspirational | N=18, mC=60, mB=80, fn=0.30, R=70.0, variant=rao_zeta_0p30_main
+[2026-05-12 12:17:10]   Finished OC0040 in 3m 41.1s. Rows=30, best single-state P=128.186 W
+[2026-05-12 12:17:10] RAO sensitivity variant: rao_zeta_0p40 (model=cylinder_2nd_order, zeta=0.40)
+[2026-05-12 12:17:10] RAO_SENS candidate 1/8: OC0028 | aspirational | N=15, mC=60, mB=80, fn=0.35, R=70.0, variant=rao_zeta_0p40
+[2026-05-12 12:20:36]   Finished OC0028 in 3m 25.8s. Rows=30, best single-state P=94.624 W
+[2026-05-12 12:20:36] RAO_SENS candidate 2/8: OC0043 | aspirational | N=18, mC=60, mB=80, fn=0.35, R=70.0, variant=rao_zeta_0p40
+[2026-05-12 12:24:17]   Finished OC0043 in 3m 40.9s. Rows=30, best single-state P=94.408 W
+[2026-05-12 12:24:17] RAO_SENS candidate 3/8: OC0013 | aspirational | N=12, mC=60, mB=80, fn=0.35, R=70.0, variant=rao_zeta_0p40
+[2026-05-12 12:27:10]   Finished OC0013 in 2m 53.4s. Rows=30, best single-state P=94.034 W
+[2026-05-12 12:27:10] RAO_SENS candidate 4/8: OC0004 | aspirational | N=6, mC=60, mB=80, fn=0.35, R=70.0, variant=rao_zeta_0p40
+[2026-05-12 12:29:15]   Finished OC0004 in 2m 05.5s. Rows=30, best single-state P=92.386 W
+[2026-05-12 12:29:15] RAO_SENS candidate 5/8: OC0049 | aspirational | N=18, mC=60, mB=80, fn=0.40, R=70.0, variant=rao_zeta_0p40
+[2026-05-12 12:32:56]   Finished OC0049 in 3m 40.5s. Rows=30, best single-state P=59.944 W
+[2026-05-12 12:32:56] RAO_SENS candidate 6/8: OC0020 | aspirational | N=12, mC=60, mB=80, fn=0.40, R=70.0, variant=rao_zeta_0p40
+[2026-05-12 12:35:48]   Finished OC0020 in 2m 52.4s. Rows=30, best single-state P=59.908 W
+[2026-05-12 12:35:48] RAO_SENS candidate 7/8: OC0036 | aspirational | N=15, mC=60, mB=80, fn=0.40, R=70.0, variant=rao_zeta_0p40
+[2026-05-12 12:39:06]   Finished OC0036 in 3m 17.4s. Rows=30, best single-state P=60.776 W
+[2026-05-12 12:39:06] RAO_SENS candidate 8/8: OC0040 | aspirational | N=18, mC=60, mB=80, fn=0.30, R=70.0, variant=rao_zeta_0p40
+[2026-05-12 12:42:46]   Finished OC0040 in 3m 40.1s. Rows=30, best single-state P=99.303 W
+[2026-05-12 12:42:46] RAO sensitivity rows: 960
+[2026-05-12 12:42:46] ========== STAGE 5: k3 DUFFING SENSITIVITY ==========
+[2026-05-12 12:42:46] k3 sensitivity variant: k3_off (q_ref=Inf m, mult=0)
+[2026-05-12 12:42:46] K3_SENS candidate 1/6: OC0028 | aspirational | N=15, mC=60, mB=80, fn=0.35, R=70.0, variant=k3_off
+[2026-05-12 12:46:15]   Finished OC0028 in 3m 28.4s. Rows=30, best single-state P=85.394 W
+[2026-05-12 12:46:15] K3_SENS candidate 2/6: OC0043 | aspirational | N=18, mC=60, mB=80, fn=0.35, R=70.0, variant=k3_off
+[2026-05-12 12:49:56]   Finished OC0043 in 3m 41.8s. Rows=30, best single-state P=85.663 W
+[2026-05-12 12:49:56] K3_SENS candidate 3/6: OC0013 | aspirational | N=12, mC=60, mB=80, fn=0.35, R=70.0, variant=k3_off
+[2026-05-12 12:52:52]   Finished OC0013 in 2m 55.4s. Rows=30, best single-state P=85.557 W
+[2026-05-12 12:52:52] K3_SENS candidate 4/6: OC0004 | aspirational | N=6, mC=60, mB=80, fn=0.35, R=70.0, variant=k3_off
+[2026-05-12 12:54:58]   Finished OC0004 in 2m 06.1s. Rows=30, best single-state P=84.412 W
+[2026-05-12 12:54:58] K3_SENS candidate 5/6: OC0049 | aspirational | N=18, mC=60, mB=80, fn=0.40, R=70.0, variant=k3_off
+[2026-05-12 12:58:40]   Finished OC0049 in 3m 42.2s. Rows=30, best single-state P=111.051 W
+[2026-05-12 12:58:40] K3_SENS candidate 6/6: OC0020 | aspirational | N=12, mC=60, mB=80, fn=0.40, R=70.0, variant=k3_off
+[2026-05-12 13:01:34]   Finished OC0020 in 2m 53.7s. Rows=30, best single-state P=110.081 W
+[2026-05-12 13:01:34] k3 sensitivity variant: k3_soft (q_ref=1.20 m, mult=1)
+[2026-05-12 13:01:34] K3_SENS candidate 1/6: OC0028 | aspirational | N=15, mC=60, mB=80, fn=0.35, R=70.0, variant=k3_soft
+[2026-05-12 13:05:03]   Finished OC0028 in 3m 28.9s. Rows=30, best single-state P=34.042 W
+[2026-05-12 13:05:03] K3_SENS candidate 2/6: OC0043 | aspirational | N=18, mC=60, mB=80, fn=0.35, R=70.0, variant=k3_soft
+[2026-05-12 13:08:49]   Finished OC0043 in 3m 46.6s. Rows=30, best single-state P=33.974 W
+[2026-05-12 13:08:49] K3_SENS candidate 3/6: OC0013 | aspirational | N=12, mC=60, mB=80, fn=0.35, R=70.0, variant=k3_soft
+[2026-05-12 13:11:44]   Finished OC0013 in 2m 54.8s. Rows=30, best single-state P=33.652 W
+[2026-05-12 13:11:44] K3_SENS candidate 4/6: OC0004 | aspirational | N=6, mC=60, mB=80, fn=0.35, R=70.0, variant=k3_soft
+[2026-05-12 13:13:51]   Finished OC0004 in 2m 06.6s. Rows=30, best single-state P=32.785 W
+[2026-05-12 13:13:51] K3_SENS candidate 5/6: OC0049 | aspirational | N=18, mC=60, mB=80, fn=0.40, R=70.0, variant=k3_soft
+[2026-05-12 13:17:34]   Finished OC0049 in 3m 43.3s. Rows=30, best single-state P=20.671 W
+[2026-05-12 13:17:34] K3_SENS candidate 6/6: OC0020 | aspirational | N=12, mC=60, mB=80, fn=0.40, R=70.0, variant=k3_soft
+[2026-05-12 13:20:29]   Finished OC0020 in 2m 54.7s. Rows=30, best single-state P=20.513 W
+[2026-05-12 13:20:29] k3 sensitivity variant: k3_medium (q_ref=0.90 m, mult=1)
+[2026-05-12 13:20:29] K3_SENS candidate 1/6: OC0028 | aspirational | N=15, mC=60, mB=80, fn=0.35, R=70.0, variant=k3_medium
+[2026-05-12 13:23:57]   Finished OC0028 in 3m 28.7s. Rows=30, best single-state P=21.096 W
+[2026-05-12 13:23:57] K3_SENS candidate 2/6: OC0043 | aspirational | N=18, mC=60, mB=80, fn=0.35, R=70.0, variant=k3_medium
+[2026-05-12 13:27:41]   Finished OC0043 in 3m 43.7s. Rows=30, best single-state P=21.162 W
+[2026-05-12 13:27:41] K3_SENS candidate 3/6: OC0013 | aspirational | N=12, mC=60, mB=80, fn=0.35, R=70.0, variant=k3_medium
+[2026-05-12 13:30:37]   Finished OC0013 in 2m 55.6s. Rows=30, best single-state P=21.004 W
+[2026-05-12 13:30:37] K3_SENS candidate 4/6: OC0004 | aspirational | N=6, mC=60, mB=80, fn=0.35, R=70.0, variant=k3_medium
+[2026-05-12 13:32:42]   Finished OC0004 in 2m 05.6s. Rows=30, best single-state P=20.548 W
+[2026-05-12 13:32:42] K3_SENS candidate 5/6: OC0049 | aspirational | N=18, mC=60, mB=80, fn=0.40, R=70.0, variant=k3_medium
+[2026-05-12 13:36:24]   Finished OC0049 in 3m 42.0s. Rows=30, best single-state P=13.165 W
+[2026-05-12 13:36:24] K3_SENS candidate 6/6: OC0020 | aspirational | N=12, mC=60, mB=80, fn=0.40, R=70.0, variant=k3_medium
+[2026-05-12 13:39:20]   Finished OC0020 in 2m 55.2s. Rows=30, best single-state P=13.067 W
+[2026-05-12 13:39:20] k3 sensitivity variant: k3_hard (q_ref=0.70 m, mult=1)
+[2026-05-12 13:39:20] K3_SENS candidate 1/6: OC0028 | aspirational | N=15, mC=60, mB=80, fn=0.35, R=70.0, variant=k3_hard
+[2026-05-12 13:42:48]   Finished OC0028 in 3m 28.7s. Rows=30, best single-state P=14.636 W
+[2026-05-12 13:42:48] K3_SENS candidate 2/6: OC0043 | aspirational | N=18, mC=60, mB=80, fn=0.35, R=70.0, variant=k3_hard
+[2026-05-12 13:46:30]   Finished OC0043 in 3m 42.2s. Rows=30, best single-state P=14.679 W
+[2026-05-12 13:46:30] K3_SENS candidate 3/6: OC0013 | aspirational | N=12, mC=60, mB=80, fn=0.35, R=70.0, variant=k3_hard
+[2026-05-12 13:49:24]   Finished OC0013 in 2m 53.9s. Rows=30, best single-state P=14.568 W
+[2026-05-12 13:49:24] K3_SENS candidate 4/6: OC0004 | aspirational | N=6, mC=60, mB=80, fn=0.35, R=70.0, variant=k3_hard
+[2026-05-12 13:51:30]   Finished OC0004 in 2m 05.3s. Rows=30, best single-state P=14.246 W
+[2026-05-12 13:51:30] K3_SENS candidate 5/6: OC0049 | aspirational | N=18, mC=60, mB=80, fn=0.40, R=70.0, variant=k3_hard
+[2026-05-12 13:55:13]   Finished OC0049 in 3m 43.1s. Rows=30, best single-state P=9.472 W
+[2026-05-12 13:55:13] K3_SENS candidate 6/6: OC0020 | aspirational | N=12, mC=60, mB=80, fn=0.40, R=70.0, variant=k3_hard
+[2026-05-12 13:58:07]   Finished OC0020 in 2m 54.5s. Rows=30, best single-state P=9.402 W
+[2026-05-12 13:58:07] k3 sensitivity rows: 720
+[2026-05-12 13:58:07] ========== STAGE 6: SOFT-STOP BUMPER DIAGNOSTIC ==========
+[2026-05-12 13:58:07] Bumper variant: bumper_off (k_stop=0, q_stop=Inf, c_stop=0)
+[2026-05-12 13:58:07] BUMPER candidate 1/5: OC0028 | aspirational | N=15, mC=60, mB=80, fn=0.35, R=70.0, variant=bumper_off
+[2026-05-12 14:02:26]   Finished OC0028 in 4m 18.8s. Rows=30, best single-state P=91.568 W
+[2026-05-12 14:02:26] BUMPER candidate 2/5: OC0043 | aspirational | N=18, mC=60, mB=80, fn=0.35, R=70.0, variant=bumper_off
+[2026-05-12 14:07:03]   Finished OC0043 in 4m 36.8s. Rows=30, best single-state P=91.059 W
+[2026-05-12 14:07:03] BUMPER candidate 3/5: OC0013 | aspirational | N=12, mC=60, mB=80, fn=0.35, R=70.0, variant=bumper_off
+[2026-05-12 14:10:41]   Finished OC0013 in 3m 37.6s. Rows=30, best single-state P=90.444 W
+[2026-05-12 14:10:41] BUMPER candidate 4/5: OC0004 | aspirational | N=6, mC=60, mB=80, fn=0.35, R=70.0, variant=bumper_off
+[2026-05-12 14:13:17]   Finished OC0004 in 2m 36.8s. Rows=30, best single-state P=89.587 W
+[2026-05-12 14:13:17] BUMPER candidate 5/5: OC0049 | aspirational | N=18, mC=60, mB=80, fn=0.40, R=70.0, variant=bumper_off
+[2026-05-12 14:17:54]   Finished OC0049 in 4m 37.0s. Rows=30, best single-state P=103.991 W
+[2026-05-12 14:17:54] Bumper variant: bumper_soft (k_stop=5000, q_stop=0.70, c_stop=50)
+[2026-05-12 14:17:54] BUMPER candidate 1/5: OC0028 | aspirational | N=15, mC=60, mB=80, fn=0.35, R=70.0, variant=bumper_soft
+[2026-05-12 14:22:15]   Finished OC0028 in 4m 21.0s. Rows=30, best single-state P=16.463 W
+[2026-05-12 14:22:15] BUMPER candidate 2/5: OC0043 | aspirational | N=18, mC=60, mB=80, fn=0.35, R=70.0, variant=bumper_soft
+[2026-05-12 14:26:54]   Finished OC0043 in 4m 38.2s. Rows=30, best single-state P=16.514 W
+[2026-05-12 14:26:54] BUMPER candidate 3/5: OC0013 | aspirational | N=12, mC=60, mB=80, fn=0.35, R=70.0, variant=bumper_soft
+[2026-05-12 14:30:31]   Finished OC0013 in 3m 37.9s. Rows=30, best single-state P=16.388 W
+[2026-05-12 14:30:31] BUMPER candidate 4/5: OC0004 | aspirational | N=6, mC=60, mB=80, fn=0.35, R=70.0, variant=bumper_soft
+[2026-05-12 14:33:09]   Finished OC0004 in 2m 37.7s. Rows=30, best single-state P=16.024 W
+[2026-05-12 14:33:09] BUMPER candidate 5/5: OC0049 | aspirational | N=18, mC=60, mB=80, fn=0.40, R=70.0, variant=bumper_soft
+[2026-05-12 14:37:46]   Finished OC0049 in 4m 37.1s. Rows=30, best single-state P=15.727 W
+[2026-05-12 14:37:46] Bumper variant: bumper_medium (k_stop=15000, q_stop=0.70, c_stop=150)
+[2026-05-12 14:37:46] BUMPER candidate 1/5: OC0028 | aspirational | N=15, mC=60, mB=80, fn=0.35, R=70.0, variant=bumper_medium
+[2026-05-12 14:42:04]   Finished OC0028 in 4m 17.6s. Rows=30, best single-state P=12.185 W
+[2026-05-12 14:42:04] BUMPER candidate 2/5: OC0043 | aspirational | N=18, mC=60, mB=80, fn=0.35, R=70.0, variant=bumper_medium
+[2026-05-12 14:46:39]   Finished OC0043 in 4m 35.6s. Rows=30, best single-state P=12.222 W
+[2026-05-12 14:46:39] BUMPER candidate 3/5: OC0013 | aspirational | N=12, mC=60, mB=80, fn=0.35, R=70.0, variant=bumper_medium
+[2026-05-12 14:50:16]   Finished OC0013 in 3m 36.5s. Rows=30, best single-state P=12.127 W
+[2026-05-12 14:50:16] BUMPER candidate 4/5: OC0004 | aspirational | N=6, mC=60, mB=80, fn=0.35, R=70.0, variant=bumper_medium
+[2026-05-12 14:52:54]   Finished OC0004 in 2m 37.6s. Rows=30, best single-state P=11.854 W
+[2026-05-12 14:52:54] BUMPER candidate 5/5: OC0049 | aspirational | N=18, mC=60, mB=80, fn=0.40, R=70.0, variant=bumper_medium
+[2026-05-12 14:57:30]   Finished OC0049 in 4m 36.0s. Rows=30, best single-state P=11.993 W
+[2026-05-12 14:57:30] Bumper variant: bumper_hard (k_stop=40000, q_stop=0.70, c_stop=400)
+[2026-05-12 14:57:30] BUMPER candidate 1/5: OC0028 | aspirational | N=15, mC=60, mB=80, fn=0.35, R=70.0, variant=bumper_hard
+[2026-05-12 15:01:47]   Finished OC0028 in 4m 17.5s. Rows=30, best single-state P=10.352 W
+[2026-05-12 15:01:47] BUMPER candidate 2/5: OC0043 | aspirational | N=18, mC=60, mB=80, fn=0.35, R=70.0, variant=bumper_hard
+[2026-05-12 15:06:22]   Finished OC0043 in 4m 34.7s. Rows=30, best single-state P=10.383 W
+[2026-05-12 15:06:22] BUMPER candidate 3/5: OC0013 | aspirational | N=12, mC=60, mB=80, fn=0.35, R=70.0, variant=bumper_hard
+[2026-05-12 15:09:58]   Finished OC0013 in 3m 35.9s. Rows=30, best single-state P=10.303 W
+[2026-05-12 15:09:58] BUMPER candidate 4/5: OC0004 | aspirational | N=6, mC=60, mB=80, fn=0.35, R=70.0, variant=bumper_hard
+[2026-05-12 15:12:35]   Finished OC0004 in 2m 37.2s. Rows=30, best single-state P=10.069 W
+[2026-05-12 15:12:35] BUMPER candidate 5/5: OC0049 | aspirational | N=18, mC=60, mB=80, fn=0.40, R=70.0, variant=bumper_hard
+[2026-05-12 15:17:09]   Finished OC0049 in 4m 34.1s. Rows=30, best single-state P=10.430 W
+[2026-05-12 15:17:09] Bumper diagnostic rows: 600
+[2026-05-12 15:17:09] ========== STAGE 7: STRESS CHECK ==========
+[2026-05-12 15:17:09] STRESS candidate 1/8: OC0028 | aspirational | N=15, mC=60, mB=80, fn=0.35, R=70.0, variant=stress_check
+[2026-05-12 15:18:07]   Finished OC0028 in 58.1s. Rows=18, best single-state P=419.103 W
+[2026-05-12 15:18:07] STRESS candidate 2/8: OC0043 | aspirational | N=18, mC=60, mB=80, fn=0.35, R=70.0, variant=stress_check
+[2026-05-12 15:19:10]   Finished OC0043 in 1m 02.4s. Rows=18, best single-state P=417.239 W
+[2026-05-12 15:19:10] STRESS candidate 3/8: OC0013 | aspirational | N=12, mC=60, mB=80, fn=0.35, R=70.0, variant=stress_check
+[2026-05-12 15:19:58]   Finished OC0013 in 48.7s. Rows=18, best single-state P=419.995 W
+[2026-05-12 15:19:58] STRESS candidate 4/8: OC0004 | aspirational | N=6, mC=60, mB=80, fn=0.35, R=70.0, variant=stress_check
+[2026-05-12 15:20:34]   Finished OC0004 in 35.7s. Rows=18, best single-state P=407.457 W
+[2026-05-12 15:20:34] STRESS candidate 5/8: OC0049 | aspirational | N=18, mC=60, mB=80, fn=0.40, R=70.0, variant=stress_check
+[2026-05-12 15:21:37]   Finished OC0049 in 1m 02.5s. Rows=18, best single-state P=391.424 W
+[2026-05-12 15:21:37] STRESS candidate 6/8: OC0020 | aspirational | N=12, mC=60, mB=80, fn=0.40, R=70.0, variant=stress_check
+[2026-05-12 15:22:26]   Finished OC0020 in 49.4s. Rows=18, best single-state P=384.277 W
+[2026-05-12 15:22:26] STRESS candidate 7/8: OC0036 | aspirational | N=15, mC=60, mB=80, fn=0.40, R=70.0, variant=stress_check
+[2026-05-12 15:23:22]   Finished OC0036 in 55.8s. Rows=18, best single-state P=390.843 W
+[2026-05-12 15:23:22] STRESS candidate 8/8: OC0040 | aspirational | N=18, mC=60, mB=80, fn=0.30, R=70.0, variant=stress_check
+[2026-05-12 15:24:24]   Finished OC0040 in 1m 02.4s. Rows=18, best single-state P=510.870 W
+[2026-05-12 15:24:24] Stress check rows: 144
+[2026-05-12 15:24:24] ========== STAGE 8: PARETO FRONTIER ==========
+[2026-05-12 15:24:29] ========== SCALED DESIGN OCEAN SWEEP v6 FINISHED ==========
+[2026-05-12 15:24:29] Total runtime: 9h 40m 43.5s
+[2026-05-12 15:24:29] Output folder: <project-root>\output_scaled_sweep_ocean_v6\run_20260512_054346

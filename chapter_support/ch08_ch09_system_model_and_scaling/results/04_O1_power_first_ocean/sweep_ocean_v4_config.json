@@ -1,0 +1,273 @@
+{
+  "paths": {
+    "scriptDir": "C:\\Users\\user\\Desktop\\master_thesis\\code\\MATLAB\\chapter_8",
+    "outputBaseDir": "C:\\Users\\user\\Desktop\\master_thesis\\code\\MATLAB\\chapter_8\\output_scaled_sweep_ocean_v4",
+    "outputDir": "C:\\Users\\user\\Desktop\\master_thesis\\code\\MATLAB\\chapter_8\\output_scaled_sweep_ocean_v4\\run_20260511_222201",
+    "waveNcPath": "C:\\Users\\user\\Desktop\\master_thesis\\code\\MATLAB\\chapter_8\\AR_TS_MO_Surtseyjardufl.nc",
+    "emCalibrationJson": "C:\\Users\\user\\Desktop\\master_thesis\\code\\MATLAB\\chapter_8\\output_em_replay\\em_replay_calibration.json",
+    "coupledSummaryJson": "C:\\Users\\user\\Desktop\\master_thesis\\code\\MATLAB\\chapter_8\\output_coupled_validation_final_cycle_resolved\\coupled_validation_summary.json",
+    "pdeFieldDir": "C:\\Users\\user\\Desktop\\master_thesis\\code\\MATLAB\\chapter_8\\exports_pde",
+    "pdeCacheFolder": "C:\\Users\\user\\Desktop\\master_thesis\\code\\MATLAB\\chapter_8\\output_pde_cache",
+    "priorExtractDir": "C:\\Users\\user\\Desktop\\master_thesis\\code\\MATLAB\\chapter_8\\output_scaled_sweep_ocean_v4\\run_20260511_222201\\_prior_sweep_extracts",
+    "resumeFromOutputDir": "",
+    "runtimeLogPath": "C:\\Users\\user\\Desktop\\master_thesis\\code\\MATLAB\\chapter_8\\output_scaled_sweep_ocean_v4\\run_20260511_222201\\runtime_log.txt",
+    "nonlinearScreenCsv": "C:\\Users\\user\\Desktop\\master_thesis\\code\\MATLAB\\chapter_8\\output_scaled_sweep_ocean_v4\\run_20260511_222201\\nonlinear_screen_results_incremental.csv",
+    "finalRerunCsv": "C:\\Users\\user\\Desktop\\master_thesis\\code\\MATLAB\\chapter_8\\output_scaled_sweep_ocean_v4\\run_20260511_222201\\final_rerun_results_incremental.csv",
+    "extremeCheckCsv": "C:\\Users\\user\\Desktop\\master_thesis\\code\\MATLAB\\chapter_8\\output_scaled_sweep_ocean_v4\\run_20260511_222201\\extreme_check_results_incremental.csv"
+  },
+  "sea": {
+    "acceptedQcFlags": [
+      1,
+      2
+    ],
+    "HsRange_m": [
+      0.05,
+      25
+    ],
+    "TzRange_s": [
+      2,
+      25
+    ],
+    "HsBinEdges_m": [
+      0,
+      0.5,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      20,
+      25
+    ],
+    "TzBinEdges_s": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      18,
+      20,
+      25
+    ],
+    "nRepresentativeStates": 10,
+    "nTopFrequencyBins": 5,
+    "nTopEnergyBins": 5,
+    "nExtremeBins": 3,
+    "minExtremeBinProbability": 0.001
+  },
+  "wave": {
+    "spectrumType": "bretschneider",
+    "gammaJonswap": 3.3,
+    "Tp_over_Tz": 1.286,
+    "fMin_Hz": 0.025,
+    "fMax_Hz": 0.5,
+    "nFreq": 900,
+    "baseMotionScale": 1,
+    "baseMotionModel": "wave_follower",
+    "buoyHeaveFn_Hz": 0.5,
+    "buoyHeaveZeta": 0.3,
+    "removeMean": true,
+    "rescaleToHs": true
+  },
+  "sweep": {
+    "nCoilsGrid": [
+      3,
+      6,
+      9,
+      12,
+      18,
+      24
+    ],
+    "massGrid_kg": [
+      20,
+      30,
+      40
+    ],
+    "fnGrid_Hz": [
+      0.1,
+      0.125,
+      0.15,
+      0.167,
+      0.2,
+      0.25
+    ],
+    "RloadGrid_spectral_Ohm": [
+      4,
+      6.1059082010745911,
+      9.3205287399874841,
+      14.227573217960249,
+      21.718063998233166,
+      33.15212626956869,
+      50.605959918104922,
+      77.2488364218022,
+      117.91857595783799,
+      179.99999999999997
+    ]
+  },
+  "scenarios": [
+    {
+      "name": "baseline",
+      "FcMul": 1,
+      "emMul": 1
+    },
+    {
+      "name": "modest_combined",
+      "FcMul": 0.25,
+      "emMul": 1.5
+    }
+  ],
+  "screen": {
+    "Kemf_ref_3coil_Vs_per_m": 14.34,
+    "qpp_from_qrms_factor": 5.5,
+    "keepTopN": 24,
+    "keepPerScenario": 8,
+    "keepOldAnchorsPerSource": 5,
+    "useRodLengthQuotaShortlist": true,
+    "rodLengthQuotaEdges_m": [
+      0,
+      1.8,
+      2.5,
+      4,
+      null
+    ],
+    "rodLengthQuotaCounts": [
+      15,
+      10,
+      10,
+      5
+    ],
+    "rodLengthQuotaLabels": [
+      "packaged_le_1p8m",
+      "near_1p8_to_2p5m",
+      "aggressive_2p5_to_4m",
+      "very_large_gt_4m"
+    ],
+    "keepTopUnconstrained": 5
+  },
+  "nonlinearScreen": {
+    "dt_s": 0.006,
+    "evalTime_s": 192,
+    "warmupTime_s": 96,
+    "nSeeds": 2,
+    "useLoadSearch": false,
+    "R_load_range_Ohm": [
+      6,
+      12.68845516128677,
+      26.832815729997463,
+      56.744496540190525,
+      119.99999999999996
+    ]
+  },
+  "final": {
+    "runFinalRerun": false,
+    "nTopCandidates": 8,
+    "dt_s": 0.005,
+    "evalTime_s": 384,
+    "warmupTime_s": 192,
+    "nSeeds": 3,
+    "useLoadSearch": true,
+    "R_load_range_Ohm": [
+      4,
+      6.4374157101884926,
+      10.360080256445405,
+      16.673035850413815,
+      26.832815729997463,
+      43.183497382219656,
+      69.49753111729612,
+      111.84612465844894,
+      179.99999999999997
+    ]
+  },
+  "extreme": {
+    "runExtremeCheck": true,
+    "nTopCandidates": 8,
+    "Hs_m": [
+      11.3,
+      13.3,
+      14.9
+    ],
+    "Tz_s": [
+      8,
+      9.5,
+      11
+    ],
+    "useFullHsTzGrid": true,
+    "dt_s": 0.006,
+    "evalTime_s": 192,
+    "warmupTime_s": 96,
+    "nSeeds": 2,
+    "useLoadSearch": false,
+    "R_load_range_Ohm": [
+      6,
+      12.68845516128677,
+      26.832815729997463,
+      56.744496540190525,
+      119.99999999999996
+    ]
+  },
+  "limits": {
+    "packagingLimit_m": 1.8,
+    "targetPower_W": 10,
+    "maxCoilCurrent_A": 5
+  },
+  "design": {
+    "coilPitch_m": 0.03,
+    "coilActiveLength_m": 0.027,
+    "endMargin_m": 0.05,
+    "k3_N_per_m3": 0,
+    "foldCoilOffsetsForPeriodicPde": true,
+    "prototypeNCoils": 3,
+    "prototypeCarriageLength_m": 0.14,
+    "nonActiveStructureMargin_m": 0.053000000000000019
+  },
+  "coil": {
+    "turnsPerCoil": 800,
+    "coilID_mm": 29.2,
+    "coilOD_mm": 45.8,
+    "coilActiveLength_mm": 27,
+    "coilRadialLayers": 16,
+    "coilAxialTurnsPerLayer": 50,
+    "magneticPeriod_m": 0.06
+  },
+  "validated": {
+    "Rcoil_per_branch_Ohm": 10.2,
+    "Rshunt_Ohm": 0.2,
+    "RleadContact_Ohm": 0,
+    "emScaleFactor": 0.95171846960696926,
+    "coilConnection_default": "parallel_exact",
+    "pdeModelMode": "periodic_window",
+    "c_visc_Ns_per_m": 3.4,
+    "Fc_N": 0.95,
+    "m_ref_kg": 6.5,
+    "carriageLength_ref_m": 0.14
+  },
+  "execution": {
+    "useParallel": true,
+    "numWorkers": 8,
+    "prebuildPdeCaches": true,
+    "randomBaseSeed": 42177,
+    "figureDPI": 200,
+    "finalOnlyFromPreviousRun": false
+  }
+}

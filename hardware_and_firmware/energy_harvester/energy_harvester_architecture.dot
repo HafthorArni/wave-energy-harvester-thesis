@@ -1,0 +1,240 @@
+digraph G {
+    graph [
+        rankdir=TB,
+        splines=polyline,
+        nodesep=0.4,
+        ranksep=0.55,
+        pad=0.18,
+        bgcolor="white"
+    ];
+
+    node [
+        shape=box,
+        style="rounded,filled",
+        fontname="Arial",
+        fontsize=12,
+        margin="0.14,0.08",
+        color="#506070",
+        fillcolor="#F8FAFC"
+    ];
+
+    edge [
+        fontname="Arial",
+        fontsize=10,
+        color="#58677A",
+        arrowsize=0.8
+    ];
+
+    // ------------------------------------------------------------------
+    // User interface and network layer
+    // ------------------------------------------------------------------
+
+    operator [
+        label="Operator",
+        fillcolor="#EEF4FF"
+    ];
+
+    browser [
+        label="Browser dashboard\nembedded INDEX_HTML\nlive plots, CSV export,\nmode / TFT / zero controls",
+        fillcolor="#EEF4FF"
+    ];
+
+    net [
+        label="Wi-Fi / mDNS\nSTA or fallback AP\nFeatherGenMon\nfeather-genmon.local",
+        fillcolor="#F3EAFA"
+    ];
+
+    webserver [
+        label="WebServer on :80\n/ /data /zero /tft\n/logging /config\n/experiment/start|stop|status",
+        fillcolor="#FFF6E8"
+    ];
+
+    // ------------------------------------------------------------------
+    // Firmware core
+    // ------------------------------------------------------------------
+
+    app [
+        label="ESP32-S2 firmware\nmain.cpp setup + loop\nservice orchestration\nexperiment state\nTFT policy",
+        fillcolor="#FFF6E8"
+    ];
+
+    // ------------------------------------------------------------------
+    // Physical prototype and measurement front-end
+    // ------------------------------------------------------------------
+
+    prototype [
+        label="Energy harvester prototype\nsegmented magnetic rod\nmoving 3-coil carriage\nmechanical restoring system",
+        fillcolor="#F1F8EE"
+    ];
+
+    frontend [
+        label="Analog front-end\nbiased diff 470k / 10k (Vgen)\ndivider 220k / 10k (Vrect)\nDPDT + bridge + shunt",
+        fillcolor="#F1F8EE"
+    ];
+
+    ads [
+        label="ADS1115 driver\nnon-blocking round-robin\nconfigured 860 SPS\nAIN0/1 Vgen diff\nAIN2 Vrect, AIN3 Vshunt",
+        fillcolor="#F1F8EE"
+    ];
+
+    imu [
+        label="FXOS8700 driver\nmag + accel\nconfigured 400 Hz\nWire1 on D6 / D9",
+        fillcolor="#F1F8EE"
+    ];
+
+    hall [
+        label="AH3390Q Hall\non D5, CHANGE ISR\nboth edges counted\n0.03 m per edge",
+        fillcolor="#F1F8EE"
+    ];
+
+    batt [
+        label="LC709203F\nbattery monitor\nWire at 100 kHz\n15 s update",
+        fillcolor="#F1F8EE"
+    ];
+
+    tft [
+        label="Feather TFT\nVgen waveform\ndisabled while logging",
+        fillcolor="#F1F8EE"
+    ];
+
+    // ------------------------------------------------------------------
+    // Estimation, derived quantities, and experiment context
+    // ------------------------------------------------------------------
+
+    translation [
+        label="Translation estimator\nmag phase unwrap\n+ Hall edge fusion\nprediction-corrected\nauto-calibrated envelope",
+        fillcolor="#F3EAFA"
+    ];
+
+    stats [
+        label="Derived stats\nVgen_rms, Vgen_pk, Ishunt,\nIest, P_rect, P_bypass,\nspeeds (500 ms window)",
+        fillcolor="#F3EAFA"
+    ];
+
+    expstate [
+        label="Experiment metadata\nrun_id, amplitude_cmd_m,\nperiod_cmd_s, repeat_idx",
+        fillcolor="#F3EAFA"
+    ];
+
+    csv [
+        label="Browser-side CSV log\n/data polling\nfixed schema\nlogging heartbeat",
+        fillcolor="#F3EAFA"
+    ];
+
+    wavesim [
+        label="External wave simulator\nRPi controller\nexperiment sync",
+        fillcolor="#F3EAFA"
+    ];
+
+    // ------------------------------------------------------------------
+    // Interface and network flow
+    // ------------------------------------------------------------------
+
+    operator -> browser;
+
+    browser -> webserver [
+        label="HTTP / JSON"
+    ];
+
+    webserver -> browser [
+        label="status, /data,\nconfig, experiment"
+    ];
+
+    net -> webserver [
+        label="serves on\nSTA / AP"
+    ];
+
+    wavesim -> webserver [
+        label="/experiment/start,\n/experiment/stop"
+    ];
+
+    webserver -> app [
+        label="commands:\nmode, zero,\nexperiment, tft"
+    ];
+
+    app -> webserver [
+        label="/data snapshot"
+    ];
+
+    // ------------------------------------------------------------------
+    // Measurement inputs
+    // ------------------------------------------------------------------
+
+    {rank=same; ads; imu; hall; batt; frontend}
+
+    app -> ads [
+        label="start / read\nconversions"
+    ];
+
+    ads -> app [
+        label="Vgen, Vrect,\nVshunt"
+    ];
+
+    frontend -> ads [
+        label="AIN0..3\nconditioned"
+    ];
+
+    prototype -> frontend [
+        label="GEN_A / GEN_B,\nDC+, shunt node"
+    ];
+
+    prototype -> hall [
+        label="pole transitions"
+    ];
+
+    prototype -> imu [
+        label="B-field phase,\nacceleration"
+    ];
+
+    hall -> app [
+        label="ISR edge queue"
+    ];
+
+    imu -> app [
+        label="mag xyz,\naccel xyz"
+    ];
+
+    batt -> app [
+        label="voltage, SoC"
+    ];
+
+    // ------------------------------------------------------------------
+    // Estimation and statistics
+    // ------------------------------------------------------------------
+
+    app -> translation [
+        label="hall edges +\nmag samples"
+    ];
+
+    translation -> app [
+        label="translation_cm,\nvelocity est"
+    ];
+
+    app -> stats [
+        label="sample feed,\nwindow trigger"
+    ];
+
+    stats -> app [
+        label="rms / pk / power,\nspeeds"
+    ];
+
+    app -> expstate [
+        label="start / stop / store"
+    ];
+
+    expstate -> app [
+        label="current metadata"
+    ];
+
+    app -> tft [
+        label="draw waveform,\nenable gate"
+    ];
+
+    // ------------------------------------------------------------------
+    // Browser-side logging
+    // ------------------------------------------------------------------
+
+    browser -> csv [
+        label="append rows\non /data tick"
+    ];
+}

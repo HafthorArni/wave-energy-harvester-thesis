@@ -1,0 +1,13 @@
+{
+  "total_runtime_s": 1434.087895,
+  "total_runtime_text": "23m 54.1s",
+  "output_folder": "C:\\Users\\user\\Desktop\\master_thesis\\code\\MATLAB\\chapter_8\\output_scaled_sweep_ocean_v5\\run_20260512_015303",
+  "resume_source": "C:\\Users\\user\\Desktop\\master_thesis\\code\\MATLAB\\chapter_8\\output_scaled_sweep_ocean_v5\\run_20260512_003516",
+  "n_representative_sea_states": 10,
+  "n_operational_summary_candidates_loaded": 13,
+  "n_final_candidates": 13,
+  "best_final_candidate": "OC0081",
+  "best_final_power_with_cutout_W": 3.9072498676430341,
+  "best_final_raw_weighted_power_W": 7.4518496443600064,
+  "best_final_min_rod_margin_m": -0.75605862027027526
+}

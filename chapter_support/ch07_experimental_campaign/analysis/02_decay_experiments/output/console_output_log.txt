@@ -1,0 +1,49 @@
+Script directory : chapter_support/ch07_experimental_campaign/analysis/02_decay_experiments
+Repository root : <repository-root>
+Data directory   : <repository-root>/experimental_data/decay_experiments
+Output directory : chapter_support/ch07_experimental_campaign/analysis/02_decay_experiments/output
+Assumed total coil resistance (parallel): 3.03 Ω
+Voltage-speed fit: through-origin physical fit
+
+Found 36 CSV files across 6 load folders.
+
+================================================================================
+K_emf EXTRACTION FROM VOLTAGE–SPEED RELATIONSHIP
+================================================================================
+  Open circuit   : slope = 12.494 V·s/m,  K_emf = 12.494 V·s/m,  R² = 0.810  (direct (open circuit))
+  19.7 Ω         : slope = 10.443 V·s/m,  K_emf = 12.035 V·s/m,  R² = 0.800  (loaded bypass)
+  9.8 Ω          : slope = 10.193 V·s/m,  K_emf = 13.285 V·s/m,  R² = 0.866  (loaded bypass)
+  5.0 Ω          : slope = 8.085 V·s/m,  K_emf = 12.801 V·s/m,  R² = 0.878  (loaded bypass)
+  3.2 Ω          : slope = 6.411 V·s/m,  K_emf = 12.131 V·s/m,  R² = 0.844  (loaded bypass)
+  2.0 Ω          : slope = 5.025 V·s/m,  K_emf = 11.953 V·s/m,  R² = 0.839  (loaded bypass)
+
+  Open-circuit K_emf (cleanest):  12.494 V·s/m  →  K² = 156.1
+  Mean K_emf across all loads:    12.450 ± 0.518 V·s/m
+  (Compare K² with damping decomposition from decay_analysis)
+  Damping-decomposition K_emf: 14.353 ± 0.145 V·s/m (through-origin R² = 0.997)
+  → kemf_by_load.csv
+  → kemf_cross_validation.csv
+  → kemf_by_load.tex
+  → kemf_cross_validation.tex
+================================================================================
+
+  → fig_kemf_voltage_speed.png
+  → fig_kemf_comparison.png
+  → fig_kemf_cross_validation.png
+
+Estimated k_eff from measured ω_n: 179.4 N/m (ω_n source: run_metrics.csv, f_n = 0.836 Hz)
+  → fig_energy_partition.png
+
+================================================================================
+ENERGY PARTITION SUMMARY (loaded cases only)
+================================================================================
+  Estimated k_eff = 179.4 N/m  (from ω_n = 0.836 Hz, m = 6.5 kg)
+  19.7 Ω         : E_init = 3.02 J,  E_elec = 1.303 J,  η = 43.2 ± 1.9%
+  9.8 Ω          : E_init = 2.91 J,  E_elec = 1.340 J,  η = 46.3 ± 8.3%
+  5.0 Ω          : E_init = 3.33 J,  E_elec = 1.408 J,  η = 42.3 ± 2.3%
+  3.2 Ω          : E_init = 3.34 J,  E_elec = 1.116 J,  η = 33.5 ± 1.6%
+  2.0 Ω          : E_init = 3.40 J,  E_elec = 0.962 J,  η = 28.3 ± 1.0%
+================================================================================
+
+All supplementary outputs saved to: experiments/analysis/02_decay_experiments/output
+Console log saved to: experiments/analysis/02_decay_experiments/output/console_output_log.txt

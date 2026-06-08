@@ -1,0 +1,327 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Wave Simulator Motor Dashboard</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar card">
+      <div class="title-block">
+        <h1>Wave Simulator Dashboard</h1>
+        <div class="subtitle">Manual motor control, soft limits, live speed and translation, and browser-loss failsafe.</div>
+      </div>
+      <div class="header-actions">
+        <button id="sensorDetailToggleBtn" class="btn btn-secondary">Show Sensor Detail Plots</button>
+        <button id="clearFaultBtn" class="btn btn-secondary">Clear Fault</button>
+        <button id="zeroHereBtn" class="btn btn-secondary">Set Current Position = 0 m</button>
+        <button id="killBtn" class="btn btn-danger">KILL MOTOR</button>
+      </div>
+    </header>
+
+    <section class="status-grid">
+      <div class="card stat-card">
+        <div class="stat-label">Mode</div>
+        <div id="modeValue" class="stat-value">--</div>
+      </div>
+      <div class="card stat-card">
+        <div class="stat-label">Translation</div>
+        <div id="positionValue" class="stat-value">-- m</div>
+      </div>
+      <div class="card stat-card">
+        <div class="stat-label">Speed</div>
+        <div id="speedValue" class="stat-value">-- m/s</div>
+      </div>
+      <div class="card stat-card">
+        <div class="stat-label">Applied Output</div>
+        <div id="dutyValue" class="stat-value">-- %</div>
+      </div>
+      <div class="card stat-card wide">
+        <div class="stat-label">Status</div>
+        <div id="statusValue" class="stat-status">Ready</div>
+      </div>
+    </section>
+
+    <main id="mainGrid" class="main-grid">
+      <section class="card panel manual-panel">
+        <div class="panel-head">
+          <h2>Manual Control</h2>
+          <span class="panel-note">Motor moves only while held.</span>
+        </div>
+        <div class="manual-controls">
+          <div class="arrow-stack">
+            <button id="upHoldBtn" class="hold-btn up">▲<span>Hold Up</span></button>
+            <button id="downHoldBtn" class="hold-btn down">▼<span>Hold Down</span></button>
+          </div>
+          <div class="form-grid compact-grid">
+            <label>
+              <span>Up effort (%)</span>
+              <input id="manualUpDuty" type="number" min="0" max="50" step="0.1">
+            </label>
+            <label>
+              <span>Down effort (%)</span>
+              <input id="manualDownDuty" type="number" min="0" max="50" step="0.1">
+            </label>
+            <label>
+              <span>Apply ramp (%/s)</span>
+              <input id="manualApplyRamp" type="number" min="1" max="200" step="0.5">
+            </label>
+            <label>
+              <span>Ramp to neutral (%/s)</span>
+              <input id="rampToNeutral" type="number" min="1" max="200" step="0.5">
+            </label>
+          </div>
+          <div class="neutral-bias-box">
+            <div class="neutral-bias-head">
+              <span class="neutral-bias-title">Calibrated neutral hold</span>
+              <span class="neutral-bias-note">1% per click. Positive = up hold, negative = down hold.</span>
+            </div>
+            <div class="neutral-bias-controls">
+              <button id="neutralHoldDownBtn" class="trim-btn trim-btn-down" type="button" title="Decrease idle hold by 1%">▼</button>
+              <input id="neutralHoldValue" class="trim-display" type="number" step="1" readonly>
+              <button id="neutralHoldZeroBtn" class="trim-btn trim-btn-zero" type="button" title="Reset idle hold to 0%">0</button>
+              <button id="neutralHoldUpBtn" class="trim-btn trim-btn-up" type="button" title="Increase idle hold by 1%">▲</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="card panel wave-panel">
+        <div class="panel-head">
+          <h2>Wave Motion (PID)</h2>
+          <span class="panel-note">Sinusoidal position tracking via closed-loop PID control.</span>
+        </div>
+        <div class="wave-inner">
+          <div class="form-grid">
+            <label>
+              <span>Amplitude (m)</span>
+              <input id="waveAmplitude" type="number" min="0.01" max="5" step="0.01">
+            </label>
+            <label>
+              <span>Period (s)</span>
+              <input id="wavePeriod" type="number" min="0.5" max="60" step="0.1">
+            </label>
+            <label>
+              <span>Kp (proportional)</span>
+              <input id="waveKp" type="number" min="0" max="200" step="0.5">
+            </label>
+            <label>
+              <span>Ki (integral)</span>
+              <input id="waveKi" type="number" min="0" max="100" step="0.5">
+            </label>
+            <label>
+              <span>Kd (derivative)</span>
+              <input id="waveKd" type="number" min="0" max="100" step="0.5">
+            </label>
+            <label>
+              <span>Gravity FF (%)</span>
+              <input id="waveGravityFf" type="number" min="-50" max="50" step="0.5">
+            </label>
+            <label>
+              <span>Velocity FF</span>
+              <input id="waveVelocityFf" type="number" min="0" max="100" step="0.5">
+            </label>
+            <label>
+              <span>Max effort (%)</span>
+              <input id="waveMaxEffort" type="number" min="1" max="50" step="0.5">
+            </label>
+          </div>
+          <div class="wave-buttons">
+            <button id="startWaveBtn" class="btn btn-primary">Start Wave</button>
+            <button id="stopWaveBtn" class="btn btn-secondary">Stop Wave</button>
+            <button id="waveSaveDefaultBtn" class="btn btn-secondary">Save on RPi</button>
+            <button id="waveSaveFileBtn" class="btn btn-secondary">Export Wave File</button>
+            <button id="waveLoadFileBtn" class="btn btn-secondary">Load Wave File</button>
+            <input id="waveLoadFileInput" type="file" accept=".json,application/json" hidden>
+          </div>
+        </div>
+      </section>
+
+      <section class="card panel experiment-panel">
+        <div class="panel-head">
+          <h2>Experiment Logging</h2>
+          <span class="panel-note">Start wave mode first, then log here. Logging begins at the next peak/trough and auto-stops after N cycles.</span>
+        </div>
+        <div class="experiment-inner">
+          <div class="experiment-status-row">
+            <div class="exp-stat">
+              <span class="exp-stat-label">Status</span>
+              <span id="expStatus" class="exp-stat-value exp-idle">Idle</span>
+            </div>
+            <div class="exp-stat">
+              <span class="exp-stat-label">Rows</span>
+              <span id="expRows" class="exp-stat-value">0</span>
+            </div>
+            <div class="exp-stat">
+              <span class="exp-stat-label">Elapsed</span>
+              <span id="expElapsed" class="exp-stat-value">—</span>
+            </div>
+            <div class="exp-stat">
+              <span class="exp-stat-label">Generator</span>
+              <span id="expGenSync" class="exp-stat-value">—</span>
+            </div>
+          </div>
+          <div class="form-grid compact-grid">
+            <label>
+              <span>Run ID</span>
+              <input id="expRunId" type="text" placeholder="auto-generated">
+            </label>
+            <label>
+              <span>Generator URL</span>
+              <input id="expGeneratorUrl" type="text" value="" placeholder="http://10.29.180.116">
+            </label>
+          </div>
+          <div class="form-grid compact-grid" style="margin-top:0.2rem">
+            <label>
+              <span>Cycles to log</span>
+              <input id="expCycles" type="number" min="1" max="100" step="1" value="6">
+            </label>
+            <label>
+              <span>Trigger at</span>
+              <select id="expTrigger">
+                <option value="peak" selected>Peak (top of wave)</option>
+                <option value="trough">Trough (bottom of wave)</option>
+              </select>
+            </label>
+          </div>
+          <div id="expProgress" class="exp-progress" style="display:none">
+            <div class="exp-progress-bar"><div id="expProgressFill" class="exp-progress-fill"></div></div>
+            <span id="expProgressLabel" class="exp-progress-label"></span>
+          </div>
+          <div class="experiment-buttons">
+            <button id="expStartBtn" class="btn btn-primary">Start Experiment</button>
+            <button id="expStopBtn" class="btn btn-danger" disabled>Stop Experiment</button>
+            <button id="expSaveGeneratorUrlBtn" class="btn btn-secondary">Save Generator URL</button>
+            <button id="expPingBtn" class="btn btn-secondary">Ping Generator</button>
+          </div>
+          <div id="expLogList" class="exp-log-list"></div>
+        </div>
+      </section>
+
+      <section class="card panel sweep-panel">
+        <div class="panel-head">
+          <h2>Frequency Sweep</h2>
+        </div>
+        <div class="experiment-inner">
+          <div class="form-grid compact-grid">
+            <label>
+              <span>Target period (s)</span>
+              <input id="sweepTargetPeriod" type="number" min="0.5" max="60" step="0.1" value="2.0">
+            </label>
+            <label>
+              <span>Cycles per step</span>
+              <input id="sweepCyclesPerStep" type="number" min="1" max="100" step="1" value="4">
+            </label>
+            <label>
+              <span>Step size (s)</span>
+              <input id="sweepStepSize" type="number" min="0.05" max="10" step="0.05" value="0.5">
+            </label>
+            <label>
+              <span>Trigger at</span>
+              <select id="sweepTrigger">
+                <option value="peak" selected>Peak</option>
+                <option value="trough">Trough</option>
+              </select>
+            </label>
+          </div>
+          <div class="experiment-status-row" style="margin-top:0.3rem">
+            <div class="exp-stat">
+              <span class="exp-stat-label">Sweep</span>
+              <span id="sweepStatus" class="exp-stat-value exp-idle">Idle</span>
+            </div>
+            <div class="exp-stat">
+              <span class="exp-stat-label">Step</span>
+              <span id="sweepStep" class="exp-stat-value">—</span>
+            </div>
+            <div class="exp-stat">
+              <span class="exp-stat-label">Cycles</span>
+              <span id="sweepCycles" class="exp-stat-value">—</span>
+            </div>
+          </div>
+          <div id="sweepProgress" class="exp-progress" style="display:none">
+            <div class="exp-progress-bar"><div id="sweepProgressFill" class="exp-progress-fill"></div></div>
+            <span id="sweepProgressLabel" class="exp-progress-label"></span>
+          </div>
+          <div class="experiment-buttons">
+            <button id="sweepStartBtn" class="btn btn-primary">Start Sweep</button>
+            <button id="sweepStopBtn" class="btn btn-danger" disabled>Stop Sweep</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="card panel safety-panel">
+        <div class="panel-head">
+          <h2>Safety & Limits</h2>
+        </div>
+        <div class="safety-fields">
+          <label>
+            <span>Upper soft limit (m)</span>
+            <input id="upperLimit" type="number" step="0.01">
+          </label>
+          <label>
+            <span>Lower soft limit (m)</span>
+            <input id="lowerLimit" type="number" step="0.01">
+          </label>
+          <label>
+            <span>Applied direction</span>
+            <input id="appliedDirection" type="text" disabled>
+          </label>
+          <label>
+            <span>Wave target (m)</span>
+            <input id="waveTarget" type="text" disabled>
+          </label>
+          <label>
+            <span>Heartbeat age (s)</span>
+            <input id="heartbeatAge" type="text" disabled>
+          </label>
+          <label>
+            <span>Simulation mode</span>
+            <input id="simulationMode" type="text" disabled>
+          </label>
+        </div>
+        <div class="small-note">
+          Keys: <strong>↑</strong> up, <strong>↓</strong> down, <strong>Space</strong> stop, <strong>K</strong> kill.
+        </div>
+      </section>
+
+      <section class="card plot-panel position-plot-panel">
+        <div class="panel-head tight">
+          <h2>Translation vs Time</h2>
+          <span class="panel-note">Zeroed position</span>
+        </div>
+        <svg id="positionPlot" class="plot-svg" viewBox="0 0 640 240" preserveAspectRatio="none"></svg>
+      </section>
+
+      <section class="card plot-panel speed-plot-panel">
+        <div class="panel-head tight">
+          <h2>Speed vs Time</h2>
+          <span class="panel-note">Windowed Hall speed</span>
+        </div>
+        <svg id="speedPlot" class="plot-svg" viewBox="0 0 640 240" preserveAspectRatio="none"></svg>
+      </section>
+    </main>
+
+    <section id="sensorDetailSection" class="details-grid" hidden>
+      <section class="card plot-panel detail-plot-panel">
+        <div class="panel-head tight">
+          <h2>Hall Sensor A / B</h2>
+          <span id="hallDetailNote" class="panel-note">Raw A (GPIO 21) and B (GPIO 20) state history</span>
+        </div>
+        <svg id="hallPlot" class="plot-svg detail-plot-svg" viewBox="0 0 640 240" preserveAspectRatio="none"></svg>
+      </section>
+
+      <section class="card plot-panel detail-plot-panel">
+        <div class="panel-head tight">
+          <h2>Magnetometer Field</h2>
+          <span id="magPlotNote" class="panel-note">FXOS8700 magnetic field history</span>
+        </div>
+        <svg id="magPlot" class="plot-svg detail-plot-svg" viewBox="0 0 640 260" preserveAspectRatio="none"></svg>
+      </section>
+    </section>
+  </div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

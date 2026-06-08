@@ -1,0 +1,167 @@
+{
+  "paths": {
+    "scriptDir": "C:\\Users\\user\\Desktop\\master_thesis\\code\\MATLAB\\chapter_8_updated_modular",
+    "outputBaseDir": "C:\\Users\\user\\Desktop\\master_thesis\\code\\MATLAB\\chapter_8_updated_modular\\output_scaled_sweep_v3_slow_6s_8s",
+    "outputDir": "C:\\Users\\user\\Desktop\\master_thesis\\code\\MATLAB\\chapter_8_updated_modular\\output_scaled_sweep_v3_slow_6s_8s\\run_20260511_035937",
+    "emCalibrationJson": "C:\\Users\\user\\Desktop\\master_thesis\\code\\MATLAB\\chapter_8_updated_modular\\output_em_replay\\em_replay_calibration.json",
+    "coupledSummaryJson": "C:\\Users\\user\\Desktop\\master_thesis\\code\\MATLAB\\chapter_8_updated_modular\\output_coupled_validation_final_cycle_resolved\\coupled_validation_summary.json",
+    "pdeFieldDir": "C:\\Users\\user\\Desktop\\master_thesis\\code\\MATLAB\\chapter_8_updated_modular\\exports_pde",
+    "pdeCacheFolder": "C:\\Users\\user\\Desktop\\master_thesis\\code\\MATLAB\\chapter_8_updated_modular\\output_pde_cache",
+    "runtimeLogPath": "C:\\Users\\user\\Desktop\\master_thesis\\code\\MATLAB\\chapter_8_updated_modular\\output_scaled_sweep_v3_slow_6s_8s\\run_20260511_035937\\runtime_log.txt",
+    "screenAllCsv": "C:\\Users\\user\\Desktop\\master_thesis\\code\\MATLAB\\chapter_8_updated_modular\\output_scaled_sweep_v3_slow_6s_8s\\run_20260511_035937\\screen_all_results_incremental.csv",
+    "candidateCsv": "C:\\Users\\user\\Desktop\\master_thesis\\code\\MATLAB\\chapter_8_updated_modular\\output_scaled_sweep_v3_slow_6s_8s\\run_20260511_035937\\long_candidates_all_incremental.csv",
+    "longAllCsv": "C:\\Users\\user\\Desktop\\master_thesis\\code\\MATLAB\\chapter_8_updated_modular\\output_scaled_sweep_v3_slow_6s_8s\\run_20260511_035937\\long_all_results_incremental.csv",
+    "caseSummaryCsv": "C:\\Users\\user\\Desktop\\master_thesis\\code\\MATLAB\\chapter_8_updated_modular\\output_scaled_sweep_v3_slow_6s_8s\\run_20260511_035937\\case_summary_incremental.csv"
+  },
+  "excitationCases": [
+    {
+      "label": "A0p375_T6p0",
+      "mode": "sinusoid",
+      "A_base_m": 0.375,
+      "T_base_s": 6,
+      "f_force_Hz": 0.16666666666666666
+    },
+    {
+      "label": "A0p500_T8p0",
+      "mode": "sinusoid",
+      "A_base_m": 0.5,
+      "T_base_s": 8,
+      "f_force_Hz": 0.125
+    }
+  ],
+  "scenarios": [
+    {
+      "name": "baseline",
+      "FcMul": 1,
+      "emMul": 1
+    },
+    {
+      "name": "low_friction",
+      "FcMul": 0.25,
+      "emMul": 1
+    },
+    {
+      "name": "higher_EM",
+      "FcMul": 1,
+      "emMul": 1.5
+    },
+    {
+      "name": "modest_combined",
+      "FcMul": 0.25,
+      "emMul": 1.5
+    }
+  ],
+  "sweep": {
+    "nCoilsGrid": [
+      3,
+      6,
+      9,
+      12,
+      18,
+      24
+    ],
+    "massGrid_kg": [
+      20,
+      30,
+      40
+    ],
+    "fnRatioGrid": [
+      0.75,
+      1,
+      1.25
+    ],
+    "connection": "parallel_exact",
+    "R_load_range_screen": [
+      3,
+      4.8920682268599291,
+      7.9774438454174836,
+      13.008733189242058,
+      21.213203435596434,
+      34.592146172399062,
+      56.409046396295921,
+      91.985634527595607,
+      150.00000000000003
+    ],
+    "R_load_range_long": [
+      4,
+      4.9420271958274729,
+      6.1059082010745911,
+      7.5438910962341579,
+      9.3205287399874841,
+      11.51557662812743,
+      14.227573217960249,
+      17.578263443446538,
+      21.718063998233166,
+      26.832815729997463,
+      33.15212626956869,
+      40.95967740592873,
+      50.605959918104922,
+      62.524007546557392,
+      77.2488364218022,
+      95.441462610643669,
+      117.91857595783799,
+      145.68920231922075,
+      179.99999999999997
+    ]
+  },
+  "selection": {
+    "powerFloor_W": 5,
+    "nTopPower": 2,
+    "nBestMarginAboveFloor": 2,
+    "nBestMarginRelative": 1,
+    "relativePowerForMargin": 0.5,
+    "maxCandidatesPerCase": 5
+  },
+  "numerics": {
+    "dt_s": 0.002,
+    "vSmooth_mps": 0.004,
+    "screen_n_natural": 2.5,
+    "screen_n_force_min": 2,
+    "screen_nSimPeriods": 5,
+    "long_n_natural": 5,
+    "long_n_force_min": 3,
+    "long_nSimPeriods": 16
+  },
+  "limits": {
+    "packagingLimit_m": 1.8,
+    "targetPower_W": 10,
+    "maxCoilCurrent_A": 5
+  },
+  "design": {
+    "coilPitch_m": 0.03,
+    "coilActiveLength_m": 0.027,
+    "endMargin_m": 0.05,
+    "k3_N_per_m3": 0,
+    "foldCoilOffsetsForPeriodicPde": true,
+    "prototypeNCoils": 3,
+    "prototypeCarriageLength_m": 0.14,
+    "nonActiveStructureMargin_m": 0.053000000000000019
+  },
+  "coil": {
+    "turnsPerCoil": 800,
+    "coilID_mm": 29.2,
+    "coilOD_mm": 45.8,
+    "coilActiveLength_mm": 27,
+    "coilRadialLayers": 16,
+    "coilAxialTurnsPerLayer": 50,
+    "magneticPeriod_m": 0.06
+  },
+  "execution": {
+    "useParallel": true,
+    "numWorkers": 8,
+    "prebuildPdeCaches": true,
+    "figureDPI": 200
+  },
+  "validated": {
+    "Rcoil_per_branch_Ohm": 10.2,
+    "Rshunt_Ohm": 0.2,
+    "RleadContact_Ohm": 0,
+    "emScaleFactor": 0.95171846960696926,
+    "coilConnection_default": "parallel_exact",
+    "pdeModelMode": "periodic_window",
+    "c_visc_Ns_per_m": 3.4,
+    "Fc_N": 0.95,
+    "m_ref_kg": 6.5,
+    "carriageLength_ref_m": 0.14
+  }
+}

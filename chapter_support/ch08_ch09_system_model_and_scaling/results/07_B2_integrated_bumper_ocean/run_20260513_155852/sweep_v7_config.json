@@ -1,0 +1,347 @@
+{
+  "paths": {
+    "scriptDir": "C:\\Users\\user\\Desktop\\master_thesis\\code\\MATLAB\\chapter_8",
+    "outputBaseDir": "C:\\Users\\user\\Desktop\\master_thesis\\code\\MATLAB\\chapter_8\\output_scaled_sweep_ocean_v7",
+    "outputDir": "C:\\Users\\user\\Desktop\\master_thesis\\code\\MATLAB\\chapter_8\\output_scaled_sweep_ocean_v7\\run_20260513_155852",
+    "waveNcPath": "C:\\Users\\user\\Desktop\\master_thesis\\code\\MATLAB\\chapter_8\\AR_TS_MO_Surtseyjardufl.nc",
+    "pdeFieldDir": "C:\\Users\\user\\Desktop\\master_thesis\\code\\MATLAB\\chapter_8\\exports_pde",
+    "pdeCacheFolder": "C:\\Users\\user\\Desktop\\master_thesis\\code\\MATLAB\\chapter_8\\output_pde_cache",
+    "emCalibrationJson": "C:\\Users\\user\\Desktop\\master_thesis\\code\\MATLAB\\chapter_8\\output_em_replay\\em_replay_calibration.json",
+    "coupledSummaryJson": "C:\\Users\\user\\Desktop\\master_thesis\\code\\MATLAB\\chapter_8\\output_coupled_validation_final_cycle_resolved\\coupled_validation_summary.json",
+    "runtimeLogPath": "C:\\Users\\user\\Desktop\\master_thesis\\code\\MATLAB\\chapter_8\\output_scaled_sweep_ocean_v7\\run_20260513_155852\\runtime_log.txt"
+  },
+  "sea": {
+    "acceptedQcFlags": [
+      1,
+      2
+    ],
+    "HsRange_m": [
+      0.05,
+      25
+    ],
+    "TzRange_s": [
+      2,
+      25
+    ],
+    "HsBinEdges_m": [
+      0,
+      0.5,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      20,
+      25
+    ],
+    "TzBinEdges_s": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      18,
+      20,
+      25
+    ],
+    "nRepresentativeStates": 10,
+    "nTopFrequencyBins": 5,
+    "nTopEnergyBins": 5,
+    "nExtremeBins": 3,
+    "minExtremeBinProbability": 0.001,
+    "operationalMaxHs_m": 4,
+    "operationalHsLimit_m": 4,
+    "minOperationalStates": 4,
+    "quickScreenStates": 3
+  },
+  "wave": {
+    "spectrumType": "bretschneider",
+    "gammaJonswap": 3.3,
+    "Tp_over_Tz": 1.286,
+    "fMin_Hz": 0.025,
+    "fMax_Hz": 0.5,
+    "nFreq": 900,
+    "baseMotionScale": 1,
+    "removeMean": true,
+    "rescaleToHs": true
+  },
+  "buoy": {
+    "diameter_m": 0.4,
+    "addedMassCoeff_Ca": 1,
+    "zeta": 0.4,
+    "water_density_kg_per_m3": 1025,
+    "g_m_per_s2": 9.81
+  },
+  "design": {
+    "buoyStructuralMass_kg": 20,
+    "coilPitch_m": 0.03,
+    "coilActiveLength_m": 0.027,
+    "endMargin_m": 0.05,
+    "prototypeNCoils": 3,
+    "prototypeCarriageLength_m": 0.14,
+    "nonActiveStructureMargin_m": 0.053000000000000019,
+    "foldCoilOffsetsForPeriodicPde": true
+  },
+  "coil": {
+    "turnsPerCoil": 800,
+    "coilID_mm": 29.2,
+    "coilOD_mm": 45.8,
+    "coilActiveLength_mm": 27,
+    "coilRadialLayers": 16,
+    "coilAxialTurnsPerLayer": 50,
+    "magneticPeriod_m": 0.06
+  },
+  "validated": {
+    "Rcoil_per_branch_Ohm": 10.2,
+    "Rshunt_Ohm": 0.2,
+    "RleadContact_Ohm": 0,
+    "emScaleFactor": 0.95171846960696926,
+    "coilConnection_default": "parallel_exact",
+    "pdeModelMode": "periodic_window",
+    "c_visc_Ns_per_m": 3.4,
+    "Fc_N": 0.95,
+    "m_ref_kg": 6.5,
+    "carriageLength_ref_m": 0.14
+  },
+  "limits": {
+    "targetPower_W": 10,
+    "maxCoilCurrent_A": 5,
+    "packageLimits_m": [
+      1.8,
+      2,
+      2.25,
+      2.5,
+      2.75
+    ],
+    "referencePackage_m": 1.8
+  },
+  "sweep": {
+    "nCoilsGrid": [
+      3,
+      6,
+      9,
+      12,
+      15
+    ],
+    "movingMassGrid_kg": [
+      10,
+      15,
+      20,
+      25,
+      30,
+      35,
+      40
+    ],
+    "fnGrid_Hz": [
+      0.3,
+      0.35,
+      0.4,
+      0.45,
+      0.5,
+      0.55,
+      0.6,
+      0.7
+    ],
+    "RloadGrid_Ohm": [
+      1.5,
+      2.2,
+      3.3,
+      4.7,
+      6.8,
+      10,
+      15,
+      22,
+      33,
+      47,
+      68,
+      100,
+      150
+    ]
+  },
+  "scenarios": [
+    {
+      "name": "baseline",
+      "FcMul": 1,
+      "emMul": 1
+    },
+    {
+      "name": "improved_guidance",
+      "FcMul": 0.5,
+      "emMul": 1
+    },
+    {
+      "name": "low_friction",
+      "FcMul": 0.25,
+      "emMul": 1
+    }
+  ],
+  "screen": {
+    "Kemf_ref_3coil_Vs_per_m": 14.34,
+    "qpp_from_qrms_factor": 5.5,
+    "nLoadHintsPerDesign": 2,
+    "packageClassEdges_m": [
+      0,
+      1.8,
+      2,
+      2.25,
+      2.5,
+      2.75,
+      null
+    ],
+    "packageClassLabels": [
+      "strict_1p8m",
+      "pkg_1p8_2p0",
+      "pkg_2p0_2p25",
+      "pkg_2p25_2p5",
+      "pkg_2p5_2p75",
+      "pkg_gt_2p75"
+    ],
+    "packageClassCounts": [
+      8,
+      8,
+      8,
+      6,
+      5,
+      0
+    ],
+    "keepTopUnconstrained": 0
+  },
+  "bumper": {
+    "xBumpMaxGrid_m": [
+      0.075,
+      0.1,
+      0.15
+    ],
+    "FstopDesignGrid_N": [
+      500,
+      1000,
+      2000
+    ],
+    "stopExponentGrid": [
+      1,
+      2
+    ],
+    "stopZetaGrid": 0.15,
+    "minQStop_m": 0.03,
+    "maxStopForce_N": 4000,
+    "maxMainStopForce_N": 2000,
+    "maxAccel_mps2": 58.86,
+    "maxContactFraction": 0.25
+  },
+  "stage": {
+    "bumperScreen": {
+      "dt_s": 0.006,
+      "evalTime_s": 160,
+      "warmupTime_s": 80,
+      "nSeeds": 1,
+      "baseModel": "wave_follower",
+      "useParallel": true
+    },
+    "loadRefine": {
+      "dt_s": 0.006,
+      "evalTime_s": 256,
+      "warmupTime_s": 128,
+      "nSeeds": 2,
+      "baseModel": "wave_follower",
+      "useParallel": true,
+      "RloadMultipliers": [
+        0.5,
+        0.7,
+        0.85,
+        1,
+        1.2,
+        1.5,
+        2
+      ],
+      "keepPerPackageClass": [
+        8,
+        8,
+        8,
+        6,
+        5,
+        0
+      ]
+    },
+    "final": {
+      "dt_s": 0.005,
+      "evalTime_s": 400,
+      "warmupTime_s": 200,
+      "nSeeds": 5,
+      "baseModel": "wave_follower",
+      "useParallel": true,
+      "keepPerPackageClass": 5,
+      "nTopForFollowup": 10
+    },
+    "stress": {
+      "run": true,
+      "dt_s": 0.006,
+      "evalTime_s": 192,
+      "warmupTime_s": 96,
+      "nSeeds": 2,
+      "baseModel": "wave_follower",
+      "useParallel": true,
+      "nCandidates": 8
+    },
+    "rao": {
+      "run": true,
+      "dt_s": 0.005,
+      "evalTime_s": 384,
+      "warmupTime_s": 192,
+      "nSeeds": 3,
+      "baseModel": "rao_by_candidate",
+      "useParallel": true,
+      "nCandidates": 8,
+      "variants": [
+        {
+          "label": "wave_follower",
+          "model": "wave_follower",
+          "zeta": null
+        },
+        {
+          "label": "rao_D0p40_zeta0p40",
+          "model": "cylinder_2nd_order",
+          "zeta": 0.4
+        },
+        {
+          "label": "rao_D0p40_zeta0p30",
+          "model": "cylinder_2nd_order",
+          "zeta": 0.3
+        },
+        {
+          "label": "rao_D0p40_zeta0p20",
+          "model": "cylinder_2nd_order",
+          "zeta": 0.2
+        }
+      ]
+    }
+  },
+  "execution": {
+    "useParallel": true,
+    "numWorkers": 8,
+    "prebuildPdeCaches": true,
+    "randomBaseSeed": 47281,
+    "figureDPI": 200,
+    "simulator": "simulate_scaled_harvester_v7"
+  }
+}

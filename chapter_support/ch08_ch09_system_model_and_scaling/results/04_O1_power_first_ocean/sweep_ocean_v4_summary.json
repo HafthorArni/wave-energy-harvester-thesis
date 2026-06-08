@@ -1,0 +1,18 @@
+{
+  "total_runtime_s": 2548.521194,
+  "total_runtime_text": "42m 28.5s",
+  "n_sea_samples": 120516,
+  "n_sea_bins": 101,
+  "n_representative_sea_states": 10,
+  "n_spectral_rows": 2160,
+  "n_new_candidates": 31,
+  "n_old_anchor_candidates": 14,
+  "n_nonlinear_candidates": 45,
+  "n_nonlinear_rows": 900,
+  "n_extreme_rows": 144,
+  "n_extreme_candidates": 8,
+  "extreme_any_stroke_violation": true,
+  "extreme_any_current_violation": false,
+  "best_screen_candidate": "OC041",
+  "best_screen_weighted_power_W": 15.188588365688446
+}

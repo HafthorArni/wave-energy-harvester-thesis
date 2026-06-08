@@ -1,0 +1,2 @@
+fit_model,slope_Kemf_squared,slope_std_err,K_emf_from_damping_Vs_per_m,K_emf_from_damping_std_err,r_squared_through_origin,free_intercept_slope,free_intercept,free_intercept_r_squared,n_loaded_points,R_coil_assumed_ohm,c_mech_mean_Ns_per_m,c_mech_std_Ns_per_m
+through_origin,206.00008379761098,4.1504631458046335,14.352703013635132,0.14458820550601775,0.9965477007636412,219.48578699734185,-2.3121873636724044,0.9901326868403205,5,3.033333333333333,7.101188195109082,0.7712749473631161

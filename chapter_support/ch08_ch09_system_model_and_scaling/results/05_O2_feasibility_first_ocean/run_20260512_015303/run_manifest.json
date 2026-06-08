@@ -1,0 +1,311 @@
+{
+  "paths": {
+    "scriptDir": "C:\\Users\\user\\Desktop\\master_thesis\\code\\MATLAB\\chapter_8",
+    "outputBaseDir": "C:\\Users\\user\\Desktop\\master_thesis\\code\\MATLAB\\chapter_8\\output_scaled_sweep_ocean_v5",
+    "outputDir": "C:\\Users\\user\\Desktop\\master_thesis\\code\\MATLAB\\chapter_8\\output_scaled_sweep_ocean_v5\\run_20260512_015303",
+    "waveNcPath": "C:\\Users\\user\\Desktop\\master_thesis\\code\\MATLAB\\chapter_8\\AR_TS_MO_Surtseyjardufl.nc",
+    "emCalibrationJson": "C:\\Users\\user\\Desktop\\master_thesis\\code\\MATLAB\\chapter_8\\output_em_replay\\em_replay_calibration.json",
+    "coupledSummaryJson": "C:\\Users\\user\\Desktop\\master_thesis\\code\\MATLAB\\chapter_8\\output_coupled_validation_final_cycle_resolved\\coupled_validation_summary.json",
+    "pdeFieldDir": "C:\\Users\\user\\Desktop\\master_thesis\\code\\MATLAB\\chapter_8\\exports_pde",
+    "pdeCacheFolder": "C:\\Users\\user\\Desktop\\master_thesis\\code\\MATLAB\\chapter_8\\output_pde_cache",
+    "priorExtractDir": "C:\\Users\\user\\Desktop\\master_thesis\\code\\MATLAB\\chapter_8\\output_scaled_sweep_ocean_v5_feasible\\run_20260512_003516\\_prior_sweep_extracts",
+    "resumeFromOutputDir": "C:\\Users\\user\\Desktop\\master_thesis\\code\\MATLAB\\chapter_8\\output_scaled_sweep_ocean_v5\\run_20260512_003516",
+    "runtimeLogPath": "C:\\Users\\user\\Desktop\\master_thesis\\code\\MATLAB\\chapter_8\\output_scaled_sweep_ocean_v5\\run_20260512_015303\\runtime_log.txt",
+    "quickScreenCsv": "C:\\Users\\user\\Desktop\\master_thesis\\code\\MATLAB\\chapter_8\\output_scaled_sweep_ocean_v5\\run_20260512_015303\\quick_screen_results_incremental.csv",
+    "operationalScreenCsv": "C:\\Users\\user\\Desktop\\master_thesis\\code\\MATLAB\\chapter_8\\output_scaled_sweep_ocean_v5\\run_20260512_015303\\operational_screen_results_incremental.csv",
+    "finalRerunCsv": "C:\\Users\\user\\Desktop\\master_thesis\\code\\MATLAB\\chapter_8\\output_scaled_sweep_ocean_v5\\run_20260512_015303\\final_per_seastate_results_incremental.csv",
+    "extremeCheckCsv": "C:\\Users\\user\\Desktop\\master_thesis\\code\\MATLAB\\chapter_8\\output_scaled_sweep_ocean_v5\\run_20260512_015303\\extreme_check_results_incremental.csv"
+  },
+  "sea": {
+    "acceptedQcFlags": [
+      1,
+      2
+    ],
+    "HsRange_m": [
+      0.05,
+      25
+    ],
+    "TzRange_s": [
+      2,
+      25
+    ],
+    "HsBinEdges_m": [
+      0,
+      0.5,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      20,
+      25
+    ],
+    "TzBinEdges_s": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      18,
+      20,
+      25
+    ],
+    "nRepresentativeStates": 10,
+    "nTopFrequencyBins": 5,
+    "nTopEnergyBins": 5,
+    "nExtremeBins": 3,
+    "minExtremeBinProbability": 0.001,
+    "operationalMaxHs_m": 4,
+    "minOperationalStates": 4,
+    "quickScreenStates": 3
+  },
+  "wave": {
+    "spectrumType": "bretschneider",
+    "gammaJonswap": 3.3,
+    "Tp_over_Tz": 1.286,
+    "fMin_Hz": 0.025,
+    "fMax_Hz": 0.5,
+    "nFreq": 900,
+    "baseMotionScale": 1,
+    "baseMotionModel": "wave_follower",
+    "buoyHeaveFn_Hz": 0.5,
+    "buoyHeaveZeta": 0.3,
+    "removeMean": true,
+    "rescaleToHs": true
+  },
+  "sweep": {
+    "nCoilsGrid": [
+      3,
+      6,
+      9,
+      12,
+      15,
+      18,
+      24
+    ],
+    "massGrid_kg": [
+      30,
+      40
+    ],
+    "fnGrid_Hz": [
+      0.25,
+      0.3,
+      0.35,
+      0.4,
+      0.5,
+      0.6
+    ],
+    "RloadGrid_Ohm": [
+      3,
+      5,
+      8,
+      13,
+      21,
+      35,
+      56,
+      92
+    ]
+  },
+  "scenarios": [
+    {
+      "name": "baseline",
+      "FcMul": 1,
+      "emMul": 1
+    },
+    {
+      "name": "higher_EM",
+      "FcMul": 1,
+      "emMul": 1.5
+    },
+    {
+      "name": "modest_combined",
+      "FcMul": 0.25,
+      "emMul": 1.5
+    }
+  ],
+  "prefilter": {
+    "enable": true,
+    "keepFeasibleTopN": 160,
+    "keepNearTopN": 60,
+    "keepExploratoryTopN": 20,
+    "nearRodMargin_m": -0.35,
+    "maxCandidates": 240,
+    "qpp_from_qrms_factor": 8,
+    "emDampingSafetyFactor": 0.5,
+    "Kemf_ref_3coil_Vs_per_m": 14.34
+  },
+  "quick": {
+    "dt_s": 0.006,
+    "evalTime_s": 120,
+    "warmupTime_s": 60,
+    "nSeeds": 1,
+    "useLoadSearch": false,
+    "R_load_range_Ohm": [
+      3,
+      5,
+      8,
+      13,
+      21,
+      35,
+      56,
+      92
+    ],
+    "keepFeasibleTopN": 80,
+    "keepNearTopN": 20,
+    "nearRodMargin_m": -0.25
+  },
+  "operational": {
+    "dt_s": 0.006,
+    "evalTime_s": 192,
+    "warmupTime_s": 96,
+    "nSeeds": 2,
+    "useLoadSearch": false,
+    "R_load_range_Ohm": [
+      3,
+      5,
+      8,
+      13,
+      21,
+      35,
+      56,
+      92
+    ]
+  },
+  "final": {
+    "runFinalRerun": true,
+    "nTopCandidates": 32,
+    "dt_s": 0.005,
+    "evalTime_s": 384,
+    "warmupTime_s": 192,
+    "nSeeds": 3,
+    "useLoadSearch": false,
+    "R_load_range_Ohm": [
+      3,
+      5,
+      8,
+      13,
+      21,
+      35,
+      56,
+      92
+    ],
+    "keepStrictFeasibleTopN": 12,
+    "keepRelaxedCutoutTopN": 10,
+    "keepRelaxedRawTopN": 10,
+    "relaxedPackageLimit_m": 2.5,
+    "relaxedPackageTolerance_m": 0.05
+  },
+  "extreme": {
+    "runExtremeCheck": false,
+    "nTopCandidates": 8,
+    "Hs_m": [
+      8,
+      10,
+      12
+    ],
+    "Tz_s": [
+      8,
+      9.5,
+      11
+    ],
+    "useFullHsTzGrid": true,
+    "dt_s": 0.006,
+    "evalTime_s": 192,
+    "warmupTime_s": 96,
+    "nSeeds": 1,
+    "useLoadSearch": false,
+    "R_load_range_Ohm": [
+      3,
+      5,
+      8,
+      13,
+      21,
+      35,
+      56,
+      92
+    ]
+  },
+  "limits": {
+    "packagingLimit_m": 1.8,
+    "targetPower_W": 10,
+    "maxCoilCurrent_A": 5
+  },
+  "design": {
+    "coilPitch_m": 0.03,
+    "coilActiveLength_m": 0.027,
+    "endMargin_m": 0.05,
+    "k3_N_per_m3": 0,
+    "foldCoilOffsetsForPeriodicPde": true,
+    "prototypeNCoils": 3,
+    "prototypeCarriageLength_m": 0.14,
+    "nonActiveStructureMargin_m": 0.053000000000000019
+  },
+  "coil": {
+    "turnsPerCoil": 800,
+    "coilID_mm": 29.2,
+    "coilOD_mm": 45.8,
+    "coilActiveLength_mm": 27,
+    "coilRadialLayers": 16,
+    "coilAxialTurnsPerLayer": 50,
+    "magneticPeriod_m": 0.06
+  },
+  "validated": {
+    "Rcoil_per_branch_Ohm": 10.2,
+    "Rshunt_Ohm": 0.2,
+    "RleadContact_Ohm": 0,
+    "emScaleFactor": 0.95171846960696926,
+    "coilConnection_default": "parallel_exact",
+    "pdeModelMode": "periodic_window",
+    "c_visc_Ns_per_m": 3.4,
+    "Fc_N": 0.95,
+    "m_ref_kg": 6.5,
+    "carriageLength_ref_m": 0.14
+  },
+  "output": {
+    "mode": "lean",
+    "saveIncrementalResults": false,
+    "archiveSourceScript": false
+  },
+  "execution": {
+    "useParallel": true,
+    "numWorkers": 8,
+    "prebuildPdeCaches": true,
+    "randomBaseSeed": 42177,
+    "figureDPI": 200,
+    "finalOnlyFromPreviousRun": true
+  },
+  "run": {
+    "scriptName": "sweep_scaled_design_ocean_v5.m",
+    "scriptVersion": "ocean_v5_feasibility_first_manifest_lean",
+    "createdLocal": "2026-05-12 01:53:03",
+    "matlabVersion": "24.2.0.3157250 (R2024b) Update 8",
+    "scriptFullPath": "C:\\Users\\user\\Desktop\\master_thesis\\code\\MATLAB\\chapter_8\\sweep_scaled_design_ocean_v5.m",
+    "scriptSha256": "a01e7e3488a3ecfefc08b74a411d719c0f4a2eeec889d54ca1a2a79208857e28",
+    "outputPolicy": "No source-script copy. All active run settings are stored in run_manifest.json.",
+    "resumeMode": "final_only_from_previous_operational_summary",
+    "resumeSourceOutputDir": "C:\\Users\\user\\Desktop\\master_thesis\\code\\MATLAB\\chapter_8\\output_scaled_sweep_ocean_v5\\run_20260512_003516",
+    "resumeSourceManifest": "C:\\Users\\user\\Desktop\\master_thesis\\code\\MATLAB\\chapter_8\\output_scaled_sweep_ocean_v5\\run_20260512_003516\\run_manifest.json",
+    "finalSelectionPolicy": "strict 1.8 m candidates plus relaxed candidates with required package <= 2.50 m (+ 0.05 m tolerance), ranked by both cutout-weighted and raw operational power"
+  }
+}

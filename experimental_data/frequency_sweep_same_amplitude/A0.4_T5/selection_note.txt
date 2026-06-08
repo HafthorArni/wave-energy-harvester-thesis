@@ -1,0 +1,6 @@
+Selected because this run has the closest measured simulator amplitude to 0.4 m for T=5 s.
+Measured actual amplitude: 0.37578 m (median per-cycle half peak-to-peak of displayed_position_m).
+Absolute error from 0.4 m: 0.02422 m.
+Original source folder: A0.4_T5
+Timestamp: 2026-04-24T23-20-25
+Commanded amplitude was not used for selection.

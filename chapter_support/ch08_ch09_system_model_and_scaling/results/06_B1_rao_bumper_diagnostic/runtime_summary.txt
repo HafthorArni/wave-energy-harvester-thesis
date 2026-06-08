@@ -1,0 +1,16 @@
+Total runtime: 9h 40m 43.5s
+Output folder: <project-root>\output_scaled_sweep_ocean_v6\run_20260512_054346
+
+Stage times:
+  regression_s              18.1s
+  sea_states_s              1.7s
+  spectral_screen_s         10.9s
+  operational_screen_s      41m 20.4s
+  final_rerun_s             4h 34m 44.4s
+  rao_sensitivity_s         1h 42m 24.7s
+  k3_sensitivity_s          1h 15m 21.3s
+  bumper_sensitivity_s      1h 19m 01.8s
+  stress_check_s            7m 15.3s
+  pareto_s                  4.7s
+  total_s                   9h 40m 43.5s
+

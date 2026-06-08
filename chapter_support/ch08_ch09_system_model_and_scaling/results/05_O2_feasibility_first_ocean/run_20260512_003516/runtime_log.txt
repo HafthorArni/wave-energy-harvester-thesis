@@ -1,0 +1,532 @@
+[2026-05-12 00:35:16] ========== SCALED DESIGN OCEAN SWEEP v5 FEASIBLE START ==========
+[2026-05-12 00:35:16] ========== STAGE 0: SEA-STATE PROCESSING ==========
+[2026-05-12 00:35:16] QC-filtered sea-state samples: 120516
+[2026-05-12 00:35:16] Representative sea states: 10
+[2026-05-12 00:35:16] Operational sea states: 6
+[2026-05-12 00:35:16] Quick-screen sea states: 3
+[2026-05-12 00:35:16] ========== STAGE 1: FIXED-LOAD DESIGN GRID ==========
+[2026-05-12 00:35:16] Full fixed-load grid rows: 2016
+[2026-05-12 00:35:18] Linear prefilter finished in 2.1s.
+[2026-05-12 00:35:18] Candidates kept for quick nonlinear screen: 240
+[2026-05-12 00:35:18] Prebuilding PDE caches for kept coil counts...
+[2026-05-12 00:35:20] ========== STAGE 2: QUICK NONLINEAR FEASIBILITY SCREEN ==========
+[2026-05-12 00:35:20] Built quick wave cache in 0.2s.
+[2026-05-12 00:35:20] QUICK wave cache built: 3 sea states x 1 seeds = 3 records
+[2026-05-12 00:35:20] QUICK candidate 1/240: OC0001 | source=fixed_load_grid | N=15, m=40.0 kg, fn=0.400 Hz
+[2026-05-12 00:35:46]   Finished OC0001 in 26.1s. Rows=3, best single-state P=21.991 W
+[2026-05-12 00:35:46] QUICK candidate 2/240: OC0002 | source=fixed_load_grid | N=15, m=40.0 kg, fn=0.400 Hz
+[2026-05-12 00:35:53]   Finished OC0002 in 7.5s. Rows=3, best single-state P=21.362 W
+[2026-05-12 00:35:53] QUICK candidate 3/240: OC0003 | source=fixed_load_grid | N=9, m=40.0 kg, fn=0.400 Hz
+[2026-05-12 00:35:59]   Finished OC0003 in 5.9s. Rows=3, best single-state P=19.775 W
+[2026-05-12 00:35:59] QUICK candidate 4/240: OC0004 | source=fixed_load_grid | N=12, m=40.0 kg, fn=0.400 Hz
+[2026-05-12 00:36:06]   Finished OC0004 in 6.7s. Rows=3, best single-state P=21.990 W
+[2026-05-12 00:36:06] QUICK candidate 5/240: OC0005 | source=fixed_load_grid | N=18, m=40.0 kg, fn=0.250 Hz
+[2026-05-12 00:36:14]   Finished OC0005 in 8.2s. Rows=3, best single-state P=23.012 W
+[2026-05-12 00:36:14] QUICK candidate 6/240: OC0006 | source=fixed_load_grid | N=9, m=40.0 kg, fn=0.400 Hz
+[2026-05-12 00:36:20]   Finished OC0006 in 5.5s. Rows=3, best single-state P=19.268 W
+[2026-05-12 00:36:20] QUICK candidate 7/240: OC0007 | source=fixed_load_grid | N=12, m=40.0 kg, fn=0.400 Hz
+[2026-05-12 00:36:26]   Finished OC0007 in 6.4s. Rows=3, best single-state P=21.375 W
+[2026-05-12 00:36:26] QUICK candidate 8/240: OC0008 | source=fixed_load_grid | N=18, m=40.0 kg, fn=0.250 Hz
+[2026-05-12 00:36:34]   Finished OC0008 in 8.0s. Rows=3, best single-state P=22.464 W
+[2026-05-12 00:36:34] QUICK candidate 9/240: OC0009 | source=fixed_load_grid | N=18, m=40.0 kg, fn=0.300 Hz
+[2026-05-12 00:36:42]   Finished OC0009 in 8.0s. Rows=3, best single-state P=25.415 W
+[2026-05-12 00:36:42] QUICK candidate 10/240: OC0010 | source=fixed_load_grid | N=18, m=40.0 kg, fn=0.300 Hz
+[2026-05-12 00:36:50]   Finished OC0010 in 8.0s. Rows=3, best single-state P=24.672 W
+[2026-05-12 00:36:50] QUICK candidate 11/240: OC0011 | source=fixed_load_grid | N=18, m=40.0 kg, fn=0.350 Hz
+[2026-05-12 00:36:58]   Finished OC0011 in 8.1s. Rows=3, best single-state P=27.669 W
+[2026-05-12 00:36:58] QUICK candidate 12/240: OC0012 | source=fixed_load_grid | N=15, m=40.0 kg, fn=0.500 Hz
+[2026-05-12 00:37:06]   Finished OC0012 in 7.3s. Rows=3, best single-state P=9.181 W
+[2026-05-12 00:37:06] QUICK candidate 13/240: OC0013 | source=fixed_load_grid | N=24, m=40.0 kg, fn=0.250 Hz
+[2026-05-12 00:37:15]   Finished OC0013 in 9.8s. Rows=3, best single-state P=19.780 W
+[2026-05-12 00:37:15] QUICK candidate 14/240: OC0014 | source=fixed_load_grid | N=15, m=40.0 kg, fn=0.400 Hz
+[2026-05-12 00:37:23]   Finished OC0014 in 7.2s. Rows=3, best single-state P=20.855 W
+[2026-05-12 00:37:23] QUICK candidate 15/240: OC0015 | source=fixed_load_grid | N=18, m=40.0 kg, fn=0.350 Hz
+[2026-05-12 00:37:31]   Finished OC0015 in 8.1s. Rows=3, best single-state P=26.943 W
+[2026-05-12 00:37:31] QUICK candidate 16/240: OC0016 | source=fixed_load_grid | N=24, m=40.0 kg, fn=0.250 Hz
+[2026-05-12 00:37:40]   Finished OC0016 in 9.7s. Rows=3, best single-state P=19.192 W
+[2026-05-12 00:37:40] QUICK candidate 17/240: OC0017 | source=fixed_load_grid | N=24, m=40.0 kg, fn=0.300 Hz
+[2026-05-12 00:37:50]   Finished OC0017 in 9.8s. Rows=3, best single-state P=23.495 W
+[2026-05-12 00:37:50] QUICK candidate 18/240: OC0018 | source=fixed_load_grid | N=15, m=40.0 kg, fn=0.500 Hz
+[2026-05-12 00:37:57]   Finished OC0018 in 7.2s. Rows=3, best single-state P=8.750 W
+[2026-05-12 00:37:57] QUICK candidate 19/240: OC0019 | source=fixed_load_grid | N=12, m=40.0 kg, fn=0.500 Hz
+[2026-05-12 00:38:04]   Finished OC0019 in 6.4s. Rows=3, best single-state P=10.013 W
+[2026-05-12 00:38:04] QUICK candidate 20/240: OC0020 | source=fixed_load_grid | N=9, m=40.0 kg, fn=0.250 Hz
+[2026-05-12 00:38:09]   Finished OC0020 in 5.5s. Rows=3, best single-state P=20.242 W
+[2026-05-12 00:38:09] QUICK candidate 21/240: OC0021 | source=fixed_load_grid | N=24, m=40.0 kg, fn=0.300 Hz
+[2026-05-12 00:38:19]   Finished OC0021 in 9.8s. Rows=3, best single-state P=22.747 W
+[2026-05-12 00:38:19] QUICK candidate 22/240: OC0022 | source=fixed_load_grid | N=15, m=40.0 kg, fn=0.250 Hz
+[2026-05-12 00:38:26]   Finished OC0022 in 7.2s. Rows=3, best single-state P=24.584 W
+[2026-05-12 00:38:26] QUICK candidate 23/240: OC0023 | source=fixed_load_grid | N=9, m=40.0 kg, fn=0.250 Hz
+[2026-05-12 00:38:32]   Finished OC0023 in 5.5s. Rows=3, best single-state P=19.814 W
+[2026-05-12 00:38:32] QUICK candidate 24/240: OC0024 | source=fixed_load_grid | N=12, m=40.0 kg, fn=0.500 Hz
+[2026-05-12 00:38:38]   Finished OC0024 in 6.4s. Rows=3, best single-state P=9.606 W
+[2026-05-12 00:38:38] QUICK candidate 25/240: OC0025 | source=fixed_load_grid | N=15, m=40.0 kg, fn=0.250 Hz
+[2026-05-12 00:38:46]   Finished OC0025 in 7.2s. Rows=3, best single-state P=24.029 W
+[2026-05-12 00:38:46] QUICK candidate 26/240: OC0026 | source=fixed_load_grid | N=24, m=40.0 kg, fn=0.350 Hz
+[2026-05-12 00:38:55]   Finished OC0026 in 9.9s. Rows=3, best single-state P=28.350 W
+[2026-05-12 00:38:55] QUICK candidate 27/240: OC0027 | source=fixed_load_grid | N=15, m=40.0 kg, fn=0.300 Hz
+[2026-05-12 00:39:03]   Finished OC0027 in 7.3s. Rows=3, best single-state P=25.553 W
+[2026-05-12 00:39:03] QUICK candidate 28/240: OC0028 | source=fixed_load_grid | N=18, m=40.0 kg, fn=0.400 Hz
+[2026-05-12 00:39:11]   Finished OC0028 in 8.2s. Rows=3, best single-state P=22.078 W
+[2026-05-12 00:39:11] QUICK candidate 29/240: OC0029 | source=fixed_load_grid | N=9, m=40.0 kg, fn=0.300 Hz
+[2026-05-12 00:39:17]   Finished OC0029 in 5.5s. Rows=3, best single-state P=19.651 W
+[2026-05-12 00:39:17] QUICK candidate 30/240: OC0030 | source=fixed_load_grid | N=9, m=40.0 kg, fn=0.500 Hz
+[2026-05-12 00:39:22]   Finished OC0030 in 5.5s. Rows=3, best single-state P=10.319 W
+[2026-05-12 00:39:22] QUICK candidate 31/240: OC0031 | source=fixed_load_grid | N=12, m=40.0 kg, fn=0.400 Hz
+[2026-05-12 00:39:28]   Finished OC0031 in 6.4s. Rows=3, best single-state P=19.745 W
+[2026-05-12 00:39:28] QUICK candidate 32/240: OC0032 | source=fixed_load_grid | N=12, m=40.0 kg, fn=0.250 Hz
+[2026-05-12 00:39:35]   Finished OC0032 in 6.4s. Rows=3, best single-state P=23.643 W
+[2026-05-12 00:39:35] QUICK candidate 33/240: OC0033 | source=fixed_load_grid | N=24, m=40.0 kg, fn=0.350 Hz
+[2026-05-12 00:39:45]   Finished OC0033 in 9.9s. Rows=3, best single-state P=27.108 W
+[2026-05-12 00:39:45] QUICK candidate 34/240: OC0034 | source=fixed_load_grid | N=15, m=40.0 kg, fn=0.300 Hz
+[2026-05-12 00:39:52]   Finished OC0034 in 7.2s. Rows=3, best single-state P=24.873 W
+[2026-05-12 00:39:52] QUICK candidate 35/240: OC0035 | source=fixed_load_grid | N=9, m=40.0 kg, fn=0.300 Hz
+[2026-05-12 00:39:57]   Finished OC0035 in 5.5s. Rows=3, best single-state P=19.207 W
+[2026-05-12 00:39:57] QUICK candidate 36/240: OC0036 | source=fixed_load_grid | N=18, m=40.0 kg, fn=0.400 Hz
+[2026-05-12 00:40:06]   Finished OC0036 in 8.1s. Rows=3, best single-state P=21.436 W
+[2026-05-12 00:40:06] QUICK candidate 37/240: OC0037 | source=fixed_load_grid | N=18, m=40.0 kg, fn=0.500 Hz
+[2026-05-12 00:40:14]   Finished OC0037 in 8.1s. Rows=3, best single-state P=9.204 W
+[2026-05-12 00:40:14] QUICK candidate 38/240: OC0038 | source=fixed_load_grid | N=18, m=40.0 kg, fn=0.250 Hz
+[2026-05-12 00:40:22]   Finished OC0038 in 8.3s. Rows=3, best single-state P=22.441 W
+[2026-05-12 00:40:22] QUICK candidate 39/240: OC0039 | source=fixed_load_grid | N=12, m=40.0 kg, fn=0.250 Hz
+[2026-05-12 00:40:28]   Finished OC0039 in 6.4s. Rows=3, best single-state P=23.149 W
+[2026-05-12 00:40:28] QUICK candidate 40/240: OC0040 | source=fixed_load_grid | N=9, m=40.0 kg, fn=0.500 Hz
+[2026-05-12 00:40:34]   Finished OC0040 in 5.5s. Rows=3, best single-state P=9.961 W
+[2026-05-12 00:40:34] QUICK candidate 41/240: OC0041 | source=fixed_load_grid | N=12, m=40.0 kg, fn=0.300 Hz
+[2026-05-12 00:40:40]   Finished OC0041 in 6.4s. Rows=3, best single-state P=23.532 W
+[2026-05-12 00:40:40] QUICK candidate 42/240: OC0042 | source=fixed_load_grid | N=15, m=40.0 kg, fn=0.500 Hz
+[2026-05-12 00:40:48]   Finished OC0042 in 7.3s. Rows=3, best single-state P=8.870 W
+[2026-05-12 00:40:48] QUICK candidate 43/240: OC0043 | source=fixed_load_grid | N=15, m=40.0 kg, fn=0.350 Hz
+[2026-05-12 00:40:55]   Finished OC0043 in 7.2s. Rows=3, best single-state P=25.704 W
+[2026-05-12 00:40:55] QUICK candidate 44/240: OC0044 | source=fixed_load_grid | N=18, m=40.0 kg, fn=0.500 Hz
+[2026-05-12 00:41:03]   Finished OC0044 in 8.0s. Rows=3, best single-state P=8.775 W
+[2026-05-12 00:41:03] QUICK candidate 45/240: OC0045 | source=fixed_load_grid | N=18, m=40.0 kg, fn=0.300 Hz
+[2026-05-12 00:41:11]   Finished OC0045 in 8.1s. Rows=3, best single-state P=24.222 W
+[2026-05-12 00:41:11] QUICK candidate 46/240: OC0046 | source=fixed_load_grid | N=12, m=40.0 kg, fn=0.300 Hz
+[2026-05-12 00:41:17]   Finished OC0046 in 6.5s. Rows=3, best single-state P=22.975 W
+[2026-05-12 00:41:17] QUICK candidate 47/240: OC0047 | source=fixed_load_grid | N=15, m=40.0 kg, fn=0.350 Hz
+[2026-05-12 00:41:25]   Finished OC0047 in 7.3s. Rows=3, best single-state P=25.086 W
+[2026-05-12 00:41:25] QUICK candidate 48/240: OC0048 | source=fixed_load_grid | N=9, m=40.0 kg, fn=0.350 Hz
+[2026-05-12 00:41:30]   Finished OC0048 in 5.5s. Rows=3, best single-state P=18.560 W
+[2026-05-12 00:41:30] QUICK candidate 49/240: OC0049 | source=fixed_load_grid | N=24, m=40.0 kg, fn=0.400 Hz
+[2026-05-12 00:41:40]   Finished OC0049 in 9.8s. Rows=3, best single-state P=20.462 W
+[2026-05-12 00:41:40] QUICK candidate 50/240: OC0050 | source=fixed_load_grid | N=24, m=40.0 kg, fn=0.500 Hz
+[2026-05-12 00:41:50]   Finished OC0050 in 9.8s. Rows=3, best single-state P=7.433 W
+[2026-05-12 00:41:50] QUICK candidate 51/240: OC0051 | source=fixed_load_grid | N=15, m=30.0 kg, fn=0.250 Hz
+[2026-05-12 00:41:57]   Finished OC0051 in 7.3s. Rows=3, best single-state P=17.262 W
+[2026-05-12 00:41:57] QUICK candidate 52/240: OC0052 | source=fixed_load_grid | N=18, m=30.0 kg, fn=0.350 Hz
+[2026-05-12 00:42:05]   Finished OC0052 in 8.2s. Rows=3, best single-state P=19.001 W
+[2026-05-12 00:42:05] QUICK candidate 53/240: OC0053 | source=fixed_load_grid | N=9, m=30.0 kg, fn=0.250 Hz
+[2026-05-12 00:42:11]   Finished OC0053 in 5.6s. Rows=3, best single-state P=16.097 W
+[2026-05-12 00:42:11] QUICK candidate 54/240: OC0054 | source=fixed_load_grid | N=15, m=40.0 kg, fn=0.500 Hz
+[2026-05-12 00:42:18]   Finished OC0054 in 7.3s. Rows=3, best single-state P=10.067 W
+[2026-05-12 00:42:18] QUICK candidate 55/240: OC0055 | source=fixed_load_grid | N=9, m=40.0 kg, fn=0.350 Hz
+[2026-05-12 00:42:24]   Finished OC0055 in 5.6s. Rows=3, best single-state P=18.136 W
+[2026-05-12 00:42:24] QUICK candidate 56/240: OC0056 | source=fixed_load_grid | N=24, m=40.0 kg, fn=0.400 Hz
+[2026-05-12 00:42:34]   Finished OC0056 in 9.9s. Rows=3, best single-state P=19.748 W
+[2026-05-12 00:42:34] QUICK candidate 57/240: OC0057 | source=fixed_load_grid | N=12, m=40.0 kg, fn=0.350 Hz
+[2026-05-12 00:42:40]   Finished OC0057 in 6.4s. Rows=3, best single-state P=22.750 W
+[2026-05-12 00:42:40] QUICK candidate 58/240: OC0058 | source=fixed_load_grid | N=18, m=40.0 kg, fn=0.350 Hz
+[2026-05-12 00:42:48]   Finished OC0058 in 8.3s. Rows=3, best single-state P=25.681 W
+[2026-05-12 00:42:48] QUICK candidate 59/240: OC0059 | source=fixed_load_grid | N=15, m=30.0 kg, fn=0.250 Hz
+[2026-05-12 00:42:55]   Finished OC0059 in 7.3s. Rows=3, best single-state P=16.744 W
+[2026-05-12 00:42:55] QUICK candidate 60/240: OC0060 | source=fixed_load_grid | N=18, m=30.0 kg, fn=0.350 Hz
+[2026-05-12 00:43:04]   Finished OC0060 in 8.2s. Rows=3, best single-state P=18.345 W
+[2026-05-12 00:43:04] QUICK candidate 61/240: OC0061 | source=fixed_load_grid | N=15, m=30.0 kg, fn=0.300 Hz
+[2026-05-12 00:43:11]   Finished OC0061 in 7.2s. Rows=3, best single-state P=18.256 W
+[2026-05-12 00:43:11] QUICK candidate 62/240: OC0062 | source=fixed_load_grid | N=15, m=40.0 kg, fn=0.500 Hz
+[2026-05-12 00:43:18]   Finished OC0062 in 7.3s. Rows=3, best single-state P=9.660 W
+[2026-05-12 00:43:18] QUICK candidate 63/240: OC0063 | source=fixed_load_grid | N=9, m=30.0 kg, fn=0.250 Hz
+[2026-05-12 00:43:24]   Finished OC0063 in 5.5s. Rows=3, best single-state P=15.640 W
+[2026-05-12 00:43:24] QUICK candidate 64/240: OC0064 | source=fixed_load_grid | N=24, m=40.0 kg, fn=0.250 Hz
+[2026-05-12 00:43:34]   Finished OC0064 in 9.9s. Rows=3, best single-state P=20.303 W
+[2026-05-12 00:43:34] QUICK candidate 65/240: OC0065 | source=fixed_load_grid | N=12, m=40.0 kg, fn=0.350 Hz
+[2026-05-12 00:43:40]   Finished OC0065 in 6.5s. Rows=3, best single-state P=22.211 W
+[2026-05-12 00:43:40] QUICK candidate 66/240: OC0066 | source=fixed_load_grid | N=15, m=40.0 kg, fn=0.400 Hz
+[2026-05-12 00:43:47]   Finished OC0066 in 7.3s. Rows=3, best single-state P=22.147 W
+[2026-05-12 00:43:47] QUICK candidate 67/240: OC0067 | source=fixed_load_grid | N=12, m=40.0 kg, fn=0.500 Hz
+[2026-05-12 00:43:54]   Finished OC0067 in 6.4s. Rows=3, best single-state P=9.388 W
+[2026-05-12 00:43:54] QUICK candidate 68/240: OC0068 | source=fixed_load_grid | N=9, m=30.0 kg, fn=0.300 Hz
+[2026-05-12 00:43:59]   Finished OC0068 in 5.5s. Rows=3, best single-state P=15.706 W
+[2026-05-12 00:43:59] QUICK candidate 69/240: OC0069 | source=fixed_load_grid | N=24, m=40.0 kg, fn=0.300 Hz
+[2026-05-12 00:44:09]   Finished OC0069 in 9.9s. Rows=3, best single-state P=23.192 W
+[2026-05-12 00:44:09] QUICK candidate 70/240: OC0070 | source=fixed_load_grid | N=15, m=30.0 kg, fn=0.300 Hz
+[2026-05-12 00:44:17]   Finished OC0070 in 7.3s. Rows=3, best single-state P=17.581 W
+[2026-05-12 00:44:17] QUICK candidate 71/240: OC0071 | source=fixed_load_grid | N=15, m=40.0 kg, fn=0.400 Hz
+[2026-05-12 00:44:24]   Finished OC0071 in 7.2s. Rows=3, best single-state P=21.537 W
+[2026-05-12 00:44:24] QUICK candidate 72/240: OC0072 | source=fixed_load_grid | N=12, m=30.0 kg, fn=0.250 Hz
+[2026-05-12 00:44:30]   Finished OC0072 in 6.5s. Rows=3, best single-state P=17.653 W
+[2026-05-12 00:44:30] QUICK candidate 73/240: OC0073 | source=fixed_load_grid | N=24, m=40.0 kg, fn=0.500 Hz
+[2026-05-12 00:44:40]   Finished OC0073 in 9.9s. Rows=3, best single-state P=7.783 W
+[2026-05-12 00:44:40] QUICK candidate 74/240: OC0074 | source=fixed_load_grid | N=12, m=40.0 kg, fn=0.500 Hz
+[2026-05-12 00:44:47]   Finished OC0074 in 6.5s. Rows=3, best single-state P=10.462 W
+[2026-05-12 00:44:47] QUICK candidate 75/240: OC0075 | source=fixed_load_grid | N=9, m=30.0 kg, fn=0.300 Hz
+[2026-05-12 00:44:52]   Finished OC0075 in 5.5s. Rows=3, best single-state P=15.226 W
+[2026-05-12 00:44:52] QUICK candidate 76/240: OC0076 | source=fixed_load_grid | N=18, m=40.0 kg, fn=0.500 Hz
+[2026-05-12 00:45:00]   Finished OC0076 in 8.2s. Rows=3, best single-state P=8.926 W
+[2026-05-12 00:45:00] QUICK candidate 77/240: OC0077 | source=fixed_load_grid | N=15, m=40.0 kg, fn=0.250 Hz
+[2026-05-12 00:45:08]   Finished OC0077 in 7.3s. Rows=3, best single-state P=22.704 W
+[2026-05-12 00:45:08] QUICK candidate 78/240: OC0078 | source=fixed_load_grid | N=18, m=30.0 kg, fn=0.250 Hz
+[2026-05-12 00:45:16]   Finished OC0078 in 8.2s. Rows=3, best single-state P=15.298 W
+[2026-05-12 00:45:16] QUICK candidate 79/240: OC0079 | source=fixed_load_grid | N=15, m=30.0 kg, fn=0.350 Hz
+[2026-05-12 00:45:23]   Finished OC0079 in 7.3s. Rows=3, best single-state P=18.696 W
+[2026-05-12 00:45:23] QUICK candidate 80/240: OC0080 | source=fixed_load_grid | N=12, m=30.0 kg, fn=0.400 Hz
+[2026-05-12 00:45:30]   Finished OC0080 in 6.4s. Rows=3, best single-state P=14.546 W
+[2026-05-12 00:45:30] QUICK candidate 81/240: OC0081 | source=fixed_load_grid | N=9, m=40.0 kg, fn=0.400 Hz
+[2026-05-12 00:45:35]   Finished OC0081 in 5.7s. Rows=3, best single-state P=16.429 W
+[2026-05-12 00:45:35] QUICK candidate 82/240: OC0082 | source=fixed_load_grid | N=24, m=40.0 kg, fn=0.350 Hz
+[2026-05-12 00:45:45]   Finished OC0082 in 9.9s. Rows=3, best single-state P=27.068 W
+[2026-05-12 00:45:45] QUICK candidate 83/240: OC0083 | source=fixed_load_grid | N=12, m=30.0 kg, fn=0.250 Hz
+[2026-05-12 00:45:52]   Finished OC0083 in 6.5s. Rows=3, best single-state P=17.136 W
+[2026-05-12 00:45:52] QUICK candidate 84/240: OC0084 | source=fixed_load_grid | N=12, m=40.0 kg, fn=0.400 Hz
+[2026-05-12 00:45:58]   Finished OC0084 in 6.4s. Rows=3, best single-state P=20.082 W
+[2026-05-12 00:45:58] QUICK candidate 85/240: OC0085 | source=fixed_load_grid | N=12, m=30.0 kg, fn=0.300 Hz
+[2026-05-12 00:46:05]   Finished OC0085 in 6.6s. Rows=3, best single-state P=17.745 W
+[2026-05-12 00:46:05] QUICK candidate 86/240: OC0086 | source=fixed_load_grid | N=12, m=40.0 kg, fn=0.500 Hz
+[2026-05-12 00:46:11]   Finished OC0086 in 6.5s. Rows=3, best single-state P=10.102 W
+[2026-05-12 00:46:11] QUICK candidate 87/240: OC0087 | source=fixed_load_grid | N=18, m=30.0 kg, fn=0.400 Hz
+[2026-05-12 00:46:19]   Finished OC0087 in 8.2s. Rows=3, best single-state P=14.915 W
+[2026-05-12 00:46:19] QUICK candidate 88/240: OC0088 | source=fixed_load_grid | N=15, m=40.0 kg, fn=0.300 Hz
+[2026-05-12 00:46:27]   Finished OC0088 in 7.3s. Rows=3, best single-state P=23.291 W
+[2026-05-12 00:46:27] QUICK candidate 89/240: OC0089 | source=fixed_load_grid | N=18, m=40.0 kg, fn=0.400 Hz
+[2026-05-12 00:46:35]   Finished OC0089 in 8.2s. Rows=3, best single-state P=21.051 W
+[2026-05-12 00:46:35] QUICK candidate 90/240: OC0090 | source=fixed_load_grid | N=9, m=40.0 kg, fn=0.400 Hz
+[2026-05-12 00:46:40]   Finished OC0090 in 5.5s. Rows=3, best single-state P=16.034 W
+[2026-05-12 00:46:40] QUICK candidate 91/240: OC0091 | source=fixed_load_grid | N=12, m=40.0 kg, fn=0.400 Hz
+[2026-05-12 00:46:47]   Finished OC0091 in 6.4s. Rows=3, best single-state P=19.567 W
+[2026-05-12 00:46:47] QUICK candidate 92/240: OC0092 | source=fixed_load_grid | N=18, m=30.0 kg, fn=0.300 Hz
+[2026-05-12 00:46:55]   Finished OC0092 in 8.2s. Rows=3, best single-state P=16.637 W
+[2026-05-12 00:46:55] QUICK candidate 93/240: OC0093 | source=fixed_load_grid | N=15, m=30.0 kg, fn=0.350 Hz
+[2026-05-12 00:47:02]   Finished OC0093 in 7.4s. Rows=3, best single-state P=18.097 W
+[2026-05-12 00:47:02] QUICK candidate 94/240: OC0094 | source=fixed_load_grid | N=9, m=30.0 kg, fn=0.350 Hz
+[2026-05-12 00:47:08]   Finished OC0094 in 5.6s. Rows=3, best single-state P=14.915 W
+[2026-05-12 00:47:08] QUICK candidate 95/240: OC0095 | source=fixed_load_grid | N=12, m=40.0 kg, fn=0.250 Hz
+[2026-05-12 00:47:15]   Finished OC0095 in 6.5s. Rows=3, best single-state P=20.613 W
+[2026-05-12 00:47:15] QUICK candidate 96/240: OC0096 | source=fixed_load_grid | N=9, m=40.0 kg, fn=0.500 Hz
+[2026-05-12 00:47:20]   Finished OC0096 in 5.6s. Rows=3, best single-state P=10.112 W
+[2026-05-12 00:47:20] QUICK candidate 97/240: OC0097 | source=fixed_load_grid | N=12, m=30.0 kg, fn=0.300 Hz
+[2026-05-12 00:47:27]   Finished OC0097 in 6.5s. Rows=3, best single-state P=17.178 W
+[2026-05-12 00:47:27] QUICK candidate 98/240: OC0098 | source=fixed_load_grid | N=18, m=30.0 kg, fn=0.400 Hz
+[2026-05-12 00:47:35]   Finished OC0098 in 8.2s. Rows=3, best single-state P=14.321 W
+[2026-05-12 00:47:35] QUICK candidate 99/240: OC0099 | source=fixed_load_grid | N=12, m=30.0 kg, fn=0.500 Hz
+[2026-05-12 00:47:41]   Finished OC0099 in 6.5s. Rows=3, best single-state P=6.755 W
+[2026-05-12 00:47:41] QUICK candidate 100/240: OC0100 | source=fixed_load_grid | N=15, m=40.0 kg, fn=0.350 Hz
+[2026-05-12 00:47:49]   Finished OC0100 in 7.4s. Rows=3, best single-state P=23.209 W
+[2026-05-12 00:47:49] QUICK candidate 101/240: OC0101 | source=fixed_load_grid | N=9, m=30.0 kg, fn=0.350 Hz
+[2026-05-12 00:47:54]   Finished OC0101 in 5.6s. Rows=3, best single-state P=14.455 W
+[2026-05-12 00:47:54] QUICK candidate 102/240: OC0102 | source=fixed_load_grid | N=9, m=40.0 kg, fn=0.500 Hz
+[2026-05-12 00:48:00]   Finished OC0102 in 5.5s. Rows=3, best single-state P=9.811 W
+[2026-05-12 00:48:00] QUICK candidate 103/240: OC0103 | source=fixed_load_grid | N=12, m=40.0 kg, fn=0.300 Hz
+[2026-05-12 00:48:06]   Finished OC0103 in 6.4s. Rows=3, best single-state P=20.408 W
+[2026-05-12 00:48:06] QUICK candidate 104/240: OC0104 | source=fixed_load_grid | N=24, m=40.0 kg, fn=0.400 Hz
+[2026-05-12 00:48:16]   Finished OC0104 in 9.9s. Rows=3, best single-state P=20.108 W
+[2026-05-12 00:48:16] QUICK candidate 105/240: OC0105 | source=fixed_load_grid | N=12, m=30.0 kg, fn=0.350 Hz
+[2026-05-12 00:48:23]   Finished OC0105 in 6.4s. Rows=3, best single-state P=17.317 W
+[2026-05-12 00:48:23] QUICK candidate 106/240: OC0106 | source=fixed_load_grid | N=9, m=30.0 kg, fn=0.500 Hz
+[2026-05-12 00:48:28]   Finished OC0106 in 5.6s. Rows=3, best single-state P=7.310 W
+[2026-05-12 00:48:28] QUICK candidate 107/240: OC0107 | source=fixed_load_grid | N=18, m=40.0 kg, fn=0.500 Hz
+[2026-05-12 00:48:37]   Finished OC0107 in 8.5s. Rows=3, best single-state P=10.107 W
+[2026-05-12 00:48:37] QUICK candidate 108/240: OC0108 | source=fixed_load_grid | N=15, m=40.0 kg, fn=0.500 Hz
+[2026-05-12 00:48:45]   Finished OC0108 in 7.7s. Rows=3, best single-state P=9.519 W
+[2026-05-12 00:48:45] QUICK candidate 109/240: OC0109 | source=fixed_load_grid | N=9, m=40.0 kg, fn=0.500 Hz
+[2026-05-12 00:48:50]   Finished OC0109 in 5.7s. Rows=3, best single-state P=9.129 W
+[2026-05-12 00:48:50] QUICK candidate 110/240: OC0110 | source=fixed_load_grid | N=18, m=30.0 kg, fn=0.350 Hz
+[2026-05-12 00:48:59]   Finished OC0110 in 8.4s. Rows=3, best single-state P=17.977 W
+[2026-05-12 00:48:59] QUICK candidate 111/240: OC0111 | source=fixed_load_grid | N=12, m=30.0 kg, fn=0.500 Hz
+[2026-05-12 00:49:05]   Finished OC0111 in 6.6s. Rows=3, best single-state P=6.383 W
+[2026-05-12 00:49:05] QUICK candidate 112/240: OC0112 | source=fixed_load_grid | N=15, m=30.0 kg, fn=0.400 Hz
+[2026-05-12 00:49:13]   Finished OC0112 in 7.4s. Rows=3, best single-state P=15.822 W
+[2026-05-12 00:49:13] QUICK candidate 113/240: OC0113 | source=fixed_load_grid | N=12, m=30.0 kg, fn=0.350 Hz
+[2026-05-12 00:49:19]   Finished OC0113 in 6.5s. Rows=3, best single-state P=16.770 W
+[2026-05-12 00:49:19] QUICK candidate 114/240: OC0114 | source=fixed_load_grid | N=18, m=40.0 kg, fn=0.500 Hz
+[2026-05-12 00:49:27]   Finished OC0114 in 8.3s. Rows=3, best single-state P=9.698 W
+[2026-05-12 00:49:27] QUICK candidate 115/240: OC0115 | source=fixed_load_grid | N=18, m=30.0 kg, fn=0.500 Hz
+[2026-05-12 00:49:36]   Finished OC0115 in 8.2s. Rows=3, best single-state P=5.826 W
+[2026-05-12 00:49:36] QUICK candidate 116/240: OC0116 | source=fixed_load_grid | N=15, m=30.0 kg, fn=0.250 Hz
+[2026-05-12 00:49:43]   Finished OC0116 in 7.4s. Rows=3, best single-state P=16.459 W
+[2026-05-12 00:49:43] QUICK candidate 117/240: OC0117 | source=fixed_load_grid | N=9, m=30.0 kg, fn=0.500 Hz
+[2026-05-12 00:49:49]   Finished OC0117 in 5.6s. Rows=3, best single-state P=6.961 W
+[2026-05-12 00:49:49] QUICK candidate 118/240: OC0118 | source=fixed_load_grid | N=24, m=40.0 kg, fn=0.500 Hz
+[2026-05-12 00:49:59]   Finished OC0118 in 10.0s. Rows=3, best single-state P=9.233 W
+[2026-05-12 00:49:59] QUICK candidate 119/240: OC0119 | source=fixed_load_grid | N=15, m=30.0 kg, fn=0.500 Hz
+[2026-05-12 00:50:06]   Finished OC0119 in 7.4s. Rows=3, best single-state P=5.656 W
+[2026-05-12 00:50:06] QUICK candidate 120/240: OC0120 | source=fixed_load_grid | N=15, m=30.0 kg, fn=0.400 Hz
+[2026-05-12 00:50:13]   Finished OC0120 in 7.4s. Rows=3, best single-state P=15.240 W
+[2026-05-12 00:50:13] QUICK candidate 121/240: OC0121 | source=fixed_load_grid | N=12, m=40.0 kg, fn=0.350 Hz
+[2026-05-12 00:50:20]   Finished OC0121 in 6.5s. Rows=3, best single-state P=19.685 W
+[2026-05-12 00:50:20] QUICK candidate 122/240: OC0122 | source=fixed_load_grid | N=24, m=30.0 kg, fn=0.350 Hz
+[2026-05-12 00:50:30]   Finished OC0122 in 10.1s. Rows=3, best single-state P=17.871 W
+[2026-05-12 00:50:30] QUICK candidate 123/240: OC0123 | source=fixed_load_grid | N=15, m=40.0 kg, fn=0.400 Hz
+[2026-05-12 00:50:37]   Finished OC0123 in 7.4s. Rows=3, best single-state P=20.093 W
+[2026-05-12 00:50:37] QUICK candidate 124/240: OC0124 | source=fixed_load_grid | N=18, m=30.0 kg, fn=0.500 Hz
+[2026-05-12 00:50:46]   Finished OC0124 in 8.3s. Rows=3, best single-state P=5.453 W
+[2026-05-12 00:50:46] QUICK candidate 125/240: OC0125 | source=fixed_load_grid | N=24, m=40.0 kg, fn=0.500 Hz
+[2026-05-12 00:50:56]   Finished OC0125 in 10.1s. Rows=3, best single-state P=8.805 W
+[2026-05-12 00:50:56] QUICK candidate 126/240: OC0126 | source=fixed_load_grid | N=9, m=30.0 kg, fn=0.400 Hz
+[2026-05-12 00:51:01]   Finished OC0126 in 5.6s. Rows=3, best single-state P=13.199 W
+[2026-05-12 00:51:01] QUICK candidate 127/240: OC0127 | source=fixed_load_grid | N=15, m=30.0 kg, fn=0.300 Hz
+[2026-05-12 00:51:09]   Finished OC0127 in 7.4s. Rows=3, best single-state P=17.023 W
+[2026-05-12 00:51:09] QUICK candidate 128/240: OC0128 | source=fixed_load_grid | N=15, m=30.0 kg, fn=0.500 Hz
+[2026-05-12 00:51:16]   Finished OC0128 in 7.5s. Rows=3, best single-state P=6.783 W
+[2026-05-12 00:51:16] QUICK candidate 129/240: OC0129 | source=fixed_load_grid | N=18, m=40.0 kg, fn=0.250 Hz
+[2026-05-12 00:51:25]   Finished OC0129 in 8.3s. Rows=3, best single-state P=24.695 W
+[2026-05-12 00:51:25] QUICK candidate 130/240: OC0130 | source=fixed_load_grid | N=12, m=30.0 kg, fn=0.400 Hz
+[2026-05-12 00:51:31]   Finished OC0130 in 6.5s. Rows=3, best single-state P=15.231 W
+[2026-05-12 00:51:31] QUICK candidate 131/240: OC0131 | source=fixed_load_grid | N=12, m=30.0 kg, fn=0.250 Hz
+[2026-05-12 00:51:38]   Finished OC0131 in 6.5s. Rows=3, best single-state P=15.902 W
+[2026-05-12 00:51:38] QUICK candidate 132/240: OC0132 | source=fixed_load_grid | N=18, m=40.0 kg, fn=0.300 Hz
+[2026-05-12 00:51:46]   Finished OC0132 in 8.2s. Rows=3, best single-state P=25.674 W
+[2026-05-12 00:51:46] QUICK candidate 133/240: OC0133 | source=fixed_load_grid | N=9, m=30.0 kg, fn=0.400 Hz
+[2026-05-12 00:51:51]   Finished OC0133 in 5.7s. Rows=3, best single-state P=12.772 W
+[2026-05-12 00:51:51] QUICK candidate 134/240: OC0134 | source=fixed_load_grid | N=6, m=40.0 kg, fn=0.500 Hz
+[2026-05-12 00:51:56]   Finished OC0134 in 4.8s. Rows=3, best single-state P=8.832 W
+[2026-05-12 00:51:56] QUICK candidate 135/240: OC0135 | source=fixed_load_grid | N=18, m=30.0 kg, fn=0.400 Hz
+[2026-05-12 00:52:04]   Finished OC0135 in 8.2s. Rows=3, best single-state P=14.470 W
+[2026-05-12 00:52:04] QUICK candidate 136/240: OC0136 | source=fixed_load_grid | N=18, m=40.0 kg, fn=0.250 Hz
+[2026-05-12 00:52:13]   Finished OC0136 in 8.3s. Rows=3, best single-state P=24.153 W
+[2026-05-12 00:52:13] QUICK candidate 137/240: OC0137 | source=fixed_load_grid | N=15, m=40.0 kg, fn=0.500 Hz
+[2026-05-12 00:52:20]   Finished OC0137 in 7.4s. Rows=3, best single-state P=10.550 W
+[2026-05-12 00:52:20] QUICK candidate 138/240: OC0138 | source=fixed_load_grid | N=12, m=40.0 kg, fn=0.500 Hz
+[2026-05-12 00:52:27]   Finished OC0138 in 6.5s. Rows=3, best single-state P=9.438 W
+[2026-05-12 00:52:27] QUICK candidate 139/240: OC0139 | source=fixed_load_grid | N=12, m=30.0 kg, fn=0.500 Hz
+[2026-05-12 00:52:33]   Finished OC0139 in 6.5s. Rows=3, best single-state P=6.424 W
+[2026-05-12 00:52:33] QUICK candidate 140/240: OC0140 | source=fixed_load_grid | N=12, m=30.0 kg, fn=0.400 Hz
+[2026-05-12 00:52:40]   Finished OC0140 in 6.5s. Rows=3, best single-state P=14.705 W
+[2026-05-12 00:52:40] QUICK candidate 141/240: OC0141 | source=fixed_load_grid | N=12, m=30.0 kg, fn=0.500 Hz
+[2026-05-12 00:52:46]   Finished OC0141 in 6.6s. Rows=3, best single-state P=7.371 W
+[2026-05-12 00:52:46] QUICK candidate 142/240: OC0142 | source=fixed_load_grid | N=15, m=30.0 kg, fn=0.500 Hz
+[2026-05-12 00:52:54]   Finished OC0142 in 7.4s. Rows=3, best single-state P=6.407 W
+[2026-05-12 00:52:54] QUICK candidate 143/240: OC0143 | source=fixed_load_grid | N=18, m=40.0 kg, fn=0.300 Hz
+[2026-05-12 00:53:02]   Finished OC0143 in 8.3s. Rows=3, best single-state P=24.996 W
+[2026-05-12 00:53:02] QUICK candidate 144/240: OC0144 | source=fixed_load_grid | N=15, m=30.0 kg, fn=0.350 Hz
+[2026-05-12 00:53:09]   Finished OC0144 in 7.3s. Rows=3, best single-state P=17.195 W
+[2026-05-12 00:53:09] QUICK candidate 145/240: OC0145 | source=fixed_load_grid | N=18, m=40.0 kg, fn=0.350 Hz
+[2026-05-12 00:53:18]   Finished OC0145 in 8.4s. Rows=3, best single-state P=25.817 W
+[2026-05-12 00:53:18] QUICK candidate 146/240: OC0146 | source=fixed_load_grid | N=15, m=40.0 kg, fn=0.500 Hz
+[2026-05-12 00:53:25]   Finished OC0146 in 7.4s. Rows=3, best single-state P=10.186 W
+[2026-05-12 00:53:25] QUICK candidate 147/240: OC0147 | source=fixed_load_grid | N=12, m=30.0 kg, fn=0.300 Hz
+[2026-05-12 00:53:32]   Finished OC0147 in 6.5s. Rows=3, best single-state P=15.820 W
+[2026-05-12 00:53:32] QUICK candidate 148/240: OC0148 | source=fixed_load_grid | N=18, m=30.0 kg, fn=0.500 Hz
+[2026-05-12 00:53:40]   Finished OC0148 in 8.2s. Rows=3, best single-state P=5.680 W
+[2026-05-12 00:53:40] QUICK candidate 149/240: OC0149 | source=fixed_load_grid | N=24, m=30.0 kg, fn=0.400 Hz
+[2026-05-12 00:53:50]   Finished OC0149 in 10.0s. Rows=3, best single-state P=12.878 W
+[2026-05-12 00:53:50] QUICK candidate 150/240: OC0150 | source=fixed_load_grid | N=6, m=40.0 kg, fn=0.500 Hz
+[2026-05-12 00:53:55]   Finished OC0150 in 4.8s. Rows=3, best single-state P=8.601 W
+[2026-05-12 00:53:55] QUICK candidate 151/240: OC0151 | source=fixed_load_grid | N=12, m=40.0 kg, fn=0.400 Hz
+[2026-05-12 00:54:01]   Finished OC0151 in 6.5s. Rows=3, best single-state P=17.348 W
+[2026-05-12 00:54:01] QUICK candidate 152/240: OC0152 | source=fixed_load_grid | N=24, m=40.0 kg, fn=0.250 Hz
+[2026-05-12 00:54:11]   Finished OC0152 in 10.1s. Rows=3, best single-state P=23.130 W
+[2026-05-12 00:54:11] QUICK candidate 153/240: OC0153 | source=fixed_load_grid | N=18, m=40.0 kg, fn=0.350 Hz
+[2026-05-12 00:54:20]   Finished OC0153 in 8.3s. Rows=3, best single-state P=25.186 W
+[2026-05-12 00:54:20] QUICK candidate 154/240: OC0154 | source=fixed_load_grid | N=12, m=30.0 kg, fn=0.500 Hz
+[2026-05-12 00:54:26]   Finished OC0154 in 6.5s. Rows=3, best single-state P=7.026 W
+[2026-05-12 00:54:26] QUICK candidate 155/240: OC0155 | source=fixed_load_grid | N=24, m=40.0 kg, fn=0.300 Hz
+[2026-05-12 00:54:36]   Finished OC0155 in 10.0s. Rows=3, best single-state P=25.519 W
+[2026-05-12 00:54:36] QUICK candidate 156/240: OC0156 | source=fixed_load_grid | N=9, m=30.0 kg, fn=0.500 Hz
+[2026-05-12 00:54:42]   Finished OC0156 in 5.7s. Rows=3, best single-state P=7.525 W
+[2026-05-12 00:54:42] QUICK candidate 157/240: OC0157 | source=fixed_load_grid | N=18, m=40.0 kg, fn=0.500 Hz
+[2026-05-12 00:54:50]   Finished OC0157 in 8.3s. Rows=3, best single-state P=9.598 W
+[2026-05-12 00:54:50] QUICK candidate 158/240: OC0158 | source=fixed_load_grid | N=24, m=40.0 kg, fn=0.250 Hz
+[2026-05-12 00:55:00]   Finished OC0158 in 10.0s. Rows=3, best single-state P=22.581 W
+[2026-05-12 00:55:00] QUICK candidate 159/240: OC0159 | source=fixed_load_grid | N=12, m=40.0 kg, fn=0.500 Hz
+[2026-05-12 00:55:07]   Finished OC0159 in 6.6s. Rows=3, best single-state P=10.317 W
+[2026-05-12 00:55:07] QUICK candidate 160/240: OC0160 | source=fixed_load_grid | N=9, m=40.0 kg, fn=0.250 Hz
+[2026-05-12 00:55:13]   Finished OC0160 in 5.7s. Rows=3, best single-state P=16.031 W
+[2026-05-12 00:55:13] QUICK candidate 161/240: OC0161 | source=fixed_load_grid | N=12, m=40.0 kg, fn=0.350 Hz
+[2026-05-12 00:55:19]   Finished OC0161 in 6.5s. Rows=3, best single-state P=25.548 W
+[2026-05-12 00:55:19] QUICK candidate 162/240: OC0162 | source=fixed_load_grid | N=12, m=40.0 kg, fn=0.350 Hz
+[2026-05-12 00:55:26]   Finished OC0162 in 6.5s. Rows=3, best single-state P=24.900 W
+[2026-05-12 00:55:26] QUICK candidate 163/240: OC0163 | source=fixed_load_grid | N=15, m=40.0 kg, fn=0.350 Hz
+[2026-05-12 00:55:33]   Finished OC0163 in 7.5s. Rows=3, best single-state P=26.862 W
+[2026-05-12 00:55:33] QUICK candidate 164/240: OC0164 | source=fixed_load_grid | N=15, m=40.0 kg, fn=0.350 Hz
+[2026-05-12 00:55:40]   Finished OC0164 in 7.4s. Rows=3, best single-state P=27.612 W
+[2026-05-12 00:55:40] QUICK candidate 165/240: OC0165 | source=fixed_load_grid | N=12, m=40.0 kg, fn=0.300 Hz
+[2026-05-12 00:55:47]   Finished OC0165 in 6.6s. Rows=3, best single-state P=24.692 W
+[2026-05-12 00:55:47] QUICK candidate 166/240: OC0166 | source=fixed_load_grid | N=15, m=40.0 kg, fn=0.350 Hz
+[2026-05-12 00:55:54]   Finished OC0166 in 7.4s. Rows=3, best single-state P=25.520 W
+[2026-05-12 00:55:54] QUICK candidate 167/240: OC0167 | source=fixed_load_grid | N=12, m=40.0 kg, fn=0.300 Hz
+[2026-05-12 00:56:01]   Finished OC0167 in 6.5s. Rows=3, best single-state P=25.360 W
+[2026-05-12 00:56:01] QUICK candidate 168/240: OC0168 | source=fixed_load_grid | N=18, m=40.0 kg, fn=0.400 Hz
+[2026-05-12 00:56:09]   Finished OC0168 in 8.3s. Rows=3, best single-state P=19.968 W
+[2026-05-12 00:56:09] QUICK candidate 169/240: OC0169 | source=fixed_load_grid | N=12, m=40.0 kg, fn=0.350 Hz
+[2026-05-12 00:56:16]   Finished OC0169 in 6.5s. Rows=3, best single-state P=22.861 W
+[2026-05-12 00:56:16] QUICK candidate 170/240: OC0170 | source=fixed_load_grid | N=15, m=40.0 kg, fn=0.300 Hz
+[2026-05-12 00:56:23]   Finished OC0170 in 7.4s. Rows=3, best single-state P=23.998 W
+[2026-05-12 00:56:23] QUICK candidate 171/240: OC0171 | source=fixed_load_grid | N=18, m=40.0 kg, fn=0.400 Hz
+[2026-05-12 00:56:32]   Finished OC0171 in 8.4s. Rows=3, best single-state P=19.680 W
+[2026-05-12 00:56:32] QUICK candidate 172/240: OC0172 | source=fixed_load_grid | N=18, m=40.0 kg, fn=0.400 Hz
+[2026-05-12 00:56:40]   Finished OC0172 in 8.2s. Rows=3, best single-state P=20.407 W
+[2026-05-12 00:56:40] QUICK candidate 173/240: OC0173 | source=fixed_load_grid | N=12, m=30.0 kg, fn=0.400 Hz
+[2026-05-12 00:56:46]   Finished OC0173 in 6.6s. Rows=3, best single-state P=15.742 W
+[2026-05-12 00:56:46] QUICK candidate 174/240: OC0174 | source=fixed_load_grid | N=9, m=40.0 kg, fn=0.350 Hz
+[2026-05-12 00:56:52]   Finished OC0174 in 5.7s. Rows=3, best single-state P=21.878 W
+[2026-05-12 00:56:52] QUICK candidate 175/240: OC0175 | source=fixed_load_grid | N=18, m=40.0 kg, fn=0.500 Hz
+[2026-05-12 00:57:00]   Finished OC0175 in 8.3s. Rows=3, best single-state P=7.741 W
+[2026-05-12 00:57:00] QUICK candidate 176/240: OC0176 | source=fixed_load_grid | N=9, m=40.0 kg, fn=0.350 Hz
+[2026-05-12 00:57:06]   Finished OC0176 in 5.6s. Rows=3, best single-state P=22.411 W
+[2026-05-12 00:57:06] QUICK candidate 177/240: OC0177 | source=fixed_load_grid | N=12, m=40.0 kg, fn=0.250 Hz
+[2026-05-12 00:57:12]   Finished OC0177 in 6.6s. Rows=3, best single-state P=23.810 W
+[2026-05-12 00:57:12] QUICK candidate 178/240: OC0178 | source=fixed_load_grid | N=12, m=30.0 kg, fn=0.400 Hz
+[2026-05-12 00:57:19]   Finished OC0178 in 6.5s. Rows=3, best single-state P=15.163 W
+[2026-05-12 00:57:19] QUICK candidate 179/240: OC0179 | source=fixed_load_grid | N=12, m=40.0 kg, fn=0.250 Hz
+[2026-05-12 00:57:25]   Finished OC0179 in 6.5s. Rows=3, best single-state P=24.354 W
+[2026-05-12 00:57:25] QUICK candidate 180/240: OC0180 | source=fixed_load_grid | N=18, m=40.0 kg, fn=0.350 Hz
+[2026-05-12 00:57:34]   Finished OC0180 in 8.3s. Rows=3, best single-state P=27.307 W
+[2026-05-12 00:57:34] QUICK candidate 181/240: OC0181 | source=fixed_load_grid | N=24, m=40.0 kg, fn=0.500 Hz
+[2026-05-12 00:57:44]   Finished OC0181 in 10.1s. Rows=3, best single-state P=7.875 W
+[2026-05-12 00:57:44] QUICK candidate 182/240: OC0182 | source=fixed_load_grid | N=12, m=40.0 kg, fn=0.500 Hz
+[2026-05-12 00:57:50]   Finished OC0182 in 6.5s. Rows=3, best single-state P=8.783 W
+[2026-05-12 00:57:50] QUICK candidate 183/240: OC0183 | source=fixed_load_grid | N=12, m=40.0 kg, fn=0.300 Hz
+[2026-05-12 00:57:57]   Finished OC0183 in 6.5s. Rows=3, best single-state P=22.864 W
+[2026-05-12 00:57:57] QUICK candidate 184/240: OC0184 | source=fixed_load_grid | N=18, m=30.0 kg, fn=0.300 Hz
+[2026-05-12 00:58:05]   Finished OC0184 in 8.2s. Rows=3, best single-state P=17.149 W
+[2026-05-12 00:58:05] QUICK candidate 185/240: OC0185 | source=fixed_load_grid | N=9, m=30.0 kg, fn=0.400 Hz
+[2026-05-12 00:58:11]   Finished OC0185 in 5.7s. Rows=3, best single-state P=15.066 W
+[2026-05-12 00:58:11] QUICK candidate 186/240: OC0186 | source=fixed_load_grid | N=15, m=40.0 kg, fn=0.250 Hz
+[2026-05-12 00:58:18]   Finished OC0186 in 7.6s. Rows=3, best single-state P=22.216 W
+[2026-05-12 00:58:18] QUICK candidate 187/240: OC0187 | source=fixed_load_grid | N=18, m=30.0 kg, fn=0.300 Hz
+[2026-05-12 00:58:27]   Finished OC0187 in 8.4s. Rows=3, best single-state P=16.492 W
+[2026-05-12 00:58:27] QUICK candidate 188/240: OC0188 | source=fixed_load_grid | N=9, m=30.0 kg, fn=0.400 Hz
+[2026-05-12 00:58:33]   Finished OC0188 in 5.7s. Rows=3, best single-state P=14.540 W
+[2026-05-12 00:58:33] QUICK candidate 189/240: OC0189 | source=fixed_load_grid | N=18, m=40.0 kg, fn=0.500 Hz
+[2026-05-12 00:58:41]   Finished OC0189 in 8.3s. Rows=3, best single-state P=7.859 W
+[2026-05-12 00:58:41] QUICK candidate 190/240: OC0190 | source=fixed_load_grid | N=15, m=40.0 kg, fn=0.300 Hz
+[2026-05-12 00:58:48]   Finished OC0190 in 7.4s. Rows=3, best single-state P=24.577 W
+[2026-05-12 00:58:48] QUICK candidate 191/240: OC0191 | source=fixed_load_grid | N=18, m=40.0 kg, fn=0.500 Hz
+[2026-05-12 00:58:57]   Finished OC0191 in 8.3s. Rows=3, best single-state P=7.418 W
+[2026-05-12 00:58:57] QUICK candidate 192/240: OC0192 | source=fixed_load_grid | N=15, m=30.0 kg, fn=0.400 Hz
+[2026-05-12 00:59:04]   Finished OC0192 in 7.4s. Rows=3, best single-state P=14.389 W
+[2026-05-12 00:59:04] QUICK candidate 193/240: OC0193 | source=fixed_load_grid | N=12, m=40.0 kg, fn=0.500 Hz
+[2026-05-12 00:59:11]   Finished OC0193 in 6.5s. Rows=3, best single-state P=8.715 W
+[2026-05-12 00:59:11] QUICK candidate 194/240: OC0194 | source=fixed_load_grid | N=12, m=40.0 kg, fn=0.500 Hz
+[2026-05-12 00:59:17]   Finished OC0194 in 6.6s. Rows=3, best single-state P=9.146 W
+[2026-05-12 00:59:17] QUICK candidate 195/240: OC0195 | source=fixed_load_grid | N=15, m=40.0 kg, fn=0.300 Hz
+[2026-05-12 00:59:25]   Finished OC0195 in 7.4s. Rows=3, best single-state P=25.322 W
+[2026-05-12 00:59:25] QUICK candidate 196/240: OC0196 | source=fixed_load_grid | N=24, m=40.0 kg, fn=0.400 Hz
+[2026-05-12 00:59:35]   Finished OC0196 in 10.0s. Rows=3, best single-state P=17.674 W
+[2026-05-12 00:59:35] QUICK candidate 197/240: OC0197 | source=fixed_load_grid | N=18, m=30.0 kg, fn=0.250 Hz
+[2026-05-12 00:59:43]   Finished OC0197 in 8.3s. Rows=3, best single-state P=14.922 W
+[2026-05-12 00:59:43] QUICK candidate 198/240: OC0198 | source=fixed_load_grid | N=18, m=30.0 kg, fn=0.250 Hz
+[2026-05-12 00:59:51]   Finished OC0198 in 8.3s. Rows=3, best single-state P=15.392 W
+[2026-05-12 00:59:51] QUICK candidate 199/240: OC0199 | source=fixed_load_grid | N=15, m=30.0 kg, fn=0.400 Hz
+[2026-05-12 00:59:59]   Finished OC0199 in 7.4s. Rows=3, best single-state P=14.876 W
+[2026-05-12 00:59:59] QUICK candidate 200/240: OC0200 | source=fixed_load_grid | N=15, m=30.0 kg, fn=0.400 Hz
+[2026-05-12 01:00:06]   Finished OC0200 in 7.4s. Rows=3, best single-state P=14.287 W
+[2026-05-12 01:00:06] QUICK candidate 201/240: OC0201 | source=fixed_load_grid | N=9, m=40.0 kg, fn=0.500 Hz
+[2026-05-12 01:00:12]   Finished OC0201 in 5.7s. Rows=3, best single-state P=9.523 W
+[2026-05-12 01:00:12] QUICK candidate 202/240: OC0202 | source=fixed_load_grid | N=9, m=40.0 kg, fn=0.500 Hz
+[2026-05-12 01:00:17]   Finished OC0202 in 5.6s. Rows=3, best single-state P=9.934 W
+[2026-05-12 01:00:17] QUICK candidate 203/240: OC0203 | source=fixed_load_grid | N=12, m=30.0 kg, fn=0.350 Hz
+[2026-05-12 01:00:24]   Finished OC0203 in 6.5s. Rows=3, best single-state P=16.990 W
+[2026-05-12 01:00:24] QUICK candidate 204/240: OC0204 | source=fixed_load_grid | N=24, m=30.0 kg, fn=0.400 Hz
+[2026-05-12 01:00:34]   Finished OC0204 in 10.1s. Rows=3, best single-state P=12.956 W
+[2026-05-12 01:00:34] QUICK candidate 205/240: OC0205 | source=fixed_load_grid | N=24, m=30.0 kg, fn=0.250 Hz
+[2026-05-12 01:00:44]   Finished OC0205 in 10.0s. Rows=3, best single-state P=13.049 W
+[2026-05-12 01:00:44] QUICK candidate 206/240: OC0206 | source=fixed_load_grid | N=24, m=30.0 kg, fn=0.300 Hz
+[2026-05-12 01:00:54]   Finished OC0206 in 10.1s. Rows=3, best single-state P=14.863 W
+[2026-05-12 01:00:54] QUICK candidate 207/240: OC0207 | source=fixed_load_grid | N=9, m=40.0 kg, fn=0.500 Hz
+[2026-05-12 01:01:00]   Finished OC0207 in 5.8s. Rows=3, best single-state P=9.163 W
+[2026-05-12 01:01:00] QUICK candidate 208/240: OC0208 | source=fixed_load_grid | N=6, m=40.0 kg, fn=0.500 Hz
+[2026-05-12 01:01:05]   Finished OC0208 in 4.8s. Rows=3, best single-state P=9.730 W
+[2026-05-12 01:01:05] QUICK candidate 209/240: OC0209 | source=fixed_load_grid | N=24, m=30.0 kg, fn=0.400 Hz
+[2026-05-12 01:01:15]   Finished OC0209 in 10.1s. Rows=3, best single-state P=12.372 W
+[2026-05-12 01:01:15] QUICK candidate 210/240: OC0210 | source=fixed_load_grid | N=6, m=40.0 kg, fn=0.500 Hz
+[2026-05-12 01:01:19]   Finished OC0210 in 4.7s. Rows=3, best single-state P=9.442 W
+[2026-05-12 01:01:19] QUICK candidate 211/240: OC0211 | source=fixed_load_grid | N=15, m=30.0 kg, fn=0.500 Hz
+[2026-05-12 01:01:27]   Finished OC0211 in 7.4s. Rows=3, best single-state P=5.815 W
+[2026-05-12 01:01:27] QUICK candidate 212/240: OC0212 | source=fixed_load_grid | N=24, m=30.0 kg, fn=0.350 Hz
+[2026-05-12 01:01:37]   Finished OC0212 in 10.0s. Rows=3, best single-state P=18.591 W
+[2026-05-12 01:01:37] QUICK candidate 213/240: OC0213 | source=fixed_load_grid | N=24, m=30.0 kg, fn=0.350 Hz
+[2026-05-12 01:01:47]   Finished OC0213 in 10.0s. Rows=3, best single-state P=17.469 W
+[2026-05-12 01:01:47] QUICK candidate 214/240: OC0214 | source=fixed_load_grid | N=15, m=30.0 kg, fn=0.500 Hz
+[2026-05-12 01:01:54]   Finished OC0214 in 7.4s. Rows=3, best single-state P=5.444 W
+[2026-05-12 01:01:54] QUICK candidate 215/240: OC0215 | source=fixed_load_grid | N=15, m=30.0 kg, fn=0.350 Hz
+[2026-05-12 01:02:02]   Finished OC0215 in 7.5s. Rows=3, best single-state P=17.887 W
+[2026-05-12 01:02:02] QUICK candidate 216/240: OC0216 | source=fixed_load_grid | N=15, m=40.0 kg, fn=0.500 Hz
+[2026-05-12 01:02:09]   Finished OC0216 in 7.5s. Rows=3, best single-state P=7.708 W
+[2026-05-12 01:02:09] QUICK candidate 217/240: OC0217 | source=fixed_load_grid | N=9, m=40.0 kg, fn=0.400 Hz
+[2026-05-12 01:02:15]   Finished OC0217 in 5.8s. Rows=3, best single-state P=16.751 W
+[2026-05-12 01:02:15] QUICK candidate 218/240: OC0218 | source=fixed_load_grid | N=12, m=40.0 kg, fn=0.250 Hz
+[2026-05-12 01:02:21]   Finished OC0218 in 6.5s. Rows=3, best single-state P=22.242 W
+[2026-05-12 01:02:21] QUICK candidate 219/240: OC0219 | source=fixed_load_grid | N=12, m=30.0 kg, fn=0.350 Hz
+[2026-05-12 01:02:28]   Finished OC0219 in 6.6s. Rows=3, best single-state P=17.999 W
+[2026-05-12 01:02:28] QUICK candidate 220/240: OC0220 | source=fixed_load_grid | N=12, m=30.0 kg, fn=0.350 Hz
+[2026-05-12 01:02:35]   Finished OC0220 in 6.6s. Rows=3, best single-state P=18.601 W
+[2026-05-12 01:02:35] QUICK candidate 221/240: OC0221 | source=fixed_load_grid | N=9, m=40.0 kg, fn=0.250 Hz
+[2026-05-12 01:02:40]   Finished OC0221 in 5.7s. Rows=3, best single-state P=15.829 W
+[2026-05-12 01:02:40] QUICK candidate 222/240: OC0222 | source=fixed_load_grid | N=12, m=40.0 kg, fn=0.250 Hz
+[2026-05-12 01:02:47]   Finished OC0222 in 6.6s. Rows=3, best single-state P=9.746 W
+[2026-05-12 01:02:47] QUICK candidate 223/240: OC0223 | source=fixed_load_grid | N=9, m=40.0 kg, fn=0.250 Hz
+[2026-05-12 01:02:53]   Finished OC0223 in 5.7s. Rows=3, best single-state P=15.424 W
+[2026-05-12 01:02:53] QUICK candidate 224/240: OC0224 | source=fixed_load_grid | N=15, m=40.0 kg, fn=0.250 Hz
+[2026-05-12 01:03:00]   Finished OC0224 in 7.5s. Rows=3, best single-state P=9.478 W
+[2026-05-12 01:03:00] QUICK candidate 225/240: OC0225 | source=fixed_load_grid | N=9, m=40.0 kg, fn=0.250 Hz
+[2026-05-12 01:03:06]   Finished OC0225 in 5.7s. Rows=3, best single-state P=12.895 W
+[2026-05-12 01:03:06] QUICK candidate 226/240: OC0226 | source=fixed_load_grid | N=6, m=40.0 kg, fn=0.250 Hz
+[2026-05-12 01:03:11]   Finished OC0226 in 4.8s. Rows=3, best single-state P=19.462 W
+[2026-05-12 01:03:11] QUICK candidate 227/240: OC0227 | source=fixed_load_grid | N=12, m=40.0 kg, fn=0.250 Hz
+[2026-05-12 01:03:17]   Finished OC0227 in 6.6s. Rows=3, best single-state P=12.857 W
+[2026-05-12 01:03:17] QUICK candidate 228/240: OC0228 | source=fixed_load_grid | N=6, m=40.0 kg, fn=0.250 Hz
+[2026-05-12 01:03:22]   Finished OC0228 in 4.8s. Rows=3, best single-state P=15.955 W
+[2026-05-12 01:03:22] QUICK candidate 229/240: OC0229 | source=fixed_load_grid | N=9, m=40.0 kg, fn=0.250 Hz
+[2026-05-12 01:03:28]   Finished OC0229 in 5.7s. Rows=3, best single-state P=9.374 W
+[2026-05-12 01:03:28] QUICK candidate 230/240: OC0230 | source=fixed_load_grid | N=6, m=40.0 kg, fn=0.250 Hz
+[2026-05-12 01:03:32]   Finished OC0230 in 4.8s. Rows=3, best single-state P=18.767 W
+[2026-05-12 01:03:32] QUICK candidate 231/240: OC0231 | source=fixed_load_grid | N=6, m=40.0 kg, fn=0.250 Hz
+[2026-05-12 01:03:37]   Finished OC0231 in 4.8s. Rows=3, best single-state P=15.366 W
+[2026-05-12 01:03:37] QUICK candidate 232/240: OC0232 | source=fixed_load_grid | N=9, m=40.0 kg, fn=0.250 Hz
+[2026-05-12 01:03:43]   Finished OC0232 in 5.6s. Rows=3, best single-state P=16.116 W
+[2026-05-12 01:03:43] QUICK candidate 233/240: OC0233 | source=fixed_load_grid | N=12, m=40.0 kg, fn=0.250 Hz
+[2026-05-12 01:03:49]   Finished OC0233 in 6.6s. Rows=3, best single-state P=16.208 W
+[2026-05-12 01:03:49] QUICK candidate 234/240: OC0234 | source=fixed_load_grid | N=9, m=40.0 kg, fn=0.250 Hz
+[2026-05-12 01:03:55]   Finished OC0234 in 5.7s. Rows=3, best single-state P=19.994 W
+[2026-05-12 01:03:55] QUICK candidate 235/240: OC0235 | source=fixed_load_grid | N=18, m=40.0 kg, fn=0.250 Hz
+[2026-05-12 01:04:04]   Finished OC0235 in 8.4s. Rows=3, best single-state P=9.795 W
+[2026-05-12 01:04:04] QUICK candidate 236/240: OC0236 | source=fixed_load_grid | N=9, m=40.0 kg, fn=0.300 Hz
+[2026-05-12 01:04:09]   Finished OC0236 in 5.8s. Rows=3, best single-state P=20.313 W
+[2026-05-12 01:04:09] QUICK candidate 237/240: OC0237 | source=fixed_load_grid | N=6, m=40.0 kg, fn=0.250 Hz
+[2026-05-12 01:04:14]   Finished OC0237 in 4.8s. Rows=3, best single-state P=22.129 W
+[2026-05-12 01:04:14] QUICK candidate 238/240: OC0238 | source=fixed_load_grid | N=12, m=40.0 kg, fn=0.250 Hz
+[2026-05-12 01:04:21]   Finished OC0238 in 6.6s. Rows=3, best single-state P=15.750 W
+[2026-05-12 01:04:21] QUICK candidate 239/240: OC0239 | source=fixed_load_grid | N=9, m=40.0 kg, fn=0.250 Hz
+[2026-05-12 01:04:26]   Finished OC0239 in 5.7s. Rows=3, best single-state P=19.196 W
+[2026-05-12 01:04:26] QUICK candidate 240/240: OC0240 | source=fixed_load_grid | N=12, m=40.0 kg, fn=0.300 Hz
+[2026-05-12 01:04:33]   Finished OC0240 in 6.6s. Rows=3, best single-state P=13.424 W
+[2026-05-12 01:04:33] Quick nonlinear screen finished in 29m 13.7s.
+[2026-05-12 01:04:33] Quick rows: 720, aggregate candidates: 240
+[2026-05-12 01:04:33] Candidates kept for operational screen: 13
+[2026-05-12 01:04:33] ========== STAGE 3: OPERATIONAL NONLINEAR SCREEN ==========
+[2026-05-12 01:04:35] Built operational wave cache in 1.5s.
+[2026-05-12 01:04:35] OPERATIONAL wave cache built: 6 sea states x 2 seeds = 12 records
+[2026-05-12 01:04:35] OPERATIONAL candidate 1/13: OC0096 | source=fixed_load_grid | N=9, m=40.0 kg, fn=0.500 Hz
+[2026-05-12 01:04:57]   Finished OC0096 in 22.3s. Rows=12, best single-state P=11.616 W
+[2026-05-12 01:04:57] OPERATIONAL candidate 2/13: OC0208 | source=fixed_load_grid | N=6, m=40.0 kg, fn=0.500 Hz
+[2026-05-12 01:05:15]   Finished OC0208 in 18.1s. Rows=12, best single-state P=11.156 W
+[2026-05-12 01:05:15] OPERATIONAL candidate 3/13: OC0102 | source=fixed_load_grid | N=9, m=40.0 kg, fn=0.500 Hz
+[2026-05-12 01:05:37]   Finished OC0102 in 21.7s. Rows=12, best single-state P=11.307 W
+[2026-05-12 01:05:37] OPERATIONAL candidate 4/13: OC0210 | source=fixed_load_grid | N=6, m=40.0 kg, fn=0.500 Hz
+[2026-05-12 01:05:55]   Finished OC0210 in 18.4s. Rows=12, best single-state P=10.857 W
+[2026-05-12 01:05:55] OPERATIONAL candidate 5/13: OC0134 | source=fixed_load_grid | N=6, m=40.0 kg, fn=0.500 Hz
+[2026-05-12 01:06:14]   Finished OC0134 in 18.7s. Rows=12, best single-state P=10.287 W
+[2026-05-12 01:06:14] OPERATIONAL candidate 6/13: OC0150 | source=fixed_load_grid | N=6, m=40.0 kg, fn=0.500 Hz
+[2026-05-12 01:06:32]   Finished OC0150 in 18.4s. Rows=12, best single-state P=10.037 W
+[2026-05-12 01:06:32] OPERATIONAL candidate 7/13: OC0081 | source=fixed_load_grid | N=9, m=40.0 kg, fn=0.400 Hz
+[2026-05-12 01:06:54]   Finished OC0081 in 21.9s. Rows=12, best single-state P=19.674 W
+[2026-05-12 01:06:54] OPERATIONAL candidate 8/13: OC0090 | source=fixed_load_grid | N=9, m=40.0 kg, fn=0.400 Hz
+[2026-05-12 01:07:16]   Finished OC0090 in 21.8s. Rows=12, best single-state P=19.216 W
+[2026-05-12 01:07:16] OPERATIONAL candidate 9/13: OC0126 | source=fixed_load_grid | N=9, m=30.0 kg, fn=0.400 Hz
+[2026-05-12 01:07:38]   Finished OC0126 in 21.9s. Rows=12, best single-state P=15.831 W
+[2026-05-12 01:07:38] OPERATIONAL candidate 10/13: OC0133 | source=fixed_load_grid | N=9, m=30.0 kg, fn=0.400 Hz
+[2026-05-12 01:08:00]   Finished OC0133 in 21.8s. Rows=12, best single-state P=15.334 W
+[2026-05-12 01:08:00] OPERATIONAL candidate 11/13: OC0159 | source=fixed_load_grid | N=12, m=40.0 kg, fn=0.500 Hz
+[2026-05-12 01:08:25]   Finished OC0159 in 25.3s. Rows=12, best single-state P=11.859 W
+[2026-05-12 01:08:25] OPERATIONAL candidate 12/13: OC0109 | source=fixed_load_grid | N=9, m=40.0 kg, fn=0.500 Hz
+[2026-05-12 01:08:47]   Finished OC0109 in 21.9s. Rows=12, best single-state P=10.292 W
+[2026-05-12 01:08:47] OPERATIONAL candidate 13/13: OC0156 | source=fixed_load_grid | N=9, m=30.0 kg, fn=0.500 Hz
+[2026-05-12 01:09:09]   Finished OC0156 in 22.1s. Rows=12, best single-state P=8.595 W
+[2026-05-12 01:09:09] Operational screen finished in 4m 35.8s.
+[2026-05-12 01:09:09] Operational rows: 156, aggregate candidates: 13
+[2026-05-12 01:09:09] Final rerun disabled by cfg.final.runFinalRerun = false.
+[2026-05-12 01:09:09] ========== SCALED DESIGN OCEAN SWEEP v5 FEASIBLE FINISHED ==========
+[2026-05-12 01:09:09] Total runtime: 33m 53.6s
+[2026-05-12 01:09:09] Output folder: C:\Users\arnih\Desktop\master_thesis\code\MATLAB\chapter_8\output_scaled_sweep_ocean_v5_feasible\run_20260512_003516

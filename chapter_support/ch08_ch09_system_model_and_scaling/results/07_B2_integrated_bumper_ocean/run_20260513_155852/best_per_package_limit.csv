@@ -1,0 +1,6 @@
+package_limit_m,candidateID,ocean_weighted_power_W,max_single_state_power_W,nCoils,movingMass_kg,fn_target_Hz,R_load_hint_Ohm,F_stop_design_N,x_bump_max_m,max_F_stop_peak_N,max_a_carriage_peak_mps2,max_stop_contact_fraction
+1.8,none,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN
+2,none,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN
+2.25,none,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN
+2.5,none,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN
+2.75,none,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN,NaN

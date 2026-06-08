@@ -1,0 +1,4 @@
+estimate,K_emf_Vs_per_m,std_err
+"Voltage-speed, open circuit",12.493511486008009,0.29185466666446697
+"Voltage-speed, mean across usable loads",12.449613002497744,0.5184427715218614
+Damping decomposition,14.352703013635132,0.1445882055060177

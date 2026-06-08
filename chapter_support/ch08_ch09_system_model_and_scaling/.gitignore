@@ -1,0 +1,21 @@
+# OS/editor files
+.DS_Store
+Thumbs.db
+*~
+*.bak
+*.tmp
+
+# Python cache and environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# MATLAB temporary/cache files
+*.asv
+*.m~
+*.slxc
+
+# Optional regenerated scratch outputs
+results/**/pde_cache_tmp/
+figures/output/*.pdf

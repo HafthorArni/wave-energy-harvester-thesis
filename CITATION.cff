@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this material, please cite the thesis and this repository."
+title: "Supporting materials for Design and Optimisation of an Internal Wave Energy Harvester for a Self-Powered Monitoring Buoy"
+authors:
+  - family-names: "Hermannsson"
+    given-names: "Hafþór Árni"
+type: dataset
+repository-code: "https://github.com/HafthorArni/wave-energy-harvester-thesis"
+date-released: "2026-06-08"

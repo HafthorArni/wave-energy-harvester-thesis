@@ -1,0 +1,60 @@
+{
+  "solution": "Magnetostatic_Setup : LastAdaptive",
+  "quantity": "B",
+  "is_vector": true,
+  "units_points": "mm",
+  "grid": {
+    "r_min_mm": 13.5,
+    "r_max_mm": 37.0,
+    "z_min_mm": -75.0,
+    "z_max_mm": 75.0,
+    "dr_mm": 0.05,
+    "dz_mm": 0.05,
+    "z_offset_mm": 0.025,
+    "r_offset_mm": 0.025,
+    "Nr": 471,
+    "Nz": 3001,
+    "order": "z-major then r-minor (for iz in 0..Nz-1, for ir in 0..Nr-1)",
+    "point_mapping": "x=R, y=0, z=Z"
+  },
+  "geometry": {
+    "num_magnets_simulated": 8,
+    "magnet_len_mm": 23.0,
+    "spacer_len_mm": 7.0,
+    "period_mm": 60.0,
+    "total_length_mm": 320.0,
+    "magnet_centers_mm": [
+      -115.5,
+      -85.5,
+      -55.5,
+      -25.5,
+      4.5,
+      34.5,
+      64.5,
+      94.5
+    ],
+    "spacer_centers_mm": [
+      -100.5,
+      -70.5,
+      -40.5,
+      -10.5,
+      19.5,
+      49.5,
+      79.5
+    ],
+    "reference_spacer": {
+      "index": 4,
+      "between_magnets": [
+        4,
+        5
+      ],
+      "z_start_mm": -14.0,
+      "z_end_mm": -7.0,
+      "z_center_mm": -10.5
+    }
+  },
+  "notes": [
+    "If quantity='B' and is_vector=True, CSV columns are typically x,y,z,Bx,By,Bz (cartesian).",
+    "For axisymmetric RZ at y=0, Bx behaves like Br and Bz is axial."
+  ]
+}

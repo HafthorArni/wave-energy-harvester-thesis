@@ -1,0 +1,9 @@
+trace_index,file,caseID,policyName,emSensitivityMul,sea_state_id,seed,Pavail_mean_W,qpp_m,accel_g
+1,trace_01_combo024_LR00241_original_EM1.40_SS07_combined_hint.csv,LR00241_original,combined_hint,1.4,SS07,31654294,34.3612110924043,2.17679129828419,4.91151114957879
+2,trace_02_combo012_LR00197_original_EM1.40_SS03_best_global_fixed.csv,LR00197_original,best_global_fixed,1.4,SS03,31550294,24.779963428296,1.93764626225786,4.52655700614384
+3,trace_03_combo001_LR00169_original_EM1.00_SS07_best_global_fixed.csv,LR00169_original,best_global_fixed,1,SS07,31154292,21.6456670918785,1.89535663038034,2.6287142479573
+4,trace_04_combo005_LR00176_original_EM1.20_SS07_best_global_fixed.csv,LR00176_original,best_global_fixed,1.2,SS07,31254293,19.7204401327204,1.86008005884778,3.7872557233656
+5,trace_05_combo010_LR00176_original_EM1.20_SS07_scheduled_fixed.csv,LR00176_original,scheduled_fixed,1.2,SS07,31254293,19.7204401327204,1.86008005884778,3.7872557233656
+6,trace_06_combo019_LR00176_original_EM1.20_SS07_combined_hint.csv,LR00176_original,combined_hint,1.2,SS07,31254293,19.5500956737403,1.77389202717815,2.33784656767785
+7,trace_07_combo022_LR00197_original_EM1.40_SS03_combined_hint.csv,LR00197_original,combined_hint,1.4,SS03,31550294,25.1214979031212,1.74012981019299,0.800531930084934
+8,trace_08_combo023_LR00197_original_EM1.40_SS03_velocity_smooth_hint.csv,LR00197_original,velocity_smooth_hint,1.4,SS03,31550294,25.0003761916179,1.80062747928158,1.39025659777853

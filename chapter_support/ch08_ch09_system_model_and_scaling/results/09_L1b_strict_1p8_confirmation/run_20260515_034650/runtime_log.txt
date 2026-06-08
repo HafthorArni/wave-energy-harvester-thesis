@@ -1,0 +1,591 @@
+
+========== STRICT 1.8 m FIVE-SEED CONFIRMATION ==========
+Script folder : <project-root>
+Output folder : <project-root>\output_dynamic_load_strict_1p8_confirm_v1\run_20260515_034650
+PDE field dir : <project-root>\exports_pde
+dt            : 0.0060 s
+Parallel      : 8 workers requested
+Started       : 2026-05-15 03:46:50
+
+Using v7 run folder:
+  <project-root>\sweeps\output_scaled_sweep_ocean_v7\run_20260513_155852
+
+Candidate/package cases: 2
+    <strong>case_index</strong>          <strong>caseID</strong>          <strong>candidateID</strong>         <strong>scenario</strong>          <strong>nCoils</strong>    <strong>movingMass_kg</strong>    <strong>fn_target_Hz</strong>    <strong>package_limit_m</strong>    <strong>R_load_hint_Ohm</strong>
+    <strong>__________</strong>    <strong>__________________</strong>    <strong>___________</strong>    <strong>___________________</strong>    <strong>______</strong>    <strong>_____________</strong>    <strong>____________</strong>    <strong>_______________</strong>    <strong>_______________</strong>
+
+        1         "LR00001_original"     "LR00001"     "low_friction"           12           40              0.45              1.8                50       
+        2         "LR00008_original"     "LR00008"     "improved_guidance"       9           40               0.5              1.8                34       
+
+Operational states: 6 | all representative states: 10
+
+========== SMOKE TEST ==========
+Building PDE electromagnetic lookup. This may take a moment.
+  Loaded PDE grid: Nr=235, Nz=1500, dr=0.0001 m, dz=0.0001 m
+  Built periodic-window lookup with 1200 q-points over 60.0 mm period.
+  K branch RMS: 15.065 15.065 15.065 15.065 15.065 15.065 15.065 15.065 15.065 15.065 15.065 15.065 Vs/m   (mean: 15.065 Vs/m)
+Saved PDE lookup cache:
+  <project-root>\output_dynamic_load_strict_1p8_confirm_v1\run_20260515_034650\pde_cache\cache_N12\pde_lookup_periodic_window_N12_1200pts_800turns.mat
+
+Smoke fixed OK: P=2.716 W, qpp=1.214 m, accel=2.37 g
+Smoke dynamic OK: P=7.847 W, qpp=1.099 m, accel=1.02 g
+
+========== PDE CACHE WARM-UP ==========
+Cache check nCoils=9 ... Building PDE electromagnetic lookup. This may take a moment.
+  Loaded PDE grid: Nr=235, Nz=1500, dr=0.0001 m, dz=0.0001 m
+  Built periodic-window lookup with 1200 q-points over 60.0 mm period.
+  K branch RMS: 15.065 15.065 15.065 15.065 15.065 15.065 15.065 15.065 15.065 Vs/m   (mean: 15.065 Vs/m)
+Saved PDE lookup cache:
+  <project-root>\output_dynamic_load_strict_1p8_confirm_v1\run_20260515_034650\pde_cache\cache_N09\pde_lookup_periodic_window_N09_1200pts_800turns.mat
+
+OK
+Cache check nCoils=12 ... Loaded PDE lookup cache:
+  <project-root>\output_dynamic_load_strict_1p8_confirm_v1\run_20260515_034650\pde_cache\cache_N12\pde_lookup_periodic_window_N12_1200pts_800turns.mat
+
+OK
+Starting parallel pool (parpool) using the 'Processes' profile ...
+Connected to parallel pool with 8 workers.
+Parallel pool ready with 8 workers.
+
+========== STAGE 1: all-state fixed-load tuning ==========
+Load-tuning jobs: 780
+[03:47:39] LOAD_TUNE_ALLSTATE stage starts: 780 jobs, chunkSize=96, chunks=9, parallel=1
+[03:47:39] LOAD_TUNE_ALLSTATE chunk 1/9 starts: jobs 1-96 of 780
+Loaded PDE lookup cache:
+  <project-root>\output_dynamic_load_strict_1p8_confirm_v1\run_20260515_034650\pde_cache\cache_N12\pde_lookup_periodic_window_N12_1200pts_800turns.mat
+
+Loaded PDE lookup cache:
+  <project-root>\output_dynamic_load_strict_1p8_confirm_v1\run_20260515_034650\pde_cache\cache_N12\pde_lookup_periodic_window_N12_1200pts_800turns.mat
+
+Loaded PDE lookup cache:
+  <project-root>\output_dynamic_load_strict_1p8_confirm_v1\run_20260515_034650\pde_cache\cache_N12\pde_lookup_periodic_window_N12_1200pts_800turns.mat
+
+Loaded PDE lookup cache:
+  <project-root>\output_dynamic_load_strict_1p8_confirm_v1\run_20260515_034650\pde_cache\cache_N12\pde_lookup_periodic_window_N12_1200pts_800turns.mat
+
+Loaded PDE lookup cache:
+  <project-root>\output_dynamic_load_strict_1p8_confirm_v1\run_20260515_034650\pde_cache\cache_N12\pde_lookup_periodic_window_N12_1200pts_800turns.mat
+
+Loaded PDE lookup cache:
+  <project-root>\output_dynamic_load_strict_1p8_confirm_v1\run_20260515_034650\pde_cache\cache_N12\pde_lookup_periodic_window_N12_1200pts_800turns.mat
+
+Loaded PDE lookup cache:
+  <project-root>\output_dynamic_load_strict_1p8_confirm_v1\run_20260515_034650\pde_cache\cache_N12\pde_lookup_periodic_window_N12_1200pts_800turns.mat
+
+Loaded PDE lookup cache:
+  <project-root>\output_dynamic_load_strict_1p8_confirm_v1\run_20260515_034650\pde_cache\cache_N12\pde_lookup_periodic_window_N12_1200pts_800turns.mat
+
+[03:47:57]   LOAD_TUNE_ALLSTATE progress: chunk 1/9 1/96 (1%), stage 1/780 (0.1%), 3.3 jobs/min, chunk ETA 28.9 min, stage ETA 3h 57m, est finish 07:44
+[03:48:15]   LOAD_TUNE_ALLSTATE progress: chunk 1/9 10/96 (10%), stage 10/780 (1.3%), 16.8 jobs/min, chunk ETA 5.1 min, stage ETA 45.9 min, est finish 04:34
+[03:48:31]   LOAD_TUNE_ALLSTATE progress: chunk 1/9 20/96 (21%), stage 20/780 (2.6%), 23.1 jobs/min, chunk ETA 3.3 min, stage ETA 32.9 min, est finish 04:21
+[03:48:45]   LOAD_TUNE_ALLSTATE progress: chunk 1/9 30/96 (31%), stage 30/780 (3.8%), 27.3 jobs/min, chunk ETA 2.4 min, stage ETA 27.5 min, est finish 04:16
+[03:48:59]   LOAD_TUNE_ALLSTATE progress: chunk 1/9 40/96 (42%), stage 40/780 (5.1%), 30.0 jobs/min, chunk ETA 1.9 min, stage ETA 24.7 min, est finish 04:13
+[03:49:24]   LOAD_TUNE_ALLSTATE progress: chunk 1/9 50/96 (52%), stage 50/780 (6.4%), 28.4 jobs/min, chunk ETA 1.6 min, stage ETA 25.7 min, est finish 04:15
+[03:49:39]   LOAD_TUNE_ALLSTATE progress: chunk 1/9 60/96 (62%), stage 60/780 (7.7%), 29.9 jobs/min, chunk ETA 72 s, stage ETA 24.1 min, est finish 04:13
+[03:49:53]   LOAD_TUNE_ALLSTATE progress: chunk 1/9 70/96 (73%), stage 70/780 (9.0%), 31.2 jobs/min, chunk ETA 50 s, stage ETA 22.7 min, est finish 04:12
+[03:50:08]   LOAD_TUNE_ALLSTATE progress: chunk 1/9 80/96 (83%), stage 80/780 (10.3%), 32.2 jobs/min, chunk ETA 30 s, stage ETA 21.8 min, est finish 04:11
+[03:50:34]   LOAD_TUNE_ALLSTATE progress: chunk 1/9 90/96 (94%), stage 90/780 (11.5%), 30.9 jobs/min, chunk ETA 12 s, stage ETA 22.3 min, est finish 04:12
+[03:50:36]   LOAD_TUNE_ALLSTATE progress: chunk 1/9 96/96 (100%), stage 96/780 (12.3%), 32.5 jobs/min, chunk ETA 0 s, stage ETA 21.0 min, est finish 04:11
+[03:50:36] LOAD_TUNE_ALLSTATE chunk 1/9 complete in 3.0 min. Stage 96/780 (12.3%), 32.5 jobs/min, ETA 21.0 min, est finish 04:11. Failed: chunk=0 total=0.
+    Checkpoint written: <project-root>\output_dynamic_load_strict_1p8_confirm_v1\run_20260515_034650\load_tune_all_runs.csv
+[03:50:36] LOAD_TUNE_ALLSTATE chunk 2/9 starts: jobs 97-192 of 780
+[03:50:50]   LOAD_TUNE_ALLSTATE progress: chunk 2/9 1/96 (1%), stage 97/780 (12.4%), 30.4 jobs/min, chunk ETA 22.7 min, stage ETA 22.5 min, est finish 04:13
+[03:51:05]   LOAD_TUNE_ALLSTATE progress: chunk 2/9 10/96 (10%), stage 106/780 (13.6%), 30.9 jobs/min, chunk ETA 4.2 min, stage ETA 21.8 min, est finish 04:12
+[03:51:20]   LOAD_TUNE_ALLSTATE progress: chunk 2/9 20/96 (21%), stage 116/780 (14.9%), 31.5 jobs/min, chunk ETA 2.8 min, stage ETA 21.1 min, est finish 04:12
+[03:51:34]   LOAD_TUNE_ALLSTATE progress: chunk 2/9 30/96 (31%), stage 126/780 (16.2%), 32.1 jobs/min, chunk ETA 2.1 min, stage ETA 20.3 min, est finish 04:11
+[03:51:48]   LOAD_TUNE_ALLSTATE progress: chunk 2/9 40/96 (42%), stage 136/780 (17.4%), 32.7 jobs/min, chunk ETA 1.7 min, stage ETA 19.7 min, est finish 04:11
+[03:52:16]   LOAD_TUNE_ALLSTATE progress: chunk 2/9 50/96 (52%), stage 146/780 (18.7%), 31.7 jobs/min, chunk ETA 1.5 min, stage ETA 20.0 min, est finish 04:12
+[03:52:32]   LOAD_TUNE_ALLSTATE progress: chunk 2/9 60/96 (62%), stage 156/780 (20.0%), 31.9 jobs/min, chunk ETA 70 s, stage ETA 19.5 min, est finish 04:12
+[03:52:46]   LOAD_TUNE_ALLSTATE progress: chunk 2/9 70/96 (73%), stage 166/780 (21.3%), 32.4 jobs/min, chunk ETA 48 s, stage ETA 18.9 min, est finish 04:11
+[03:53:01]   LOAD_TUNE_ALLSTATE progress: chunk 2/9 80/96 (83%), stage 176/780 (22.6%), 32.8 jobs/min, chunk ETA 29 s, stage ETA 18.4 min, est finish 04:11
+[03:53:28]   LOAD_TUNE_ALLSTATE progress: chunk 2/9 90/96 (94%), stage 186/780 (23.8%), 32.0 jobs/min, chunk ETA 11 s, stage ETA 18.6 min, est finish 04:12
+[03:53:30]   LOAD_TUNE_ALLSTATE progress: chunk 2/9 96/96 (100%), stage 192/780 (24.6%), 32.8 jobs/min, chunk ETA 0 s, stage ETA 17.9 min, est finish 04:11
+[03:53:30] LOAD_TUNE_ALLSTATE chunk 2/9 complete in 2.9 min. Stage 192/780 (24.6%), 32.8 jobs/min, ETA 17.9 min, est finish 04:11. Failed: chunk=0 total=0.
+    Checkpoint written: <project-root>\output_dynamic_load_strict_1p8_confirm_v1\run_20260515_034650\load_tune_all_runs.csv
+[03:53:30] LOAD_TUNE_ALLSTATE chunk 3/9 starts: jobs 193-288 of 780
+[03:53:44]   LOAD_TUNE_ALLSTATE progress: chunk 3/9 1/96 (1%), stage 193/780 (24.7%), 31.7 jobs/min, chunk ETA 22.8 min, stage ETA 18.5 min, est finish 04:12
+[03:53:59]   LOAD_TUNE_ALLSTATE progress: chunk 3/9 10/96 (10%), stage 202/780 (25.9%), 31.9 jobs/min, chunk ETA 4.2 min, stage ETA 18.1 min, est finish 04:12
+[03:54:14]   LOAD_TUNE_ALLSTATE progress: chunk 3/9 20/96 (21%), stage 212/780 (27.2%), 32.2 jobs/min, chunk ETA 2.8 min, stage ETA 17.7 min, est finish 04:11
+[03:54:29]   LOAD_TUNE_ALLSTATE progress: chunk 3/9 30/96 (31%), stage 222/780 (28.5%), 32.4 jobs/min, chunk ETA 2.2 min, stage ETA 17.2 min, est finish 04:11
+[03:54:45]   LOAD_TUNE_ALLSTATE progress: chunk 3/9 40/96 (42%), stage 232/780 (29.7%), 32.7 jobs/min, chunk ETA 1.7 min, stage ETA 16.8 min, est finish 04:11
+[03:55:13]   LOAD_TUNE_ALLSTATE progress: chunk 3/9 50/96 (52%), stage 242/780 (31.0%), 32.0 jobs/min, chunk ETA 1.6 min, stage ETA 16.8 min, est finish 04:12
+[03:55:29]   LOAD_TUNE_ALLSTATE progress: chunk 3/9 60/96 (62%), stage 252/780 (32.3%), 32.2 jobs/min, chunk ETA 71 s, stage ETA 16.4 min, est finish 04:11
+[03:55:43]   LOAD_TUNE_ALLSTATE progress: chunk 3/9 70/96 (73%), stage 262/780 (33.6%), 32.5 jobs/min, chunk ETA 49 s, stage ETA 16.0 min, est finish 04:11
+[03:55:59]   LOAD_TUNE_ALLSTATE progress: chunk 3/9 80/96 (83%), stage 272/780 (34.9%), 32.6 jobs/min, chunk ETA 30 s, stage ETA 15.6 min, est finish 04:11
+[03:56:27]   LOAD_TUNE_ALLSTATE progress: chunk 3/9 90/96 (94%), stage 282/780 (36.2%), 32.0 jobs/min, chunk ETA 12 s, stage ETA 15.6 min, est finish 04:12
+[03:56:28]   LOAD_TUNE_ALLSTATE progress: chunk 3/9 96/96 (100%), stage 288/780 (36.9%), 32.6 jobs/min, chunk ETA 0 s, stage ETA 15.1 min, est finish 04:11
+[03:56:28] LOAD_TUNE_ALLSTATE chunk 3/9 complete in 3.0 min. Stage 288/780 (36.9%), 32.6 jobs/min, ETA 15.1 min, est finish 04:11. Failed: chunk=0 total=0.
+    Checkpoint written: <project-root>\output_dynamic_load_strict_1p8_confirm_v1\run_20260515_034650\load_tune_all_runs.csv
+[03:56:28] LOAD_TUNE_ALLSTATE chunk 4/9 starts: jobs 289-384 of 780
+[03:56:43]   LOAD_TUNE_ALLSTATE progress: chunk 4/9 1/96 (1%), stage 289/780 (37.1%), 31.9 jobs/min, chunk ETA 23.2 min, stage ETA 15.4 min, est finish 04:12
+[03:56:59]   LOAD_TUNE_ALLSTATE progress: chunk 4/9 10/96 (10%), stage 298/780 (38.2%), 31.9 jobs/min, chunk ETA 4.3 min, stage ETA 15.1 min, est finish 04:12
+[03:57:14]   LOAD_TUNE_ALLSTATE progress: chunk 4/9 20/96 (21%), stage 308/780 (39.5%), 32.1 jobs/min, chunk ETA 2.9 min, stage ETA 14.7 min, est finish 04:11
+[03:57:29]   LOAD_TUNE_ALLSTATE progress: chunk 4/9 30/96 (31%), stage 318/780 (40.8%), 32.3 jobs/min, chunk ETA 2.2 min, stage ETA 14.3 min, est finish 04:11
+[03:57:43]   LOAD_TUNE_ALLSTATE progress: chunk 4/9 40/96 (42%), stage 328/780 (42.1%), 32.6 jobs/min, chunk ETA 1.7 min, stage ETA 13.9 min, est finish 04:11
+[03:58:11]   LOAD_TUNE_ALLSTATE progress: chunk 4/9 50/96 (52%), stage 338/780 (43.3%), 32.1 jobs/min, chunk ETA 1.6 min, stage ETA 13.8 min, est finish 04:11
+[03:58:27]   LOAD_TUNE_ALLSTATE progress: chunk 4/9 60/96 (62%), stage 348/780 (44.6%), 32.2 jobs/min, chunk ETA 71 s, stage ETA 13.4 min, est finish 04:11
+[03:58:43]   LOAD_TUNE_ALLSTATE progress: chunk 4/9 70/96 (73%), stage 358/780 (45.9%), 32.4 jobs/min, chunk ETA 50 s, stage ETA 13.0 min, est finish 04:11
+[03:58:57]   LOAD_TUNE_ALLSTATE progress: chunk 4/9 80/96 (83%), stage 368/780 (47.2%), 32.5 jobs/min, chunk ETA 30 s, stage ETA 12.7 min, est finish 04:11
+[03:59:26]   LOAD_TUNE_ALLSTATE progress: chunk 4/9 90/96 (94%), stage 378/780 (48.5%), 32.1 jobs/min, chunk ETA 12 s, stage ETA 12.5 min, est finish 04:11
+[03:59:27]   LOAD_TUNE_ALLSTATE progress: chunk 4/9 96/96 (100%), stage 384/780 (49.2%), 32.5 jobs/min, chunk ETA 0 s, stage ETA 12.2 min, est finish 04:11
+[03:59:27] LOAD_TUNE_ALLSTATE chunk 4/9 complete in 3.0 min. Stage 384/780 (49.2%), 32.5 jobs/min, ETA 12.2 min, est finish 04:11. Failed: chunk=0 total=0.
+    Checkpoint written: <project-root>\output_dynamic_load_strict_1p8_confirm_v1\run_20260515_034650\load_tune_all_runs.csv
+[03:59:27] LOAD_TUNE_ALLSTATE chunk 5/9 starts: jobs 385-480 of 780
+Loaded PDE lookup cache:
+  <project-root>\output_dynamic_load_strict_1p8_confirm_v1\run_20260515_034650\pde_cache\cache_N09\pde_lookup_periodic_window_N09_1200pts_800turns.mat
+
+Loaded PDE lookup cache:
+  <project-root>\output_dynamic_load_strict_1p8_confirm_v1\run_20260515_034650\pde_cache\cache_N09\pde_lookup_periodic_window_N09_1200pts_800turns.mat
+
+[03:59:40]   LOAD_TUNE_ALLSTATE progress: chunk 5/9 1/96 (1%), stage 385/780 (49.4%), 32.0 jobs/min, chunk ETA 20.8 min, stage ETA 12.3 min, est finish 04:12
+Loaded PDE lookup cache:
+  <project-root>\output_dynamic_load_strict_1p8_confirm_v1\run_20260515_034650\pde_cache\cache_N09\pde_lookup_periodic_window_N09_1200pts_800turns.mat
+
+Loaded PDE lookup cache:
+  <project-root>\output_dynamic_load_strict_1p8_confirm_v1\run_20260515_034650\pde_cache\cache_N09\pde_lookup_periodic_window_N09_1200pts_800turns.mat
+
+Loaded PDE lookup cache:
+  <project-root>\output_dynamic_load_strict_1p8_confirm_v1\run_20260515_034650\pde_cache\cache_N09\pde_lookup_periodic_window_N09_1200pts_800turns.mat
+
+Loaded PDE lookup cache:
+  <project-root>\output_dynamic_load_strict_1p8_confirm_v1\run_20260515_034650\pde_cache\cache_N09\pde_lookup_periodic_window_N09_1200pts_800turns.mat
+
+Loaded PDE lookup cache:
+  <project-root>\output_dynamic_load_strict_1p8_confirm_v1\run_20260515_034650\pde_cache\cache_N09\pde_lookup_periodic_window_N09_1200pts_800turns.mat
+
+Loaded PDE lookup cache:
+  <project-root>\output_dynamic_load_strict_1p8_confirm_v1\run_20260515_034650\pde_cache\cache_N09\pde_lookup_periodic_window_N09_1200pts_800turns.mat
+
+[03:59:54]   LOAD_TUNE_ALLSTATE progress: chunk 5/9 10/96 (10%), stage 394/780 (50.5%), 32.2 jobs/min, chunk ETA 3.8 min, stage ETA 12.0 min, est finish 04:11
+[04:00:09]   LOAD_TUNE_ALLSTATE progress: chunk 5/9 20/96 (21%), stage 404/780 (51.8%), 32.3 jobs/min, chunk ETA 2.6 min, stage ETA 11.6 min, est finish 04:11
+[04:00:23]   LOAD_TUNE_ALLSTATE progress: chunk 5/9 30/96 (31%), stage 414/780 (53.1%), 32.5 jobs/min, chunk ETA 2.0 min, stage ETA 11.3 min, est finish 04:11
+[04:00:37]   LOAD_TUNE_ALLSTATE progress: chunk 5/9 40/96 (42%), stage 424/780 (54.4%), 32.7 jobs/min, chunk ETA 1.6 min, stage ETA 10.9 min, est finish 04:11
+[04:01:00]   LOAD_TUNE_ALLSTATE progress: chunk 5/9 50/96 (52%), stage 434/780 (55.6%), 32.5 jobs/min, chunk ETA 85 s, stage ETA 10.6 min, est finish 04:11
+[04:01:14]   LOAD_TUNE_ALLSTATE progress: chunk 5/9 60/96 (62%), stage 444/780 (56.9%), 32.7 jobs/min, chunk ETA 64 s, stage ETA 10.3 min, est finish 04:11
+[04:01:29]   LOAD_TUNE_ALLSTATE progress: chunk 5/9 70/96 (73%), stage 454/780 (58.2%), 32.8 jobs/min, chunk ETA 45 s, stage ETA 9.9 min, est finish 04:11
+[04:01:42]   LOAD_TUNE_ALLSTATE progress: chunk 5/9 80/96 (83%), stage 464/780 (59.5%), 33.0 jobs/min, chunk ETA 27 s, stage ETA 9.6 min, est finish 04:11
+[04:02:05]   LOAD_TUNE_ALLSTATE progress: chunk 5/9 90/96 (94%), stage 474/780 (60.8%), 32.9 jobs/min, chunk ETA 10 s, stage ETA 9.3 min, est finish 04:11
+[04:02:08]   LOAD_TUNE_ALLSTATE progress: chunk 5/9 96/96 (100%), stage 480/780 (61.5%), 33.2 jobs/min, chunk ETA 0 s, stage ETA 9.0 min, est finish 04:11
+[04:02:08] LOAD_TUNE_ALLSTATE chunk 5/9 complete in 2.7 min. Stage 480/780 (61.5%), 33.1 jobs/min, ETA 9.0 min, est finish 04:11. Failed: chunk=0 total=0.
+    Checkpoint written: <project-root>\output_dynamic_load_strict_1p8_confirm_v1\run_20260515_034650\load_tune_all_runs.csv
+[04:02:08] LOAD_TUNE_ALLSTATE chunk 6/9 starts: jobs 481-576 of 780
+[04:02:21]   LOAD_TUNE_ALLSTATE progress: chunk 6/9 1/96 (1%), stage 481/780 (61.7%), 32.7 jobs/min, chunk ETA 20.6 min, stage ETA 9.1 min, est finish 04:11
+[04:02:34]   LOAD_TUNE_ALLSTATE progress: chunk 6/9 10/96 (10%), stage 490/780 (62.8%), 32.8 jobs/min, chunk ETA 3.8 min, stage ETA 8.8 min, est finish 04:11
+[04:02:47]   LOAD_TUNE_ALLSTATE progress: chunk 6/9 20/96 (21%), stage 500/780 (64.1%), 33.0 jobs/min, chunk ETA 2.5 min, stage ETA 8.5 min, est finish 04:11
+[04:03:00]   LOAD_TUNE_ALLSTATE progress: chunk 6/9 30/96 (31%), stage 510/780 (65.4%), 33.2 jobs/min, chunk ETA 1.9 min, stage ETA 8.1 min, est finish 04:11
+[04:03:16]   LOAD_TUNE_ALLSTATE progress: chunk 6/9 40/96 (42%), stage 520/780 (66.7%), 33.3 jobs/min, chunk ETA 1.6 min, stage ETA 7.8 min, est finish 04:11
+[04:03:40]   LOAD_TUNE_ALLSTATE progress: chunk 6/9 50/96 (52%), stage 530/780 (67.9%), 33.1 jobs/min, chunk ETA 85 s, stage ETA 7.6 min, est finish 04:11
+[04:03:54]   LOAD_TUNE_ALLSTATE progress: chunk 6/9 60/96 (62%), stage 540/780 (69.2%), 33.2 jobs/min, chunk ETA 64 s, stage ETA 7.2 min, est finish 04:11
+[04:04:07]   LOAD_TUNE_ALLSTATE progress: chunk 6/9 70/96 (73%), stage 550/780 (70.5%), 33.4 jobs/min, chunk ETA 44 s, stage ETA 6.9 min, est finish 04:11
+[04:04:21]   LOAD_TUNE_ALLSTATE progress: chunk 6/9 80/96 (83%), stage 560/780 (71.8%), 33.5 jobs/min, chunk ETA 27 s, stage ETA 6.6 min, est finish 04:10
+[04:04:46]   LOAD_TUNE_ALLSTATE progress: chunk 6/9 90/96 (94%), stage 570/780 (73.1%), 33.3 jobs/min, chunk ETA 11 s, stage ETA 6.3 min, est finish 04:11
+[04:04:47]   LOAD_TUNE_ALLSTATE progress: chunk 6/9 96/96 (100%), stage 576/780 (73.8%), 33.6 jobs/min, chunk ETA 0 s, stage ETA 6.1 min, est finish 04:10
+[04:04:47] LOAD_TUNE_ALLSTATE chunk 6/9 complete in 2.7 min. Stage 576/780 (73.8%), 33.6 jobs/min, ETA 6.1 min, est finish 04:10. Failed: chunk=0 total=0.
+    Checkpoint written: <project-root>\output_dynamic_load_strict_1p8_confirm_v1\run_20260515_034650\load_tune_all_runs.csv
+[04:04:47] LOAD_TUNE_ALLSTATE chunk 7/9 starts: jobs 577-672 of 780
+[04:05:01]   LOAD_TUNE_ALLSTATE progress: chunk 7/9 1/96 (1%), stage 577/780 (74.0%), 33.2 jobs/min, chunk ETA 21.1 min, stage ETA 6.1 min, est finish 04:11
+[04:05:14]   LOAD_TUNE_ALLSTATE progress: chunk 7/9 10/96 (10%), stage 586/780 (75.1%), 33.3 jobs/min, chunk ETA 3.8 min, stage ETA 5.8 min, est finish 04:11
+[04:05:27]   LOAD_TUNE_ALLSTATE progress: chunk 7/9 20/96 (21%), stage 596/780 (76.4%), 33.5 jobs/min, chunk ETA 2.5 min, stage ETA 5.5 min, est finish 04:10
+[04:05:41]   LOAD_TUNE_ALLSTATE progress: chunk 7/9 30/96 (31%), stage 606/780 (77.7%), 33.6 jobs/min, chunk ETA 2.0 min, stage ETA 5.2 min, est finish 04:10
+[04:05:54]   LOAD_TUNE_ALLSTATE progress: chunk 7/9 40/96 (42%), stage 616/780 (79.0%), 33.7 jobs/min, chunk ETA 1.6 min, stage ETA 4.9 min, est finish 04:10
+[04:06:19]   LOAD_TUNE_ALLSTATE progress: chunk 7/9 50/96 (52%), stage 626/780 (80.3%), 33.5 jobs/min, chunk ETA 85 s, stage ETA 4.6 min, est finish 04:10
+[04:06:33]   LOAD_TUNE_ALLSTATE progress: chunk 7/9 60/96 (62%), stage 636/780 (81.5%), 33.6 jobs/min, chunk ETA 64 s, stage ETA 4.3 min, est finish 04:10
+[04:06:47]   LOAD_TUNE_ALLSTATE progress: chunk 7/9 70/96 (73%), stage 646/780 (82.8%), 33.8 jobs/min, chunk ETA 45 s, stage ETA 4.0 min, est finish 04:10
+[04:07:01]   LOAD_TUNE_ALLSTATE progress: chunk 7/9 80/96 (83%), stage 656/780 (84.1%), 33.9 jobs/min, chunk ETA 27 s, stage ETA 3.7 min, est finish 04:10
+[04:07:24]   LOAD_TUNE_ALLSTATE progress: chunk 7/9 90/96 (94%), stage 666/780 (85.4%), 33.7 jobs/min, chunk ETA 10 s, stage ETA 3.4 min, est finish 04:10
+[04:07:27]   LOAD_TUNE_ALLSTATE progress: chunk 7/9 96/96 (100%), stage 672/780 (86.2%), 33.9 jobs/min, chunk ETA 0 s, stage ETA 3.2 min, est finish 04:10
+[04:07:27] LOAD_TUNE_ALLSTATE chunk 7/9 complete in 2.7 min. Stage 672/780 (86.2%), 33.9 jobs/min, ETA 3.2 min, est finish 04:10. Failed: chunk=0 total=0.
+    Checkpoint written: <project-root>\output_dynamic_load_strict_1p8_confirm_v1\run_20260515_034650\load_tune_all_runs.csv
+[04:07:27] LOAD_TUNE_ALLSTATE chunk 8/9 starts: jobs 673-768 of 780
+[04:07:40]   LOAD_TUNE_ALLSTATE progress: chunk 8/9 1/96 (1%), stage 673/780 (86.3%), 33.6 jobs/min, chunk ETA 21.0 min, stage ETA 3.2 min, est finish 04:10
+[04:07:54]   LOAD_TUNE_ALLSTATE progress: chunk 8/9 10/96 (10%), stage 682/780 (87.4%), 33.7 jobs/min, chunk ETA 3.8 min, stage ETA 2.9 min, est finish 04:10
+[04:08:07]   LOAD_TUNE_ALLSTATE progress: chunk 8/9 20/96 (21%), stage 692/780 (88.7%), 33.8 jobs/min, chunk ETA 2.5 min, stage ETA 2.6 min, est finish 04:10
+[04:08:21]   LOAD_TUNE_ALLSTATE progress: chunk 8/9 30/96 (31%), stage 702/780 (90.0%), 33.9 jobs/min, chunk ETA 2.0 min, stage ETA 2.3 min, est finish 04:10
+[04:08:34]   LOAD_TUNE_ALLSTATE progress: chunk 8/9 40/96 (42%), stage 712/780 (91.3%), 34.0 jobs/min, chunk ETA 1.6 min, stage ETA 2.0 min, est finish 04:10
+[04:08:59]   LOAD_TUNE_ALLSTATE progress: chunk 8/9 50/96 (52%), stage 722/780 (92.6%), 33.9 jobs/min, chunk ETA 84 s, stage ETA 1.7 min, est finish 04:10
+[04:09:13]   LOAD_TUNE_ALLSTATE progress: chunk 8/9 60/96 (62%), stage 732/780 (93.8%), 33.9 jobs/min, chunk ETA 64 s, stage ETA 85 s, est finish 04:10
+[04:09:27]   LOAD_TUNE_ALLSTATE progress: chunk 8/9 70/96 (73%), stage 742/780 (95.1%), 34.0 jobs/min, chunk ETA 45 s, stage ETA 67 s, est finish 04:10
+[04:09:40]   LOAD_TUNE_ALLSTATE progress: chunk 8/9 80/96 (83%), stage 752/780 (96.4%), 34.1 jobs/min, chunk ETA 27 s, stage ETA 49 s, est finish 04:10
+[04:10:05]   LOAD_TUNE_ALLSTATE progress: chunk 8/9 90/96 (94%), stage 762/780 (97.7%), 34.0 jobs/min, chunk ETA 11 s, stage ETA 32 s, est finish 04:10
+[04:10:06]   LOAD_TUNE_ALLSTATE progress: chunk 8/9 96/96 (100%), stage 768/780 (98.5%), 34.2 jobs/min, chunk ETA 0 s, stage ETA 21 s, est finish 04:10
+[04:10:06] LOAD_TUNE_ALLSTATE chunk 8/9 complete in 2.7 min. Stage 768/780 (98.5%), 34.2 jobs/min, ETA 21 s, est finish 04:10. Failed: chunk=0 total=0.
+    Checkpoint written: <project-root>\output_dynamic_load_strict_1p8_confirm_v1\run_20260515_034650\load_tune_all_runs.csv
+[04:10:06] LOAD_TUNE_ALLSTATE chunk 9/9 starts: jobs 769-780 of 780
+[04:10:20]   LOAD_TUNE_ALLSTATE progress: chunk 9/9 1/12 (8%), stage 769/780 (98.6%), 33.9 jobs/min, chunk ETA 2.5 min, stage ETA 19 s, est finish 04:10
+[04:10:20]   LOAD_TUNE_ALLSTATE progress: chunk 9/9 2/12 (17%), stage 770/780 (98.7%), 33.9 jobs/min, chunk ETA 67 s, stage ETA 18 s, est finish 04:10
+[04:10:20]   LOAD_TUNE_ALLSTATE progress: chunk 9/9 4/12 (33%), stage 772/780 (99.0%), 34.0 jobs/min, chunk ETA 27 s, stage ETA 14 s, est finish 04:10
+[04:10:20]   LOAD_TUNE_ALLSTATE progress: chunk 9/9 6/12 (50%), stage 774/780 (99.2%), 34.1 jobs/min, chunk ETA 14 s, stage ETA 11 s, est finish 04:10
+[04:10:20]   LOAD_TUNE_ALLSTATE progress: chunk 9/9 8/12 (67%), stage 776/780 (99.5%), 34.2 jobs/min, chunk ETA 7 s, stage ETA 7 s, est finish 04:10
+[04:10:30]   LOAD_TUNE_ALLSTATE progress: chunk 9/9 10/12 (83%), stage 778/780 (99.7%), 34.0 jobs/min, chunk ETA 5 s, stage ETA 4 s, est finish 04:10
+[04:10:30]   LOAD_TUNE_ALLSTATE progress: chunk 9/9 12/12 (100%), stage 780/780 (100.0%), 34.1 jobs/min, chunk ETA 0 s, stage ETA 0 s, est finish 04:10
+[04:10:30] LOAD_TUNE_ALLSTATE chunk 9/9 complete in 24 s. Stage 780/780 (100.0%), 34.1 jobs/min, ETA 0 s, est finish 04:10. Failed: chunk=0 total=0.
+    Checkpoint written: <project-root>\output_dynamic_load_strict_1p8_confirm_v1\run_20260515_034650\load_tune_all_runs.csv
+[04:10:31] LOAD_TUNE_ALLSTATE stage complete in 22.9 min. Jobs=780, failed=0.
+Load tuning complete. Raw rows=780, seastate rows=780, global choices=6, scheduled choices=60
+
+========== STAGE 2: dynamic policy screen ==========
+Dynamic screen jobs: 144
+[04:10:32] DYNAMIC_SCREEN stage starts: 144 jobs, chunkSize=96, chunks=2, parallel=1
+[04:10:32] DYNAMIC_SCREEN chunk 1/2 starts: jobs 1-96 of 144
+Loaded PDE lookup cache:
+  <project-root>\output_dynamic_load_strict_1p8_confirm_v1\run_20260515_034650\pde_cache\cache_N12\pde_lookup_periodic_window_N12_1200pts_800turns.mat
+
+Loaded PDE lookup cache:
+  <project-root>\output_dynamic_load_strict_1p8_confirm_v1\run_20260515_034650\pde_cache\cache_N12\pde_lookup_periodic_window_N12_1200pts_800turns.mat
+
+Loaded PDE lookup cache:
+  <project-root>\output_dynamic_load_strict_1p8_confirm_v1\run_20260515_034650\pde_cache\cache_N12\pde_lookup_periodic_window_N12_1200pts_800turns.mat
+
+Loaded PDE lookup cache:
+  <project-root>\output_dynamic_load_strict_1p8_confirm_v1\run_20260515_034650\pde_cache\cache_N12\pde_lookup_periodic_window_N12_1200pts_800turns.mat
+
+Loaded PDE lookup cache:
+  <project-root>\output_dynamic_load_strict_1p8_confirm_v1\run_20260515_034650\pde_cache\cache_N12\pde_lookup_periodic_window_N12_1200pts_800turns.mat
+
+Loaded PDE lookup cache:
+  <project-root>\output_dynamic_load_strict_1p8_confirm_v1\run_20260515_034650\pde_cache\cache_N12\pde_lookup_periodic_window_N12_1200pts_800turns.mat
+
+Loaded PDE lookup cache:
+  <project-root>\output_dynamic_load_strict_1p8_confirm_v1\run_20260515_034650\pde_cache\cache_N12\pde_lookup_periodic_window_N12_1200pts_800turns.mat
+
+Loaded PDE lookup cache:
+  <project-root>\output_dynamic_load_strict_1p8_confirm_v1\run_20260515_034650\pde_cache\cache_N12\pde_lookup_periodic_window_N12_1200pts_800turns.mat
+
+[04:10:58]   DYNAMIC_SCREEN progress: chunk 1/2 1/96 (1%), stage 1/144 (0.7%), 2.3 jobs/min, chunk ETA 41.1 min, stage ETA 1h 02m, est finish 05:12
+[04:11:23]   DYNAMIC_SCREEN progress: chunk 1/2 10/96 (10%), stage 10/144 (6.9%), 11.8 jobs/min, chunk ETA 7.3 min, stage ETA 11.4 min, est finish 04:22
+[04:11:48]   DYNAMIC_SCREEN progress: chunk 1/2 20/96 (21%), stage 20/144 (13.9%), 15.8 jobs/min, chunk ETA 4.8 min, stage ETA 7.9 min, est finish 04:19
+[04:12:13]   DYNAMIC_SCREEN progress: chunk 1/2 30/96 (31%), stage 30/144 (20.8%), 17.8 jobs/min, chunk ETA 3.7 min, stage ETA 6.4 min, est finish 04:18
+[04:12:36]   DYNAMIC_SCREEN progress: chunk 1/2 40/96 (42%), stage 40/144 (27.8%), 19.3 jobs/min, chunk ETA 2.9 min, stage ETA 5.4 min, est finish 04:18
+[04:13:12]   DYNAMIC_SCREEN progress: chunk 1/2 50/96 (52%), stage 50/144 (34.7%), 18.7 jobs/min, chunk ETA 2.5 min, stage ETA 5.0 min, est finish 04:18
+Loaded PDE lookup cache:
+  <project-root>\output_dynamic_load_strict_1p8_confirm_v1\run_20260515_034650\pde_cache\cache_N09\pde_lookup_periodic_window_N09_1200pts_800turns.mat
+
+Loaded PDE lookup cache:
+  <project-root>\output_dynamic_load_strict_1p8_confirm_v1\run_20260515_034650\pde_cache\cache_N09\pde_lookup_periodic_window_N09_1200pts_800turns.mat
+
+Loaded PDE lookup cache:
+  <project-root>\output_dynamic_load_strict_1p8_confirm_v1\run_20260515_034650\pde_cache\cache_N09\pde_lookup_periodic_window_N09_1200pts_800turns.mat
+
+[04:13:40]   DYNAMIC_SCREEN progress: chunk 1/2 60/96 (62%), stage 60/144 (41.7%), 19.2 jobs/min, chunk ETA 1.9 min, stage ETA 4.4 min, est finish 04:18
+Loaded PDE lookup cache:
+  <project-root>\output_dynamic_load_strict_1p8_confirm_v1\run_20260515_034650\pde_cache\cache_N12\pde_lookup_periodic_window_N12_1200pts_800turns.mat
+
+[04:14:02]   DYNAMIC_SCREEN progress: chunk 1/2 70/96 (73%), stage 70/144 (48.6%), 20.0 jobs/min, chunk ETA 78 s, stage ETA 3.7 min, est finish 04:17
+Loaded PDE lookup cache:
+  <project-root>\output_dynamic_load_strict_1p8_confirm_v1\run_20260515_034650\pde_cache\cache_N09\pde_lookup_periodic_window_N09_1200pts_800turns.mat
+
+Loaded PDE lookup cache:
+  <project-root>\output_dynamic_load_strict_1p8_confirm_v1\run_20260515_034650\pde_cache\cache_N09\pde_lookup_periodic_window_N09_1200pts_800turns.mat
+
+Loaded PDE lookup cache:
+  <project-root>\output_dynamic_load_strict_1p8_confirm_v1\run_20260515_034650\pde_cache\cache_N09\pde_lookup_periodic_window_N09_1200pts_800turns.mat
+
+Loaded PDE lookup cache:
+  <project-root>\output_dynamic_load_strict_1p8_confirm_v1\run_20260515_034650\pde_cache\cache_N09\pde_lookup_periodic_window_N09_1200pts_800turns.mat
+
+[04:14:24]   DYNAMIC_SCREEN progress: chunk 1/2 80/96 (83%), stage 80/144 (55.6%), 20.7 jobs/min, chunk ETA 46 s, stage ETA 3.1 min, est finish 04:17
+Loaded PDE lookup cache:
+  <project-root>\output_dynamic_load_strict_1p8_confirm_v1\run_20260515_034650\pde_cache\cache_N09\pde_lookup_periodic_window_N09_1200pts_800turns.mat
+
+Loaded PDE lookup cache:
+  <project-root>\output_dynamic_load_strict_1p8_confirm_v1\run_20260515_034650\pde_cache\cache_N09\pde_lookup_periodic_window_N09_1200pts_800turns.mat
+
+[04:14:50]   DYNAMIC_SCREEN progress: chunk 1/2 90/96 (94%), stage 90/144 (62.5%), 20.9 jobs/min, chunk ETA 17 s, stage ETA 2.6 min, est finish 04:17
+[04:14:58]   DYNAMIC_SCREEN progress: chunk 1/2 96/96 (100%), stage 96/144 (66.7%), 21.7 jobs/min, chunk ETA 0 s, stage ETA 2.2 min, est finish 04:17
+[04:14:58] DYNAMIC_SCREEN chunk 1/2 complete in 4.4 min. Stage 96/144 (66.7%), 21.7 jobs/min, ETA 2.2 min, est finish 04:17. Failed: chunk=0 total=0.
+    Checkpoint written: <project-root>\output_dynamic_load_strict_1p8_confirm_v1\run_20260515_034650\dynamic_screen_all_runs.csv
+[04:14:58] DYNAMIC_SCREEN chunk 2/2 starts: jobs 97-144 of 144
+[04:15:19]   DYNAMIC_SCREEN progress: chunk 2/2 1/48 (2%), stage 97/144 (67.4%), 20.3 jobs/min, chunk ETA 16.8 min, stage ETA 2.3 min, est finish 04:17
+[04:15:20]   DYNAMIC_SCREEN progress: chunk 2/2 5/48 (10%), stage 101/144 (70.1%), 21.0 jobs/min, chunk ETA 3.2 min, stage ETA 2.0 min, est finish 04:17
+[04:15:42]   DYNAMIC_SCREEN progress: chunk 2/2 10/48 (21%), stage 106/144 (73.6%), 20.5 jobs/min, chunk ETA 2.8 min, stage ETA 1.9 min, est finish 04:17
+[04:15:42]   DYNAMIC_SCREEN progress: chunk 2/2 15/48 (31%), stage 111/144 (77.1%), 21.4 jobs/min, chunk ETA 1.6 min, stage ETA 1.5 min, est finish 04:17
+[04:16:04]   DYNAMIC_SCREEN progress: chunk 2/2 20/48 (42%), stage 116/144 (80.6%), 21.0 jobs/min, chunk ETA 1.5 min, stage ETA 80 s, est finish 04:17
+[04:16:17]   DYNAMIC_SCREEN progress: chunk 2/2 25/48 (52%), stage 121/144 (84.0%), 21.0 jobs/min, chunk ETA 73 s, stage ETA 66 s, est finish 04:17
+[04:16:23]   DYNAMIC_SCREEN progress: chunk 2/2 30/48 (62%), stage 126/144 (87.5%), 21.5 jobs/min, chunk ETA 51 s, stage ETA 50 s, est finish 04:17
+[04:16:43]   DYNAMIC_SCREEN progress: chunk 2/2 35/48 (73%), stage 131/144 (91.0%), 21.2 jobs/min, chunk ETA 39 s, stage ETA 37 s, est finish 04:17
+[04:16:44]   DYNAMIC_SCREEN progress: chunk 2/2 40/48 (83%), stage 136/144 (94.4%), 21.9 jobs/min, chunk ETA 21 s, stage ETA 22 s, est finish 04:17
+[04:17:03]   DYNAMIC_SCREEN progress: chunk 2/2 45/48 (94%), stage 141/144 (97.9%), 21.6 jobs/min, chunk ETA 8 s, stage ETA 8 s, est finish 04:17
+[04:17:03]   DYNAMIC_SCREEN progress: chunk 2/2 48/48 (100%), stage 144/144 (100.0%), 22.1 jobs/min, chunk ETA 0 s, stage ETA 0 s, est finish 04:17
+[04:17:03] DYNAMIC_SCREEN chunk 2/2 complete in 2.1 min. Stage 144/144 (100.0%), 22.1 jobs/min, ETA 0 s, est finish 04:17. Failed: chunk=0 total=0.
+    Checkpoint written: <project-root>\output_dynamic_load_strict_1p8_confirm_v1\run_20260515_034650\dynamic_screen_all_runs.csv
+[04:17:03] DYNAMIC_SCREEN stage complete in 6.5 min. Jobs=144, failed=0.
+Dynamic screen complete. Raw rows=144, seastate rows=72, summary rows=12
+
+========== STAGE 3: final combination selection ==========
+Selected 6 final combinations.
+    <strong>final_combo_index</strong>          <strong>caseID</strong>          <strong>candidateID</strong>         <strong>policyName</strong>                        <strong>baseMode</strong>                  <strong>R_base_Ohm</strong>            <strong>selection_source</strong>             <strong>screen_weighted_power_W</strong>    <strong>screen_controlled_weighted_power_W</strong>
+    <strong>_________________</strong>    <strong>__________________</strong>    <strong>___________</strong>    <strong>_____________________</strong>    <strong>____________________________________</strong>    <strong>__________</strong>    <strong>_________________________________</strong>    <strong>_______________________</strong>    <strong>__________________________________</strong>
+
+            1            "LR00001_original"     "LR00001"     "scheduled_fixed"        "scheduled_by_sea_state_em_specific"        -1        "allstate_scheduled_fixed_tuning"            8.7411                           8.7411              
+            2            "LR00001_original"     "LR00001"     "best_global_fixed"      "global_allstate_em_specific"               -2        "allstate_global_fixed_tuning"               8.5924                           8.5924              
+            3            "LR00008_original"     "LR00008"     "scheduled_fixed"        "scheduled_by_sea_state_em_specific"        -1        "allstate_scheduled_fixed_tuning"            7.9679                           7.9679              
+            4            "LR00008_original"     "LR00008"     "best_global_fixed"      "global_allstate_em_specific"               -2        "allstate_global_fixed_tuning"               8.2977                           7.5738              
+            5            "LR00001_original"     "LR00001"     "baseline_hint_fixed"    "candidate_hint"                            50        "baseline_reference"                              0                                0              
+            6            "LR00008_original"     "LR00008"     "baseline_hint_fixed"    "candidate_hint"                            34        "baseline_reference"                              0                                0              
+
+
+========== STAGE 4: final all-state evaluation ==========
+Final jobs: 900
+[04:17:05] FINAL stage starts: 900 jobs, chunkSize=96, chunks=10, parallel=1
+[04:17:05] FINAL chunk 1/10 starts: jobs 1-96 of 900
+Loaded PDE lookup cache:
+  <project-root>\output_dynamic_load_strict_1p8_confirm_v1\run_20260515_034650\pde_cache\cache_N12\pde_lookup_periodic_window_N12_1200pts_800turns.mat
+
+Loaded PDE lookup cache:
+  <project-root>\output_dynamic_load_strict_1p8_confirm_v1\run_20260515_034650\pde_cache\cache_N12\pde_lookup_periodic_window_N12_1200pts_800turns.mat
+
+Loaded PDE lookup cache:
+  <project-root>\output_dynamic_load_strict_1p8_confirm_v1\run_20260515_034650\pde_cache\cache_N12\pde_lookup_periodic_window_N12_1200pts_800turns.mat
+
+Loaded PDE lookup cache:
+  <project-root>\output_dynamic_load_strict_1p8_confirm_v1\run_20260515_034650\pde_cache\cache_N12\pde_lookup_periodic_window_N12_1200pts_800turns.mat
+
+Loaded PDE lookup cache:
+  <project-root>\output_dynamic_load_strict_1p8_confirm_v1\run_20260515_034650\pde_cache\cache_N12\pde_lookup_periodic_window_N12_1200pts_800turns.mat
+
+Loaded PDE lookup cache:
+  <project-root>\output_dynamic_load_strict_1p8_confirm_v1\run_20260515_034650\pde_cache\cache_N12\pde_lookup_periodic_window_N12_1200pts_800turns.mat
+
+Loaded PDE lookup cache:
+  <project-root>\output_dynamic_load_strict_1p8_confirm_v1\run_20260515_034650\pde_cache\cache_N12\pde_lookup_periodic_window_N12_1200pts_800turns.mat
+
+Loaded PDE lookup cache:
+  <project-root>\output_dynamic_load_strict_1p8_confirm_v1\run_20260515_034650\pde_cache\cache_N12\pde_lookup_periodic_window_N12_1200pts_800turns.mat
+
+[04:17:20]   FINAL progress: chunk 1/10 1/96 (1%), stage 1/900 (0.1%), 3.9 jobs/min, chunk ETA 24.2 min, stage ETA 3h 49m, est finish 08:06
+[04:17:38]   FINAL progress: chunk 1/10 10/96 (10%), stage 10/900 (1.1%), 18.2 jobs/min, chunk ETA 4.7 min, stage ETA 48.8 min, est finish 05:06
+[04:17:55]   FINAL progress: chunk 1/10 20/96 (21%), stage 20/900 (2.2%), 24.0 jobs/min, chunk ETA 3.2 min, stage ETA 36.7 min, est finish 04:54
+[04:18:13]   FINAL progress: chunk 1/10 30/96 (31%), stage 30/900 (3.3%), 26.4 jobs/min, chunk ETA 2.5 min, stage ETA 33.0 min, est finish 04:51
+[04:18:30]   FINAL progress: chunk 1/10 40/96 (42%), stage 40/900 (4.4%), 28.1 jobs/min, chunk ETA 2.0 min, stage ETA 30.6 min, est finish 04:49
+[04:18:59]   FINAL progress: chunk 1/10 50/96 (52%), stage 50/900 (5.6%), 26.2 jobs/min, chunk ETA 1.8 min, stage ETA 32.4 min, est finish 04:51
+[04:19:16]   FINAL progress: chunk 1/10 60/96 (62%), stage 60/900 (6.7%), 27.4 jobs/min, chunk ETA 79 s, stage ETA 30.6 min, est finish 04:49
+[04:19:32]   FINAL progress: chunk 1/10 70/96 (73%), stage 70/900 (7.8%), 28.5 jobs/min, chunk ETA 55 s, stage ETA 29.1 min, est finish 04:48
+[04:19:48]   FINAL progress: chunk 1/10 80/96 (83%), stage 80/900 (8.9%), 29.5 jobs/min, chunk ETA 33 s, stage ETA 27.8 min, est finish 04:47
+[04:20:16]   FINAL progress: chunk 1/10 90/96 (94%), stage 90/900 (10.0%), 28.2 jobs/min, chunk ETA 13 s, stage ETA 28.7 min, est finish 04:49
+[04:20:18]   FINAL progress: chunk 1/10 96/96 (100%), stage 96/900 (10.7%), 29.7 jobs/min, chunk ETA 0 s, stage ETA 27.0 min, est finish 04:47
+[04:20:18] FINAL chunk 1/10 complete in 3.2 min. Stage 96/900 (10.7%), 29.7 jobs/min, ETA 27.0 min, est finish 04:47. Failed: chunk=0 total=0.
+    Checkpoint written: <project-root>\output_dynamic_load_strict_1p8_confirm_v1\run_20260515_034650\final_all_runs.csv
+[04:20:18] FINAL chunk 2/10 starts: jobs 97-192 of 900
+[04:20:34]   FINAL progress: chunk 2/10 1/96 (1%), stage 97/900 (10.8%), 27.8 jobs/min, chunk ETA 24.4 min, stage ETA 28.9 min, est finish 04:49
+[04:20:50]   FINAL progress: chunk 2/10 10/96 (10%), stage 106/900 (11.8%), 28.3 jobs/min, chunk ETA 4.5 min, stage ETA 28.1 min, est finish 04:48
+[04:21:06]   FINAL progress: chunk 2/10 20/96 (21%), stage 116/900 (12.9%), 28.9 jobs/min, chunk ETA 3.0 min, stage ETA 27.1 min, est finish 04:48
+[04:21:21]   FINAL progress: chunk 2/10 30/96 (31%), stage 126/900 (14.0%), 29.5 jobs/min, chunk ETA 2.3 min, stage ETA 26.2 min, est finish 04:47
+[04:21:38]   FINAL progress: chunk 2/10 40/96 (42%), stage 136/900 (15.1%), 29.9 jobs/min, chunk ETA 1.9 min, stage ETA 25.6 min, est finish 04:47
+[04:22:08]   FINAL progress: chunk 2/10 50/96 (52%), stage 146/900 (16.2%), 28.9 jobs/min, chunk ETA 1.7 min, stage ETA 26.1 min, est finish 04:48
+[04:22:24]   FINAL progress: chunk 2/10 60/96 (62%), stage 156/900 (17.3%), 29.3 jobs/min, chunk ETA 75 s, stage ETA 25.4 min, est finish 04:47
+[04:22:40]   FINAL progress: chunk 2/10 70/96 (73%), stage 166/900 (18.4%), 29.7 jobs/min, chunk ETA 53 s, stage ETA 24.7 min, est finish 04:47
+[04:22:56]   FINAL progress: chunk 2/10 80/96 (83%), stage 176/900 (19.6%), 30.1 jobs/min, chunk ETA 32 s, stage ETA 24.1 min, est finish 04:47
+[04:23:24]   FINAL progress: chunk 2/10 90/96 (94%), stage 186/900 (20.7%), 29.4 jobs/min, chunk ETA 12 s, stage ETA 24.3 min, est finish 04:47
+[04:23:26]   FINAL progress: chunk 2/10 96/96 (100%), stage 192/900 (21.3%), 30.2 jobs/min, chunk ETA 0 s, stage ETA 23.5 min, est finish 04:46
+[04:23:26] FINAL chunk 2/10 complete in 3.1 min. Stage 192/900 (21.3%), 30.2 jobs/min, ETA 23.5 min, est finish 04:46. Failed: chunk=0 total=0.
+    Checkpoint written: <project-root>\output_dynamic_load_strict_1p8_confirm_v1\run_20260515_034650\final_all_runs.csv
+[04:23:26] FINAL chunk 3/10 starts: jobs 193-288 of 900
+[04:23:42]   FINAL progress: chunk 3/10 1/96 (1%), stage 193/900 (21.4%), 29.2 jobs/min, chunk ETA 24.4 min, stage ETA 24.2 min, est finish 04:47
+[04:23:57]   FINAL progress: chunk 3/10 10/96 (10%), stage 202/900 (22.4%), 29.4 jobs/min, chunk ETA 4.4 min, stage ETA 23.8 min, est finish 04:47
+[04:24:13]   FINAL progress: chunk 3/10 20/96 (21%), stage 212/900 (23.6%), 29.7 jobs/min, chunk ETA 3.0 min, stage ETA 23.2 min, est finish 04:47
+[04:24:29]   FINAL progress: chunk 3/10 30/96 (31%), stage 222/900 (24.7%), 30.0 jobs/min, chunk ETA 2.3 min, stage ETA 22.6 min, est finish 04:47
+[04:24:46]   FINAL progress: chunk 3/10 40/96 (42%), stage 232/900 (25.8%), 30.2 jobs/min, chunk ETA 1.9 min, stage ETA 22.1 min, est finish 04:46
+[04:25:14]   FINAL progress: chunk 3/10 50/96 (52%), stage 242/900 (26.9%), 29.7 jobs/min, chunk ETA 1.7 min, stage ETA 22.2 min, est finish 04:47
+[04:25:30]   FINAL progress: chunk 3/10 60/96 (62%), stage 252/900 (28.0%), 29.9 jobs/min, chunk ETA 74 s, stage ETA 21.7 min, est finish 04:47
+[04:25:46]   FINAL progress: chunk 3/10 70/96 (73%), stage 262/900 (29.1%), 30.1 jobs/min, chunk ETA 52 s, stage ETA 21.2 min, est finish 04:46
+[04:26:03]   FINAL progress: chunk 3/10 80/96 (83%), stage 272/900 (30.2%), 30.3 jobs/min, chunk ETA 31 s, stage ETA 20.7 min, est finish 04:46
+[04:26:30]   FINAL progress: chunk 3/10 90/96 (94%), stage 282/900 (31.3%), 29.9 jobs/min, chunk ETA 12 s, stage ETA 20.7 min, est finish 04:47
+[04:26:33]   FINAL progress: chunk 3/10 96/96 (100%), stage 288/900 (32.0%), 30.4 jobs/min, chunk ETA 0 s, stage ETA 20.1 min, est finish 04:46
+[04:26:33] FINAL chunk 3/10 complete in 3.1 min. Stage 288/900 (32.0%), 30.4 jobs/min, ETA 20.1 min, est finish 04:46. Failed: chunk=0 total=0.
+    Checkpoint written: <project-root>\output_dynamic_load_strict_1p8_confirm_v1\run_20260515_034650\final_all_runs.csv
+[04:26:33] FINAL chunk 4/10 starts: jobs 289-384 of 900
+[04:26:49]   FINAL progress: chunk 4/10 1/96 (1%), stage 289/900 (32.1%), 29.7 jobs/min, chunk ETA 24.6 min, stage ETA 20.6 min, est finish 04:47
+Loaded PDE lookup cache:
+  <project-root>\output_dynamic_load_strict_1p8_confirm_v1\run_20260515_034650\pde_cache\cache_N09\pde_lookup_periodic_window_N09_1200pts_800turns.mat
+
+Loaded PDE lookup cache:
+  <project-root>\output_dynamic_load_strict_1p8_confirm_v1\run_20260515_034650\pde_cache\cache_N09\pde_lookup_periodic_window_N09_1200pts_800turns.mat
+
+Loaded PDE lookup cache:
+  <project-root>\output_dynamic_load_strict_1p8_confirm_v1\run_20260515_034650\pde_cache\cache_N09\pde_lookup_periodic_window_N09_1200pts_800turns.mat
+
+Loaded PDE lookup cache:
+  <project-root>\output_dynamic_load_strict_1p8_confirm_v1\run_20260515_034650\pde_cache\cache_N09\pde_lookup_periodic_window_N09_1200pts_800turns.mat
+
+Loaded PDE lookup cache:
+  <project-root>\output_dynamic_load_strict_1p8_confirm_v1\run_20260515_034650\pde_cache\cache_N09\pde_lookup_periodic_window_N09_1200pts_800turns.mat
+
+Loaded PDE lookup cache:
+  <project-root>\output_dynamic_load_strict_1p8_confirm_v1\run_20260515_034650\pde_cache\cache_N09\pde_lookup_periodic_window_N09_1200pts_800turns.mat
+
+Loaded PDE lookup cache:
+  <project-root>\output_dynamic_load_strict_1p8_confirm_v1\run_20260515_034650\pde_cache\cache_N09\pde_lookup_periodic_window_N09_1200pts_800turns.mat
+
+Loaded PDE lookup cache:
+  <project-root>\output_dynamic_load_strict_1p8_confirm_v1\run_20260515_034650\pde_cache\cache_N09\pde_lookup_periodic_window_N09_1200pts_800turns.mat
+
+[04:27:02]   FINAL progress: chunk 4/10 10/96 (10%), stage 298/900 (33.1%), 29.9 jobs/min, chunk ETA 4.2 min, stage ETA 20.1 min, est finish 04:47
+[04:27:15]   FINAL progress: chunk 4/10 20/96 (21%), stage 308/900 (34.2%), 30.3 jobs/min, chunk ETA 2.7 min, stage ETA 19.6 min, est finish 04:46
+Loaded PDE lookup cache:
+  <project-root>\output_dynamic_load_strict_1p8_confirm_v1\run_20260515_034650\pde_cache\cache_N12\pde_lookup_periodic_window_N12_1200pts_800turns.mat
+
+[04:27:29]   FINAL progress: chunk 4/10 30/96 (31%), stage 318/900 (35.3%), 30.5 jobs/min, chunk ETA 2.1 min, stage ETA 19.1 min, est finish 04:46
+[04:27:46]   FINAL progress: chunk 4/10 40/96 (42%), stage 328/900 (36.4%), 30.7 jobs/min, chunk ETA 1.7 min, stage ETA 18.7 min, est finish 04:46
+[04:28:08]   FINAL progress: chunk 4/10 50/96 (52%), stage 338/900 (37.6%), 30.6 jobs/min, chunk ETA 88 s, stage ETA 18.4 min, est finish 04:46
+Loaded PDE lookup cache:
+  <project-root>\output_dynamic_load_strict_1p8_confirm_v1\run_20260515_034650\pde_cache\cache_N09\pde_lookup_periodic_window_N09_1200pts_800turns.mat
+
+[04:28:23]   FINAL progress: chunk 4/10 60/96 (62%), stage 348/900 (38.7%), 30.8 jobs/min, chunk ETA 66 s, stage ETA 17.9 min, est finish 04:46
+[04:28:37]   FINAL progress: chunk 4/10 70/96 (73%), stage 358/900 (39.8%), 31.0 jobs/min, chunk ETA 46 s, stage ETA 17.5 min, est finish 04:46
+[04:28:57]   FINAL progress: chunk 4/10 80/96 (83%), stage 368/900 (40.9%), 31.0 jobs/min, chunk ETA 29 s, stage ETA 17.2 min, est finish 04:46
+[04:29:15]   FINAL progress: chunk 4/10 90/96 (94%), stage 378/900 (42.0%), 31.1 jobs/min, chunk ETA 11 s, stage ETA 16.8 min, est finish 04:46
+[04:29:21]   FINAL progress: chunk 4/10 96/96 (100%), stage 384/900 (42.7%), 31.3 jobs/min, chunk ETA 0 s, stage ETA 16.5 min, est finish 04:45
+[04:29:21] FINAL chunk 4/10 complete in 2.8 min. Stage 384/900 (42.7%), 31.3 jobs/min, ETA 16.5 min, est finish 04:45. Failed: chunk=0 total=0.
+    Checkpoint written: <project-root>\output_dynamic_load_strict_1p8_confirm_v1\run_20260515_034650\final_all_runs.csv
+[04:29:21] FINAL chunk 5/10 starts: jobs 385-480 of 900
+[04:29:35]   FINAL progress: chunk 5/10 1/96 (1%), stage 385/900 (42.8%), 30.8 jobs/min, chunk ETA 21.2 min, stage ETA 16.7 min, est finish 04:46
+[04:29:48]   FINAL progress: chunk 5/10 10/96 (10%), stage 394/900 (43.8%), 31.0 jobs/min, chunk ETA 3.9 min, stage ETA 16.3 min, est finish 04:46
+[04:30:02]   FINAL progress: chunk 5/10 20/96 (21%), stage 404/900 (44.9%), 31.2 jobs/min, chunk ETA 2.6 min, stage ETA 15.9 min, est finish 04:45
+[04:30:15]   FINAL progress: chunk 5/10 30/96 (31%), stage 414/900 (46.0%), 31.4 jobs/min, chunk ETA 2.0 min, stage ETA 15.5 min, est finish 04:45
+[04:30:29]   FINAL progress: chunk 5/10 40/96 (42%), stage 424/900 (47.1%), 31.6 jobs/min, chunk ETA 1.6 min, stage ETA 15.1 min, est finish 04:45
+[04:30:54]   FINAL progress: chunk 5/10 50/96 (52%), stage 434/900 (48.2%), 31.4 jobs/min, chunk ETA 86 s, stage ETA 14.8 min, est finish 04:45
+[04:31:09]   FINAL progress: chunk 5/10 60/96 (62%), stage 444/900 (49.3%), 31.6 jobs/min, chunk ETA 64 s, stage ETA 14.4 min, est finish 04:45
+[04:31:22]   FINAL progress: chunk 5/10 70/96 (73%), stage 454/900 (50.4%), 31.8 jobs/min, chunk ETA 45 s, stage ETA 14.0 min, est finish 04:45
+[04:31:36]   FINAL progress: chunk 5/10 80/96 (83%), stage 464/900 (51.6%), 31.9 jobs/min, chunk ETA 27 s, stage ETA 13.6 min, est finish 04:45
+[04:32:00]   FINAL progress: chunk 5/10 90/96 (94%), stage 474/900 (52.7%), 31.8 jobs/min, chunk ETA 11 s, stage ETA 13.4 min, est finish 04:45
+[04:32:02]   FINAL progress: chunk 5/10 96/96 (100%), stage 480/900 (53.3%), 32.1 jobs/min, chunk ETA 0 s, stage ETA 13.1 min, est finish 04:45
+[04:32:02] FINAL chunk 5/10 complete in 2.7 min. Stage 480/900 (53.3%), 32.1 jobs/min, ETA 13.1 min, est finish 04:45. Failed: chunk=0 total=0.
+    Checkpoint written: <project-root>\output_dynamic_load_strict_1p8_confirm_v1\run_20260515_034650\final_all_runs.csv
+[04:32:02] FINAL chunk 6/10 starts: jobs 481-576 of 900
+[04:32:16]   FINAL progress: chunk 6/10 1/96 (1%), stage 481/900 (53.4%), 31.7 jobs/min, chunk ETA 21.6 min, stage ETA 13.2 min, est finish 04:45
+[04:32:30]   FINAL progress: chunk 6/10 10/96 (10%), stage 490/900 (54.4%), 31.8 jobs/min, chunk ETA 4.0 min, stage ETA 12.9 min, est finish 04:45
+[04:32:44]   FINAL progress: chunk 6/10 20/96 (21%), stage 500/900 (55.6%), 32.0 jobs/min, chunk ETA 2.6 min, stage ETA 12.5 min, est finish 04:45
+[04:32:58]   FINAL progress: chunk 6/10 30/96 (31%), stage 510/900 (56.7%), 32.1 jobs/min, chunk ETA 2.0 min, stage ETA 12.1 min, est finish 04:45
+[04:33:12]   FINAL progress: chunk 6/10 40/96 (42%), stage 520/900 (57.8%), 32.3 jobs/min, chunk ETA 1.6 min, stage ETA 11.8 min, est finish 04:44
+[04:33:36]   FINAL progress: chunk 6/10 50/96 (52%), stage 530/900 (58.9%), 32.1 jobs/min, chunk ETA 87 s, stage ETA 11.5 min, est finish 04:45
+[04:33:50]   FINAL progress: chunk 6/10 60/96 (62%), stage 540/900 (60.0%), 32.2 jobs/min, chunk ETA 65 s, stage ETA 11.2 min, est finish 04:45
+[04:34:04]   FINAL progress: chunk 6/10 70/96 (73%), stage 550/900 (61.1%), 32.4 jobs/min, chunk ETA 45 s, stage ETA 10.8 min, est finish 04:44
+[04:34:19]   FINAL progress: chunk 6/10 80/96 (83%), stage 560/900 (62.2%), 32.5 jobs/min, chunk ETA 27 s, stage ETA 10.5 min, est finish 04:44
+[04:34:43]   FINAL progress: chunk 6/10 90/96 (94%), stage 570/900 (63.3%), 32.3 jobs/min, chunk ETA 11 s, stage ETA 10.2 min, est finish 04:44
+[04:34:45]   FINAL progress: chunk 6/10 96/96 (100%), stage 576/900 (64.0%), 32.6 jobs/min, chunk ETA 0 s, stage ETA 9.9 min, est finish 04:44
+[04:34:45] FINAL chunk 6/10 complete in 2.7 min. Stage 576/900 (64.0%), 32.6 jobs/min, ETA 9.9 min, est finish 04:44. Failed: chunk=0 total=0.
+    Checkpoint written: <project-root>\output_dynamic_load_strict_1p8_confirm_v1\run_20260515_034650\final_all_runs.csv
+[04:34:45] FINAL chunk 7/10 starts: jobs 577-672 of 900
+[04:34:58]   FINAL progress: chunk 7/10 1/96 (1%), stage 577/900 (64.1%), 32.2 jobs/min, chunk ETA 21.1 min, stage ETA 10.0 min, est finish 04:44
+Loaded PDE lookup cache:
+  <project-root>\output_dynamic_load_strict_1p8_confirm_v1\run_20260515_034650\pde_cache\cache_N12\pde_lookup_periodic_window_N12_1200pts_800turns.mat
+
+Loaded PDE lookup cache:
+  <project-root>\output_dynamic_load_strict_1p8_confirm_v1\run_20260515_034650\pde_cache\cache_N12\pde_lookup_periodic_window_N12_1200pts_800turns.mat
+
+Loaded PDE lookup cache:
+  <project-root>\output_dynamic_load_strict_1p8_confirm_v1\run_20260515_034650\pde_cache\cache_N12\pde_lookup_periodic_window_N12_1200pts_800turns.mat
+
+Loaded PDE lookup cache:
+  <project-root>\output_dynamic_load_strict_1p8_confirm_v1\run_20260515_034650\pde_cache\cache_N12\pde_lookup_periodic_window_N12_1200pts_800turns.mat
+
+Loaded PDE lookup cache:
+  <project-root>\output_dynamic_load_strict_1p8_confirm_v1\run_20260515_034650\pde_cache\cache_N12\pde_lookup_periodic_window_N12_1200pts_800turns.mat
+
+Loaded PDE lookup cache:
+  <project-root>\output_dynamic_load_strict_1p8_confirm_v1\run_20260515_034650\pde_cache\cache_N12\pde_lookup_periodic_window_N12_1200pts_800turns.mat
+
+[04:35:13]   FINAL progress: chunk 7/10 10/96 (10%), stage 586/900 (65.1%), 32.3 jobs/min, chunk ETA 4.0 min, stage ETA 9.7 min, est finish 04:44
+Loaded PDE lookup cache:
+  <project-root>\output_dynamic_load_strict_1p8_confirm_v1\run_20260515_034650\pde_cache\cache_N09\pde_lookup_periodic_window_N09_1200pts_800turns.mat
+
+[04:35:30]   FINAL progress: chunk 7/10 20/96 (21%), stage 596/900 (66.2%), 32.4 jobs/min, chunk ETA 2.9 min, stage ETA 9.4 min, est finish 04:44
+[04:35:45]   FINAL progress: chunk 7/10 30/96 (31%), stage 606/900 (67.3%), 32.5 jobs/min, chunk ETA 2.2 min, stage ETA 9.1 min, est finish 04:44
+[04:36:01]   FINAL progress: chunk 7/10 40/96 (42%), stage 616/900 (68.4%), 32.5 jobs/min, chunk ETA 1.8 min, stage ETA 8.7 min, est finish 04:44
+Loaded PDE lookup cache:
+  <project-root>\output_dynamic_load_strict_1p8_confirm_v1\run_20260515_034650\pde_cache\cache_N12\pde_lookup_periodic_window_N12_1200pts_800turns.mat
+
+[04:36:20]   FINAL progress: chunk 7/10 50/96 (52%), stage 626/900 (69.6%), 32.5 jobs/min, chunk ETA 87 s, stage ETA 8.4 min, est finish 04:44
+Loaded PDE lookup cache:
+  <project-root>\output_dynamic_load_strict_1p8_confirm_v1\run_20260515_034650\pde_cache\cache_N12\pde_lookup_periodic_window_N12_1200pts_800turns.mat
+
+Loaded PDE lookup cache:
+  <project-root>\output_dynamic_load_strict_1p8_confirm_v1\run_20260515_034650\pde_cache\cache_N12\pde_lookup_periodic_window_N12_1200pts_800turns.mat
+
+[04:36:47]   FINAL progress: chunk 7/10 60/96 (62%), stage 636/900 (70.7%), 32.3 jobs/min, chunk ETA 73 s, stage ETA 8.2 min, est finish 04:44
+[04:37:02]   FINAL progress: chunk 7/10 70/96 (73%), stage 646/900 (71.8%), 32.4 jobs/min, chunk ETA 51 s, stage ETA 7.8 min, est finish 04:44
+[04:37:18]   FINAL progress: chunk 7/10 80/96 (83%), stage 656/900 (72.9%), 32.4 jobs/min, chunk ETA 31 s, stage ETA 7.5 min, est finish 04:44
+[04:37:38]   FINAL progress: chunk 7/10 90/96 (94%), stage 666/900 (74.0%), 32.4 jobs/min, chunk ETA 12 s, stage ETA 7.2 min, est finish 04:44
+[04:37:48]   FINAL progress: chunk 7/10 96/96 (100%), stage 672/900 (74.7%), 32.4 jobs/min, chunk ETA 0 s, stage ETA 7.0 min, est finish 04:44
+[04:37:48] FINAL chunk 7/10 complete in 3.1 min. Stage 672/900 (74.7%), 32.4 jobs/min, ETA 7.0 min, est finish 04:44. Failed: chunk=0 total=0.
+    Checkpoint written: <project-root>\output_dynamic_load_strict_1p8_confirm_v1\run_20260515_034650\final_all_runs.csv
+[04:37:48] FINAL chunk 8/10 starts: jobs 673-768 of 900
+[04:38:04]   FINAL progress: chunk 8/10 1/96 (1%), stage 673/900 (74.8%), 32.1 jobs/min, chunk ETA 24.5 min, stage ETA 7.1 min, est finish 04:45
+[04:38:19]   FINAL progress: chunk 8/10 10/96 (10%), stage 682/900 (75.8%), 32.1 jobs/min, chunk ETA 4.5 min, stage ETA 6.8 min, est finish 04:45
+[04:38:35]   FINAL progress: chunk 8/10 20/96 (21%), stage 692/900 (76.9%), 32.2 jobs/min, chunk ETA 3.0 min, stage ETA 6.5 min, est finish 04:45
+[04:38:52]   FINAL progress: chunk 8/10 30/96 (31%), stage 702/900 (78.0%), 32.2 jobs/min, chunk ETA 2.3 min, stage ETA 6.1 min, est finish 04:45
+[04:39:07]   FINAL progress: chunk 8/10 40/96 (42%), stage 712/900 (79.1%), 32.3 jobs/min, chunk ETA 1.8 min, stage ETA 5.8 min, est finish 04:44
+[04:39:36]   FINAL progress: chunk 8/10 50/96 (52%), stage 722/900 (80.2%), 32.1 jobs/min, chunk ETA 1.7 min, stage ETA 5.6 min, est finish 04:45
+Loaded PDE lookup cache:
+  <project-root>\output_dynamic_load_strict_1p8_confirm_v1\run_20260515_034650\pde_cache\cache_N09\pde_lookup_periodic_window_N09_1200pts_800turns.mat
+
+[04:39:53]   FINAL progress: chunk 8/10 60/96 (62%), stage 732/900 (81.3%), 32.1 jobs/min, chunk ETA 75 s, stage ETA 5.2 min, est finish 04:45
+Loaded PDE lookup cache:
+  <project-root>\output_dynamic_load_strict_1p8_confirm_v1\run_20260515_034650\pde_cache\cache_N12\pde_lookup_periodic_window_N12_1200pts_800turns.mat
+
+[04:40:09]   FINAL progress: chunk 8/10 70/96 (73%), stage 742/900 (82.4%), 32.2 jobs/min, chunk ETA 52 s, stage ETA 4.9 min, est finish 04:45
+Loaded PDE lookup cache:
+  <project-root>\output_dynamic_load_strict_1p8_confirm_v1\run_20260515_034650\pde_cache\cache_N09\pde_lookup_periodic_window_N09_1200pts_800turns.mat
+
+Loaded PDE lookup cache:
+  <project-root>\output_dynamic_load_strict_1p8_confirm_v1\run_20260515_034650\pde_cache\cache_N09\pde_lookup_periodic_window_N09_1200pts_800turns.mat
+
+Loaded PDE lookup cache:
+  <project-root>\output_dynamic_load_strict_1p8_confirm_v1\run_20260515_034650\pde_cache\cache_N09\pde_lookup_periodic_window_N09_1200pts_800turns.mat
+
+Loaded PDE lookup cache:
+  <project-root>\output_dynamic_load_strict_1p8_confirm_v1\run_20260515_034650\pde_cache\cache_N09\pde_lookup_periodic_window_N09_1200pts_800turns.mat
+
+Loaded PDE lookup cache:
+  <project-root>\output_dynamic_load_strict_1p8_confirm_v1\run_20260515_034650\pde_cache\cache_N09\pde_lookup_periodic_window_N09_1200pts_800turns.mat
+
+[04:40:24]   FINAL progress: chunk 8/10 80/96 (83%), stage 752/900 (83.6%), 32.2 jobs/min, chunk ETA 31 s, stage ETA 4.6 min, est finish 04:45
+Loaded PDE lookup cache:
+  <project-root>\output_dynamic_load_strict_1p8_confirm_v1\run_20260515_034650\pde_cache\cache_N09\pde_lookup_periodic_window_N09_1200pts_800turns.mat
+
+Loaded PDE lookup cache:
+  <project-root>\output_dynamic_load_strict_1p8_confirm_v1\run_20260515_034650\pde_cache\cache_N09\pde_lookup_periodic_window_N09_1200pts_800turns.mat
+
+Loaded PDE lookup cache:
+  <project-root>\output_dynamic_load_strict_1p8_confirm_v1\run_20260515_034650\pde_cache\cache_N09\pde_lookup_periodic_window_N09_1200pts_800turns.mat
+
+[04:40:47]   FINAL progress: chunk 8/10 90/96 (94%), stage 762/900 (84.7%), 32.1 jobs/min, chunk ETA 12 s, stage ETA 4.3 min, est finish 04:45
+[04:40:50]   FINAL progress: chunk 8/10 96/96 (100%), stage 768/900 (85.3%), 32.3 jobs/min, chunk ETA 0 s, stage ETA 4.1 min, est finish 04:44
+[04:40:50] FINAL chunk 8/10 complete in 3.0 min. Stage 768/900 (85.3%), 32.3 jobs/min, ETA 4.1 min, est finish 04:44. Failed: chunk=0 total=0.
+    Checkpoint written: <project-root>\output_dynamic_load_strict_1p8_confirm_v1\run_20260515_034650\final_all_runs.csv
+[04:40:50] FINAL chunk 9/10 starts: jobs 769-864 of 900
+[04:41:04]   FINAL progress: chunk 9/10 1/96 (1%), stage 769/900 (85.4%), 32.1 jobs/min, chunk ETA 21.1 min, stage ETA 4.1 min, est finish 04:45
+[04:41:17]   FINAL progress: chunk 9/10 10/96 (10%), stage 778/900 (86.4%), 32.1 jobs/min, chunk ETA 3.8 min, stage ETA 3.8 min, est finish 04:45
+[04:41:31]   FINAL progress: chunk 9/10 20/96 (21%), stage 788/900 (87.6%), 32.2 jobs/min, chunk ETA 2.6 min, stage ETA 3.5 min, est finish 04:45
+[04:41:44]   FINAL progress: chunk 9/10 30/96 (31%), stage 798/900 (88.7%), 32.4 jobs/min, chunk ETA 2.0 min, stage ETA 3.2 min, est finish 04:44
+[04:41:58]   FINAL progress: chunk 9/10 40/96 (42%), stage 808/900 (89.8%), 32.5 jobs/min, chunk ETA 1.6 min, stage ETA 2.8 min, est finish 04:44
+[04:42:23]   FINAL progress: chunk 9/10 50/96 (52%), stage 818/900 (90.9%), 32.3 jobs/min, chunk ETA 86 s, stage ETA 2.5 min, est finish 04:44
+[04:42:37]   FINAL progress: chunk 9/10 60/96 (62%), stage 828/900 (92.0%), 32.4 jobs/min, chunk ETA 64 s, stage ETA 2.2 min, est finish 04:44
+[04:42:51]   FINAL progress: chunk 9/10 70/96 (73%), stage 838/900 (93.1%), 32.5 jobs/min, chunk ETA 45 s, stage ETA 1.9 min, est finish 04:44
+[04:43:05]   FINAL progress: chunk 9/10 80/96 (83%), stage 848/900 (94.2%), 32.6 jobs/min, chunk ETA 27 s, stage ETA 1.6 min, est finish 04:44
+[04:43:29]   FINAL progress: chunk 9/10 90/96 (94%), stage 858/900 (95.3%), 32.5 jobs/min, chunk ETA 11 s, stage ETA 78 s, est finish 04:44
+[04:43:31]   FINAL progress: chunk 9/10 96/96 (100%), stage 864/900 (96.0%), 32.7 jobs/min, chunk ETA 0 s, stage ETA 66 s, est finish 04:44
+[04:43:31] FINAL chunk 9/10 complete in 2.7 min. Stage 864/900 (96.0%), 32.7 jobs/min, ETA 66 s, est finish 04:44. Failed: chunk=0 total=0.
+    Checkpoint written: <project-root>\output_dynamic_load_strict_1p8_confirm_v1\run_20260515_034650\final_all_runs.csv
+[04:43:31] FINAL chunk 10/10 starts: jobs 865-900 of 900
+[04:43:45]   FINAL progress: chunk 10/10 1/36 (3%), stage 865/900 (96.1%), 32.4 jobs/min, chunk ETA 7.8 min, stage ETA 65 s, est finish 04:44
+[04:43:45]   FINAL progress: chunk 10/10 4/36 (11%), stage 868/900 (96.4%), 32.5 jobs/min, chunk ETA 1.8 min, stage ETA 59 s, est finish 04:44
+[04:43:45]   FINAL progress: chunk 10/10 8/36 (22%), stage 872/900 (96.9%), 32.7 jobs/min, chunk ETA 48 s, stage ETA 51 s, est finish 04:44
+[04:43:59]   FINAL progress: chunk 10/10 12/36 (33%), stage 876/900 (97.3%), 32.6 jobs/min, chunk ETA 56 s, stage ETA 44 s, est finish 04:44
+[04:43:59]   FINAL progress: chunk 10/10 16/36 (44%), stage 880/900 (97.8%), 32.7 jobs/min, chunk ETA 35 s, stage ETA 37 s, est finish 04:44
+[04:44:12]   FINAL progress: chunk 10/10 20/36 (56%), stage 884/900 (98.2%), 32.6 jobs/min, chunk ETA 32 s, stage ETA 29 s, est finish 04:44
+[04:44:12]   FINAL progress: chunk 10/10 24/36 (67%), stage 888/900 (98.7%), 32.7 jobs/min, chunk ETA 20 s, stage ETA 22 s, est finish 04:44
+[04:44:25]   FINAL progress: chunk 10/10 28/36 (78%), stage 892/900 (99.1%), 32.6 jobs/min, chunk ETA 15 s, stage ETA 15 s, est finish 04:44
+[04:44:25]   FINAL progress: chunk 10/10 32/36 (89%), stage 896/900 (99.6%), 32.8 jobs/min, chunk ETA 7 s, stage ETA 7 s, est finish 04:44
+[04:44:35]   FINAL progress: chunk 10/10 36/36 (100%), stage 900/900 (100.0%), 32.7 jobs/min, chunk ETA 0 s, stage ETA 0 s, est finish 04:44
+[04:44:35] FINAL chunk 10/10 complete in 64 s. Stage 900/900 (100.0%), 32.7 jobs/min, ETA 0 s, est finish 04:44. Failed: chunk=0 total=0.
+    Checkpoint written: <project-root>\output_dynamic_load_strict_1p8_confirm_v1\run_20260515_034650\final_all_runs.csv
+[04:44:35] FINAL stage complete in 27.5 min. Jobs=900, failed=0.
+Status audit: all rows returned ok.
+
+========== DONE ==========
+Elapsed time: 0.96 hours
+Output folder:
+  <project-root>\output_dynamic_load_strict_1p8_confirm_v1\run_20260515_034650
+Final summary:
+  <project-root>\output_dynamic_load_strict_1p8_confirm_v1\run_20260515_034650\final_summary.csv

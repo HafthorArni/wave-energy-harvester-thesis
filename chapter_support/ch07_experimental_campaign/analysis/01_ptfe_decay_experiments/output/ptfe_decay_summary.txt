@@ -1,0 +1,8 @@
+Summary:
+                           file condition  drop_cm  peak_abs_cm   eq_cm  release_amp_about_eq_cm  damped_period_s  freq_hz   zeta  settle_1cm_s  settle_2cm_s  rebound_ratio  first_trough_ratio
+ decay_after_ptfe_15cm_drop.csv     after       15      15.2789  1.5039                  13.7751            1.316   0.7704 0.1649         2.343         1.842         0.7029              0.4949
+decay_before_ptfe_15cm_drop.csv    before       15      15.2397 -0.3023                  15.5420            1.377   0.7427 0.2092         1.371         1.264         0.5356                 NaN
+ decay_after_ptfe_20cm_drop.csv     after       20      19.7500  0.8295                  18.9205            1.224   0.8238 0.1282         3.043         2.836         0.7723              0.5256
+decay_before_ptfe_20cm_drop.csv    before       20      20.2066  3.3659                  16.8407            1.222   0.8329 0.1864         1.777         1.645         0.5534              0.2507
+ decay_after_ptfe_25cm_drop.csv     after       25      24.9706  1.4734                  23.4972            1.256   0.7991 0.0856         3.016         2.918         0.7223              0.5532
+decay_before_ptfe_25cm_drop.csv    before       25      24.7252  1.6324                  23.0928            1.262   0.8008 0.1449         2.405         2.230         0.5227              0.3176

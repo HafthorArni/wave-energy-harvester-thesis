@@ -1,0 +1,80 @@
+[2026-05-11 03:59:37] ========== SCALED DESIGN SWEEP v3 START ==========
+[2026-05-11 03:59:37] Output folder: <project-root>\output_scaled_sweep_v3_slow_6s_8s\run_20260511_035937
+[2026-05-11 03:59:37] Warm-up call to simulate_scaled_harvester...
+[2026-05-11 03:59:42] Warm-up OK in 4.9 s.
+[2026-05-11 03:59:42] Prebuilding PDE caches for 6 coil-count layouts...
+[2026-05-11 03:59:42]   cache N=3 (1/6)
+[2026-05-11 03:59:46]   cache N=6 (2/6)
+[2026-05-11 03:59:51]   cache N=9 (3/6)
+[2026-05-11 03:59:56]   cache N=12 (4/6)
+[2026-05-11 04:00:03]   cache N=18 (5/6)
+[2026-05-11 04:00:12]   cache N=24 (6/6)
+[2026-05-11 04:00:23] PDE cache prebuild done in 40.8 s.
+[2026-05-11 04:00:23] Warm-up/cache stage finished in 45.7s.
+[2026-05-11 04:00:23] ========== STAGE 1: SCREEN SWEEP ==========
+[2026-05-11 04:00:23] SCREEN CASE 01/08: A0p375_T6p0 | baseline | A=0.375 m, T=6.000 s, f=0.1667 Hz
+[2026-05-11 04:34:58] SCREEN CASE DONE: A0p375_T6p0 | baseline in 34m 33.8s. Rows=54, candidates=5, best screen P=3.437 W, rows >= 5.0 W: 0
+[2026-05-11 04:34:58]   Wrote: <project-root>\output_scaled_sweep_v3_slow_6s_8s\run_20260511_035937\screen_A0p375_T6p0_baseline.csv
+[2026-05-11 04:34:58]   Wrote: <project-root>\output_scaled_sweep_v3_slow_6s_8s\run_20260511_035937\long_candidates_A0p375_T6p0_baseline.csv
+[2026-05-11 04:34:58] SCREEN CASE 02/08: A0p375_T6p0 | low_friction | A=0.375 m, T=6.000 s, f=0.1667 Hz
+[2026-05-11 05:11:14] SCREEN CASE DONE: A0p375_T6p0 | low_friction in 36m 16.7s. Rows=54, candidates=5, best screen P=3.829 W, rows >= 5.0 W: 0
+[2026-05-11 05:11:14]   Wrote: <project-root>\output_scaled_sweep_v3_slow_6s_8s\run_20260511_035937\screen_A0p375_T6p0_low_friction.csv
+[2026-05-11 05:11:14]   Wrote: <project-root>\output_scaled_sweep_v3_slow_6s_8s\run_20260511_035937\long_candidates_A0p375_T6p0_low_friction.csv
+[2026-05-11 05:11:15] SCREEN CASE 03/08: A0p375_T6p0 | higher_EM | A=0.375 m, T=6.000 s, f=0.1667 Hz
+[2026-05-11 05:47:16] SCREEN CASE DONE: A0p375_T6p0 | higher_EM in 36m 01.4s. Rows=54, candidates=5, best screen P=3.929 W, rows >= 5.0 W: 0
+[2026-05-11 05:47:16]   Wrote: <project-root>\output_scaled_sweep_v3_slow_6s_8s\run_20260511_035937\screen_A0p375_T6p0_higher_EM.csv
+[2026-05-11 05:47:16]   Wrote: <project-root>\output_scaled_sweep_v3_slow_6s_8s\run_20260511_035937\long_candidates_A0p375_T6p0_higher_EM.csv
+[2026-05-11 05:47:16] SCREEN CASE 04/08: A0p375_T6p0 | modest_combined | A=0.375 m, T=6.000 s, f=0.1667 Hz
+[2026-05-11 06:23:21] SCREEN CASE DONE: A0p375_T6p0 | modest_combined in 36m 04.7s. Rows=54, candidates=5, best screen P=4.415 W, rows >= 5.0 W: 0
+[2026-05-11 06:23:21]   Wrote: <project-root>\output_scaled_sweep_v3_slow_6s_8s\run_20260511_035937\screen_A0p375_T6p0_modest_combined.csv
+[2026-05-11 06:23:21]   Wrote: <project-root>\output_scaled_sweep_v3_slow_6s_8s\run_20260511_035937\long_candidates_A0p375_T6p0_modest_combined.csv
+[2026-05-11 06:23:21] SCREEN CASE 05/08: A0p500_T8p0 | baseline | A=0.500 m, T=8.000 s, f=0.1250 Hz
+[2026-05-11 07:10:21] SCREEN CASE DONE: A0p500_T8p0 | baseline in 46m 59.7s. Rows=54, candidates=5, best screen P=1.835 W, rows >= 5.0 W: 0
+[2026-05-11 07:10:21]   Wrote: <project-root>\output_scaled_sweep_v3_slow_6s_8s\run_20260511_035937\screen_A0p500_T8p0_baseline.csv
+[2026-05-11 07:10:21]   Wrote: <project-root>\output_scaled_sweep_v3_slow_6s_8s\run_20260511_035937\long_candidates_A0p500_T8p0_baseline.csv
+[2026-05-11 07:10:21] SCREEN CASE 06/08: A0p500_T8p0 | low_friction | A=0.500 m, T=8.000 s, f=0.1250 Hz
+[2026-05-11 07:57:36] SCREEN CASE DONE: A0p500_T8p0 | low_friction in 47m 15.9s. Rows=54, candidates=5, best screen P=2.129 W, rows >= 5.0 W: 0
+[2026-05-11 07:57:36]   Wrote: <project-root>\output_scaled_sweep_v3_slow_6s_8s\run_20260511_035937\screen_A0p500_T8p0_low_friction.csv
+[2026-05-11 07:57:36]   Wrote: <project-root>\output_scaled_sweep_v3_slow_6s_8s\run_20260511_035937\long_candidates_A0p500_T8p0_low_friction.csv
+[2026-05-11 07:57:37] SCREEN CASE 07/08: A0p500_T8p0 | higher_EM | A=0.500 m, T=8.000 s, f=0.1250 Hz
+[2026-05-11 08:44:34] SCREEN CASE DONE: A0p500_T8p0 | higher_EM in 46m 57.5s. Rows=54, candidates=5, best screen P=2.098 W, rows >= 5.0 W: 0
+[2026-05-11 08:44:34]   Wrote: <project-root>\output_scaled_sweep_v3_slow_6s_8s\run_20260511_035937\screen_A0p500_T8p0_higher_EM.csv
+[2026-05-11 08:44:34]   Wrote: <project-root>\output_scaled_sweep_v3_slow_6s_8s\run_20260511_035937\long_candidates_A0p500_T8p0_higher_EM.csv
+[2026-05-11 08:44:34] SCREEN CASE 08/08: A0p500_T8p0 | modest_combined | A=0.500 m, T=8.000 s, f=0.1250 Hz
+[2026-05-11 09:31:30] SCREEN CASE DONE: A0p500_T8p0 | modest_combined in 46m 55.8s. Rows=54, candidates=5, best screen P=2.453 W, rows >= 5.0 W: 0
+[2026-05-11 09:31:30]   Wrote: <project-root>\output_scaled_sweep_v3_slow_6s_8s\run_20260511_035937\screen_A0p500_T8p0_modest_combined.csv
+[2026-05-11 09:31:30]   Wrote: <project-root>\output_scaled_sweep_v3_slow_6s_8s\run_20260511_035937\long_candidates_A0p500_T8p0_modest_combined.csv
+[2026-05-11 09:31:30] All screen cases finished after 5h 31m 52.8s.
+[2026-05-11 09:31:30] Screen rows total: 432. Long candidates selected: 40.
+[2026-05-11 09:31:30] ========== STAGE 2: LONG RE-RUNS ==========
+[2026-05-11 09:31:30] LONG CASE 01/08: A0p375_T6p0 | baseline | candidates=5
+[2026-05-11 09:59:22] LONG CASE DONE: A0p375_T6p0 | baseline in 27m 51.4s. Rows=5, best long P=3.834 W, rows >= 5.0 W: 0
+[2026-05-11 09:59:22]   Wrote: <project-root>\output_scaled_sweep_v3_slow_6s_8s\run_20260511_035937\long_A0p375_T6p0_baseline.csv
+[2026-05-11 09:59:22] LONG CASE 02/08: A0p375_T6p0 | low_friction | candidates=5
+[2026-05-11 10:20:23] LONG CASE DONE: A0p375_T6p0 | low_friction in 21m 01.3s. Rows=5, best long P=4.273 W, rows >= 5.0 W: 0
+[2026-05-11 10:20:23]   Wrote: <project-root>\output_scaled_sweep_v3_slow_6s_8s\run_20260511_035937\long_A0p375_T6p0_low_friction.csv
+[2026-05-11 10:20:23] LONG CASE 03/08: A0p375_T6p0 | higher_EM | candidates=5
+[2026-05-11 10:41:59] LONG CASE DONE: A0p375_T6p0 | higher_EM in 21m 36.1s. Rows=5, best long P=4.004 W, rows >= 5.0 W: 0
+[2026-05-11 10:41:59]   Wrote: <project-root>\output_scaled_sweep_v3_slow_6s_8s\run_20260511_035937\long_A0p375_T6p0_higher_EM.csv
+[2026-05-11 10:41:59] LONG CASE 04/08: A0p375_T6p0 | modest_combined | candidates=5
+[2026-05-11 11:06:50] LONG CASE DONE: A0p375_T6p0 | modest_combined in 24m 50.6s. Rows=5, best long P=4.479 W, rows >= 5.0 W: 0
+[2026-05-11 11:06:50]   Wrote: <project-root>\output_scaled_sweep_v3_slow_6s_8s\run_20260511_035937\long_A0p375_T6p0_modest_combined.csv
+[2026-05-11 11:06:50] LONG CASE 05/08: A0p500_T8p0 | baseline | candidates=5
+[2026-05-11 11:51:30] LONG CASE DONE: A0p500_T8p0 | baseline in 44m 40.7s. Rows=5, best long P=2.047 W, rows >= 5.0 W: 0
+[2026-05-11 11:51:30]   Wrote: <project-root>\output_scaled_sweep_v3_slow_6s_8s\run_20260511_035937\long_A0p500_T8p0_baseline.csv
+[2026-05-11 11:51:30] LONG CASE 06/08: A0p500_T8p0 | low_friction | candidates=5
+[2026-05-11 12:24:09] LONG CASE DONE: A0p500_T8p0 | low_friction in 32m 38.8s. Rows=5, best long P=2.372 W, rows >= 5.0 W: 0
+[2026-05-11 12:24:09]   Wrote: <project-root>\output_scaled_sweep_v3_slow_6s_8s\run_20260511_035937\long_A0p500_T8p0_low_friction.csv
+[2026-05-11 12:24:09] LONG CASE 07/08: A0p500_T8p0 | higher_EM | candidates=5
+[2026-05-11 12:52:20] LONG CASE DONE: A0p500_T8p0 | higher_EM in 28m 11.1s. Rows=5, best long P=2.449 W, rows >= 5.0 W: 0
+[2026-05-11 12:52:20]   Wrote: <project-root>\output_scaled_sweep_v3_slow_6s_8s\run_20260511_035937\long_A0p500_T8p0_higher_EM.csv
+[2026-05-11 12:52:20] LONG CASE 08/08: A0p500_T8p0 | modest_combined | candidates=5
+[2026-05-11 13:20:27] LONG CASE DONE: A0p500_T8p0 | modest_combined in 28m 06.5s. Rows=5, best long P=2.488 W, rows >= 5.0 W: 0
+[2026-05-11 13:20:27]   Wrote: <project-root>\output_scaled_sweep_v3_slow_6s_8s\run_20260511_035937\long_A0p500_T8p0_modest_combined.csv
+[2026-05-11 13:20:27] ========== DONE ==========
+[2026-05-11 13:20:27] Outputs written to: <project-root>\output_scaled_sweep_v3_slow_6s_8s\run_20260511_035937
+[2026-05-11 13:20:27] Total runtime: 9h 20m 49.7s
+[2026-05-11 13:20:27] Screen rows: 432
+[2026-05-11 13:20:27] Long candidate rows: 40
+[2026-05-11 13:20:27] Long result rows: 40
+[2026-05-11 13:20:27] Best feasible long-rerun power: 4.479 W

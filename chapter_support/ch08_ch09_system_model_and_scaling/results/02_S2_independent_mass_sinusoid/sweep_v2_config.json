@@ -1,0 +1,195 @@
+{
+  "paths": {
+    "scriptDir": "C:\\Users\\user\\Desktop\\master_thesis\\code\\MATLAB\\chapter_8_updated_modular",
+    "outputDir": "C:\\Users\\user\\Desktop\\master_thesis\\code\\MATLAB\\chapter_8_updated_modular\\output_scaled_sweep_v2",
+    "emCalibrationJson": "C:\\Users\\user\\Desktop\\master_thesis\\code\\MATLAB\\chapter_8_updated_modular\\output_em_replay\\em_replay_calibration.json",
+    "coupledSummaryJson": "C:\\Users\\user\\Desktop\\master_thesis\\code\\MATLAB\\chapter_8_updated_modular\\output_coupled_validation_final_cycle_resolved\\coupled_validation_summary.json",
+    "pdeFieldDir": "C:\\Users\\user\\Desktop\\master_thesis\\code\\MATLAB\\chapter_8_updated_modular\\exports_pde",
+    "pdeCacheFolder": "C:\\Users\\user\\Desktop\\master_thesis\\code\\MATLAB\\chapter_8_updated_modular\\output_pde_cache"
+  },
+  "stage1": {
+    "nCoilsGrid": [
+      3,
+      6,
+      9,
+      12,
+      15,
+      18,
+      21,
+      24,
+      27,
+      30
+    ],
+    "fnGrid_Hz": [
+      0.1,
+      0.15,
+      0.2,
+      0.25,
+      0.3
+    ],
+    "massGrid_kg": [
+      10,
+      20,
+      30,
+      40
+    ],
+    "connection": "parallel_exact"
+  },
+  "stage2": {
+    "FcMultipliers": [
+      1,
+      0.5,
+      0.25,
+      0.1,
+      0.05
+    ],
+    "emMultipliers": [
+      1,
+      1.25,
+      1.5,
+      1.75,
+      2
+    ]
+  },
+  "stage3": {
+    "scenarios": [
+      {
+        "name": "baseline_bench_losses",
+        "FcMul": 1,
+        "emMul": 1
+      },
+      {
+        "name": "low_friction_only",
+        "FcMul": 0.25,
+        "emMul": 1
+      },
+      {
+        "name": "higher_em_only",
+        "FcMul": 1,
+        "emMul": 1.5
+      },
+      {
+        "name": "modest_combined",
+        "FcMul": 0.25,
+        "emMul": 1.5
+      },
+      {
+        "name": "aggressive_combined",
+        "FcMul": 0.1,
+        "emMul": 1.75
+      },
+      {
+        "name": "ceiling_case",
+        "FcMul": 0.05,
+        "emMul": 2
+      }
+    ]
+  },
+  "stage3a": {
+    "nCoilsGrid": [
+      6,
+      12,
+      18,
+      24,
+      30
+    ],
+    "fnGrid_Hz": [
+      0.15,
+      0.2,
+      0.25
+    ],
+    "massGrid_kg": [
+      20,
+      30,
+      40
+    ]
+  },
+  "stage3b": {
+    "nFromStage1": 3,
+    "nFromStage2": 3,
+    "nPerScenario": 2
+  },
+  "excitation": {
+    "label": "A0p25_T4p0",
+    "mode": "sinusoid",
+    "A_base_m": 0.25,
+    "T_base_s": 4,
+    "R_load_search": true,
+    "R_load_range_screen": [
+      2,
+      3.556558820077846,
+      6.32455532033676,
+      11.246826503806982,
+      20.000000000000004,
+      35.565588200778464,
+      63.245553203367592,
+      112.46826503806983,
+      200.00000000000003
+    ],
+    "R_load_range_long": [
+      3,
+      4.2599953911887036,
+      6.049186910983,
+      8.58983612040887,
+      12.197554094669346,
+      17.320508075688775,
+      24.595094858493642,
+      34.92499691434395,
+      49.593441964128324,
+      70.422611400123685,
+      100
+    ]
+  },
+  "numerics": {
+    "dt_s": 0.002,
+    "vSmooth_mps": 0.004,
+    "screen_n_natural": 2.5,
+    "screen_n_force_min": 2,
+    "screen_nSimPeriods": 5,
+    "long_n_natural": 5,
+    "long_n_force_min": 3,
+    "long_nSimPeriods": 16
+  },
+  "limits": {
+    "packagingLimit_m": 1.8,
+    "targetPower_W": 10,
+    "maxCoilCurrent_A": 5
+  },
+  "design": {
+    "coilPitch_m": 0.03,
+    "coilActiveLength_m": 0.027,
+    "endMargin_m": 0.05,
+    "k3_N_per_m3": 0,
+    "foldCoilOffsetsForPeriodicPde": true,
+    "prototypeNCoils": 3,
+    "prototypeCarriageLength_m": 0.14,
+    "nonActiveStructureMargin_m": 0.053000000000000019
+  },
+  "coil": {
+    "turnsPerCoil": 800,
+    "coilID_mm": 29.2,
+    "coilOD_mm": 45.8,
+    "coilActiveLength_mm": 27,
+    "coilRadialLayers": 16,
+    "coilAxialTurnsPerLayer": 50,
+    "magneticPeriod_m": 0.06
+  },
+  "execution": {
+    "useParallel": true,
+    "numWorkers": 8,
+    "prebuildPdeCaches": true,
+    "figureDPI": 200
+  },
+  "validated": {
+    "Rcoil_per_branch_Ohm": 10.2,
+    "Rshunt_Ohm": 0.2,
+    "RleadContact_Ohm": 0,
+    "emScaleFactor": 0.95171846960696926,
+    "coilConnection_default": "parallel_exact",
+    "pdeModelMode": "periodic_window",
+    "c_visc_Ns_per_m": 3.4,
+    "Fc_N": 0.95,
+    "m_ref_kg": 6.5,
+    "carriageLength_ref_m": 0.14
+  }
+}

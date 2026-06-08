@@ -1,0 +1,69 @@
+digraph G {
+    graph [
+        rankdir=TB,
+        splines=polyline,
+        nodesep=0.4,
+        ranksep=0.55,
+        pad=0.18,
+        bgcolor="white"
+    ];
+    node [
+        shape=box,
+        style="rounded,filled",
+        fontname="Arial",
+        fontsize=12,
+        margin="0.14,0.08",
+        color="#506070",
+        fillcolor="#F8FAFC"
+    ];
+    edge [
+        fontname="Arial",
+        fontsize=10,
+        color="#58677A",
+        arrowsize=0.8
+    ];
+
+    operator    [label="Operator", fillcolor="#EEF4FF"];
+    browser     [label="Browser dashboard\nindex.html\napp.js\nstyle.css", fillcolor="#EEF4FF"];
+    flask       [label="Flask web app\napp.py routes\nHTML + JSON API", fillcolor="#FFF6E8"];
+    controller  [label="MotorController\nstate machine\nwave control\nsafety logic\nhistory buffers", fillcolor="#FFF6E8"];
+
+    hw          [label="HardwareInterface\nRpiHardware or SimHardware", fillcolor="#F1F8EE"];
+    pwm         [label="GPIO outputs\n31 kHz PWM on GPIO 18\nenable on GPIO 23", fillcolor="#F1F8EE"];
+    plant       [label="Physical plant\nmotor driver\nmotor\nwheel / rope load", fillcolor="#F1F8EE"];
+    sensors     [label="Sensor inputs\nHall A on GPIO 21\nHall B on GPIO 20\nFXOS8700 via I²C", fillcolor="#F1F8EE"];
+
+    logger      [label="ExperimentLogger\ncycle-sync trigger\nauto-stop after N cycles\npaired CSV logging", fillcolor="#F3EAFA"];
+    sweep       [label="FrequencySweepRunner\nstepped period sweep\nphase-anchor transitions\nsettle → log → next step", fillcolor="#F3EAFA"];
+    logs        [label="experiment_logs/\nwave_sim_*.csv\nwave_genmon_*.csv", fillcolor="#F3EAFA"];
+    esp32       [label="ESP32 generator monitor\nHTTP sync\nindependent measurements", fillcolor="#F3EAFA"];
+
+    pidcfg      [label="Wave settings\npid_settings.json", fillcolor="#F3EAFA"];
+    gencfg      [label="Generator config\ngenerator_settings.json", fillcolor="#F3EAFA"];
+
+    operator -> browser;
+    browser  -> flask      [label="HTTP / JSON"];
+    flask    -> browser    [label="status, plots, config,\nexperiment, sweep"];
+
+    flask    -> controller;
+    flask    -> logger     [label="start / stop\nexperiment"];
+    flask    -> sweep      [label="start / stop\nsweep"];
+    flask    -> gencfg     [label="generator URL"];
+    controller -> pidcfg   [label="load / save\nwave settings"];
+
+    {rank=same; hw; logger; sweep; pidcfg; gencfg}
+
+    controller -> hw       [label="set duty,\nenable"];
+    logger     -> controller [label="read runtime state /\nwave status / config"];
+    sweep      -> controller [label="update period\nphase anchor"];
+    sweep      -> logger   [label="start / stop\neach step"];
+
+    hw       -> pwm;
+    pwm      -> plant;
+    plant    -> sensors;
+    sensors  -> hw         [label="read hall,\nread mag"];
+    hw       -> controller [label="hall edge queue,\nsensor reads"];
+
+    logger   -> logs;
+    logger   -> esp32      [dir=both, label="experiment sync"];
+}

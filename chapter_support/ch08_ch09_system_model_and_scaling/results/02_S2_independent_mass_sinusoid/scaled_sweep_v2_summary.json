@@ -1,0 +1,108 @@
+{
+  "created": "11-May-2026 00:39:21",
+  "targetPower_W": 10,
+  "packagingLimit_m": 1.8,
+  "maxCoilCurrent_A": 5,
+  "excitation": {
+    "label": "A0p25_T4p0",
+    "mode": "sinusoid",
+    "A_base_m": 0.25,
+    "T_base_s": 4,
+    "R_load_search": true,
+    "R_load_range_screen": [
+      2,
+      3.556558820077846,
+      6.32455532033676,
+      11.246826503806982,
+      20.000000000000004,
+      35.565588200778464,
+      63.245553203367592,
+      112.46826503806983,
+      200.00000000000003
+    ],
+    "R_load_range_long": [
+      3,
+      4.2599953911887036,
+      6.049186910983,
+      8.58983612040887,
+      12.197554094669346,
+      17.320508075688775,
+      24.595094858493642,
+      34.92499691434395,
+      49.593441964128324,
+      70.422611400123685,
+      100
+    ]
+  },
+  "validated": {
+    "Rcoil_per_branch_Ohm": 10.2,
+    "Rshunt_Ohm": 0.2,
+    "RleadContact_Ohm": 0,
+    "emScaleFactor": 0.95171846960696926,
+    "coilConnection_default": "parallel_exact",
+    "pdeModelMode": "periodic_window",
+    "c_visc_Ns_per_m": 3.4,
+    "Fc_N": 0.95,
+    "m_ref_kg": 6.5,
+    "carriageLength_ref_m": 0.14
+  },
+  "stage1": {
+    "nCoilsGrid": [
+      3,
+      6,
+      9,
+      12,
+      15,
+      18,
+      21,
+      24,
+      27,
+      30
+    ],
+    "fnGrid_Hz": [
+      0.1,
+      0.15,
+      0.2,
+      0.25,
+      0.3
+    ],
+    "massGrid_kg": [
+      10,
+      20,
+      30,
+      40
+    ],
+    "connection": "parallel_exact",
+    "nPoints": 200,
+    "nFeasible": 200
+  },
+  "bestStage1Power_W": 6.8015809652628718,
+  "bestStage1": {
+    "design": {
+      "nCoils": 24,
+      "fn_target_Hz": 0.25,
+      "m_kg": 40,
+      "k_eff_N_per_m": 98.696044010893587,
+      "Lrod_required_m": 1.775356348287306,
+      "R_load_opt_Ohm": 6.32455532033676
+    }
+  },
+  "bestStage2Power_W": 7.072744726931635,
+  "bestStage3aPower_W": 9.8282896000651849,
+  "bestLongRerunPower_W": 10.244151168679203,
+  "bestLongRerun": {
+    "design": {
+      "nCoils": 6,
+      "fn_target_Hz": 0.25,
+      "m_kg": 40,
+      "k_eff_N_per_m": 98.696044010893587,
+      "FcMul": 1,
+      "emMul": 1.5,
+      "Lrod_required_m": 1.7612216002467538,
+      "R_load_opt_Ohm": 24.595094858493642,
+      "feasible": true,
+      "meetsTargetPower": true
+    }
+  },
+  "targetMetCount_long": 1
+}
